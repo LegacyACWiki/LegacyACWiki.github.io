@@ -13,8 +13,7 @@
       it[0].replace(/&/g,'&amp;').replace(/</g,'&lt;')+'</a></li>'; }).join('')+'</ul>'; }
   window.ACW_find=function(q,max,cb){ load(function(){ cb(find(q,max)); }); };
   document.addEventListener('DOMContentLoaded', init); if(document.readyState!=='loading') init();
-  var NAV={"Home":"/wiki/Home.html","Quests":"/wiki/Quests.html","Creatures":"/wiki/Creatures.html","Items":"/wiki/Items.html","Locations":"/wiki/Locations.html","Tailoring":"/wiki/Tailoring.html","Patches":"/wiki/Patches.html","Live Events":"/wiki/Live_Event.html","Getting Started":"/wiki/Category~3AGetting_Started.html"};
-  function fixNav(){ var a=document.querySelectorAll('#p-navigation a'); for(var i=0;i<a.length;i++){ var u=NAV[a[i].textContent.trim()]; if(u){ a[i].href=u; a[i].className=''; } } }
+  function fixNav(){ var NAV={"Home":"/wiki/Home.html","Quests":"/wiki/Quests.html","Creatures":"/wiki/Creatures.html","Items":"/wiki/Items.html","Locations":"/wiki/Locations.html","Tailoring":"/wiki/Tailoring.html","Patches":"/wiki/Patches.html","Live Events":"/wiki/Live_Event.html","Getting Started":"/wiki/Category~3AGetting_Started.html"}; var a=document.querySelectorAll('#p-navigation a'); for(var i=0;i<a.length;i++){ var u=NAV[a[i].textContent.trim()]; if(u){ a[i].href=u; a[i].className=''; } } }
   function init(){ if(box) return; fixNav();
     var ps=document.getElementById('p-search'); if(ps && ps.parentNode!==document.body) document.body.appendChild(ps);
     box=document.getElementById('searchInput'); sug=document.getElementById('acw-suggest'); if(!box) return;
