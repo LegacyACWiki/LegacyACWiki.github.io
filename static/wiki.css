@@ -7,3 +7,12 @@
 #acw-suggest li{margin:0;padding:2px 4px;font-size:95%}
 #acw-suggest li.sel,#acw-suggest li:hover{background:#d8e8ff}
 #acw-suggest a{display:block}
+
+/* search box top right */
+#column-one #p-search{visibility:hidden}
+body>#p-search{position:absolute!important;top:6px!important;right:12px!important;left:auto!important;width:auto!important;margin:0!important;float:none!important;z-index:20;visibility:visible;background:none!important;border:none!important}
+body>#p-search h3{display:none}
+body>#p-search .pBody{border:none!important;background:none!important;padding:0!important}
+#searchform{display:flex;gap:4px;align-items:center;margin:0}
+#searchInput{width:16em;padding:3px 5px;border:1px solid #aaa;box-sizing:border-box}
+body>#p-search #acw-suggest ul{width:16em}

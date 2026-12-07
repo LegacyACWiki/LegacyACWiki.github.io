@@ -13,7 +13,9 @@
       it[0].replace(/&/g,'&amp;').replace(/</g,'&lt;')+'</a></li>'; }).join('')+'</ul>'; }
   window.ACW_find=function(q,max,cb){ load(function(){ cb(find(q,max)); }); };
   document.addEventListener('DOMContentLoaded', init); if(document.readyState!=='loading') init();
-  function init(){ if(box) return; box=document.getElementById('searchInput'); sug=document.getElementById('acw-suggest'); if(!box) return;
+  function init(){ if(box) return;
+    var ps=document.getElementById('p-search'); if(ps && ps.parentNode!==document.body) document.body.appendChild(ps);
+    box=document.getElementById('searchInput'); sug=document.getElementById('acw-suggest'); if(!box) return;
     box.addEventListener('focus', function(){ load(function(){}); });
     box.addEventListener('input', function(){ load(function(){ sel=-1; items=find(box.value,12); render(); }); });
     box.addEventListener('keydown', function(e){
