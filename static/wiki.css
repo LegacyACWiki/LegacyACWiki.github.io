@@ -16,3 +16,10 @@ body>#p-search .pBody{border:none!important;background:none!important;padding:0!
 #searchform{display:flex;gap:4px;align-items:center;margin:0}
 #searchInput{width:16em;padding:3px 5px;border:1px solid #aaa;box-sizing:border-box}
 body>#p-search #acw-suggest ul{width:16em}
+/* bigger search box */
+body>#p-search{top:2px!important;right:16px!important}
+#searchform{gap:6px}
+#searchInput{width:300px!important;height:32px;padding:5px 10px!important;font-size:16px!important;border:1px solid #888!important;border-radius:4px}
+#searchform .searchButton{height:32px;padding:0 14px;font-size:15px;cursor:pointer}
+body>#p-search #acw-suggest ul{width:300px!important;font-size:15px}
+body>#p-search #acw-suggest li{padding:5px 8px}
