@@ -1,0 +1,580 @@
+<!DOCTYPE html>
+<html class="client-nojs" lang="en" dir="ltr">
+<head>
+<meta charset="UTF-8">
+<title>Damage over Time - Asheron&#x27;s Call Community Wiki</title>
+<meta name="ResourceLoaderDynamicStyles" content="">
+<meta name="format-detection" content="telephone=no">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes, minimum-scale=0.25, maximum-scale=5.0">
+<link rel="stylesheet" href="/static/wiki.css"><link rel="icon" href="/favicon.ico"></head>
+<body class="mediawiki ltr sitedir-ltr ns-0 ns-subject page-Damage_over_Time skin-monobook action-view"><div id="globalWrapper">
+	<div id="column-content">
+		<div id="content" class="mw-body" role="main"><a id="top"></a><h1 id="firstHeading" class="firstHeading mw-first-heading"><span class="mw-page-title-main">Damage over Time</span></h1><div id="bodyContent" class="mw-body-content"><div id="siteSub">From Asheron&#x27;s Call Community Wiki</div><div id="contentSub"></div><div class="mw-content-ltr mw-parser-output" lang="en" dir="ltr"><p><b>2011 Note: The information used in the following calculations is over 6 years old, and--while some of it may still paint a semi-accurate partial picture of the differences between specific weapon skills--the majority of it is obsolete. Many significant changes have been made to nearly every weapon skill in the game since the original post, and as a result the data inputs have changed radically. Rates of fire have changed. Damage ranges have been raised on max damage weapons, and in some cases have also changed for other weapon tiers. Damage bonuses from Strength and Coordination have been verified by numerous sources as having been altered several times, sometimes counter-intuitively or irregularly from one skill to the next, to attempt to further balance skills with skill point and XP investments. Not enough (if any) empirical data exists to compile a completely new and accurate table using present-day values. The formula for overall damage over time, however, remains *basically* the same. The following information remains mostly for the sake of posterity, and because it was--at the time--the most approachable and understandable overall comparison available to the player base.</b>
+</p><p><b>If you are serious about comparing two or more skill's overall DoT with any degree of accuracy, you should absolutely do it yourself, from scratch, after both thoroughly researching the skills in question and testing with a very high level character(s).</b>
+</p>
+<hr />
+<p><br />
+<i>The following information was originally posted by <a rel="nofollow" class="external text" href="http://club.ign.com/b/about?username=Erudine&amp;which=boards">Erudine</a> on <a rel="nofollow" class="external text" href="http://vnboards.ign.com/AC_General_Board/b5141/83332627/?2">the VN boards.</a></i>
+</p><p><br />
+Since I haven't seen this done yet, I decided to take the new maxes of melee and missile weapons and stick em in the DOT formula. Results first, then info on how to compute. This assumes max damage weapon for the type considered, tinkered optimallym and an AR or Resistance Rending imbue.
+</p><p>Damage over time:
+</p>
+<table class="wikitable" border="1">
+<tbody><tr>
+<th>Class
+</th>
+<th>400/360
+</th>
+<th>370/335
+</th>
+<th>350/315
+</th>
+<th>325/290
+</th></tr>
+<tr>
+<td>sword
+</td>
+<td>11659
+</td>
+<td>10509
+</td>
+<td>9281
+</td>
+<td>8135
+</td></tr>
+<tr>
+<td>bow(P)
+</td>
+<td>11208
+</td>
+<td>9966
+</td>
+<td>8627
+</td>
+<td>7385
+</td></tr>
+<tr>
+<td>axe
+</td>
+<td>10364
+</td>
+<td>9406
+</td>
+<td>8376
+</td>
+<td>7649
+</td></tr>
+<tr>
+<td>atlatl(P)
+</td>
+<td>10329
+</td>
+<td>9184
+</td>
+<td>7951
+</td>
+<td>6806
+</td></tr>
+<tr>
+<td>bow
+</td>
+<td>10183
+</td>
+<td>9014
+</td>
+<td>7764
+</td>
+<td>6607
+</td></tr>
+<tr>
+<td>mace
+</td>
+<td>10092
+</td>
+<td>9148
+</td>
+<td>8390
+</td>
+<td>7662
+</td></tr>
+<tr>
+<td>spiked
+</td>
+<td>9950
+</td>
+<td>9012
+</td>
+<td>8261
+</td>
+<td>7540
+</td></tr>
+<tr>
+<td>hammer
+</td>
+<td>9933
+</td>
+<td>8997
+</td>
+<td>7990
+</td>
+<td>7285
+</td></tr>
+<tr>
+<td>xbow(P)
+</td>
+<td>9668
+</td>
+<td>8614
+</td>
+<td>7474
+</td>
+<td>6415
+</td></tr>
+<tr>
+<td>spear
+</td>
+<td>9433
+</td>
+<td>8512
+</td>
+<td>7535
+</td>
+<td>6618
+</td></tr>
+<tr>
+<td>atlatl
+</td>
+<td>9385
+</td>
+<td>8308
+</td>
+<td>7155
+</td>
+<td>6089
+</td></tr>
+<tr>
+<td>ua
+</td>
+<td>9314
+</td>
+<td>8162
+</td>
+<td>7425
+</td>
+<td>6414
+</td></tr>
+<tr>
+<td>naginata
+</td>
+<td>9290
+</td>
+<td>8376
+</td>
+<td>7407
+</td>
+<td>6497
+</td></tr>
+<tr>
+<td>xbow
+</td>
+<td>8710
+</td>
+<td>7728
+</td>
+<td>6674
+</td>
+<td>5697
+</td></tr>
+<tr>
+<td>staff
+</td>
+<td>7821
+</td>
+<td>7244
+</td>
+<td>6341
+</td>
+<td>5735
+</td></tr>
+<tr>
+<td>dagger
+</td>
+<td>7708
+</td>
+<td>7135
+</td>
+<td>6236
+</td>
+<td>5636
+</td></tr>
+</tbody></table>
+<p><br />
+We list some of the sub-types of weapons, including naginatas (slashing spears), spiked clubs (piercing maces) and hammers (blunt axes). For Missile Weapons, we use a (P) after the name to indicate using Deadly AP or FC ammunition.
+</p><p>Notice that Sword is still the big winner. So the next interesting thing is the damage each other weapon does as a percent of Sword's damage:
+</p>
+<table class="wikitable" border="1">
+<tbody><tr>
+<th>Class
+</th>
+<th>400/360
+</th>
+<th>370/335
+</th>
+<th>350/315
+</th>
+<th>325/290
+</th></tr>
+<tr>
+<td>bow(P)
+</td>
+<td>96.13%
+</td>
+<td>94.83%
+</td>
+<td>92.96%
+</td>
+<td>90.79%
+</td></tr>
+<tr>
+<td>axe
+</td>
+<td>88.89%
+</td>
+<td>89.50%
+</td>
+<td>90.25%
+</td>
+<td>94.03%
+</td></tr>
+<tr>
+<td>atlatl(P)
+</td>
+<td>88.59%
+</td>
+<td>87.40%
+</td>
+<td>85.67%
+</td>
+<td>83.67%
+</td></tr>
+<tr>
+<td>bow
+</td>
+<td>87.34%
+</td>
+<td>85.78%
+</td>
+<td>83.66%
+</td>
+<td>81.22%
+</td></tr>
+<tr>
+<td>mace
+</td>
+<td>86.56%
+</td>
+<td>87.06%
+</td>
+<td>90.40%
+</td>
+<td>94.19%
+</td></tr>
+<tr>
+<td>spiked
+</td>
+<td>85.34%
+</td>
+<td>85.76%
+</td>
+<td>89.01%
+</td>
+<td>92.69%
+</td></tr>
+<tr>
+<td>hammer
+</td>
+<td>85.20%
+</td>
+<td>85.61%
+</td>
+<td>86.09%
+</td>
+<td>89.55%
+</td></tr>
+<tr>
+<td>xbow(P)
+</td>
+<td>82.92%
+</td>
+<td>81.97%
+</td>
+<td>80.54%
+</td>
+<td>78.86%
+</td></tr>
+<tr>
+<td>spear
+</td>
+<td>80.90%
+</td>
+<td>81.00%
+</td>
+<td>81.19%
+</td>
+<td>81.35%
+</td></tr>
+<tr>
+<td>atlatl
+</td>
+<td>80.49%
+</td>
+<td>79.05%
+</td>
+<td>77.10%
+</td>
+<td>74.85%
+</td></tr>
+<tr>
+<td>ua
+</td>
+<td>79.89%
+</td>
+<td>77.66%
+</td>
+<td>80.01%
+</td>
+<td>78.85%
+</td></tr>
+<tr>
+<td>naginata
+</td>
+<td>79.68%
+</td>
+<td>79.70%
+</td>
+<td>79.81%
+</td>
+<td>79.87%
+</td></tr>
+<tr>
+<td>xbow
+</td>
+<td>74.71%
+</td>
+<td>73.54%
+</td>
+<td>71.91%
+</td>
+<td>70.03%
+</td></tr>
+<tr>
+<td>staff
+</td>
+<td>67.08%
+</td>
+<td>68.94%
+</td>
+<td>68.32%
+</td>
+<td>70.51%
+</td></tr>
+<tr>
+<td>dagger
+</td>
+<td>66.11%
+</td>
+<td>67.90%
+</td>
+<td>67.20%
+</td>
+<td>69.28%
+</td></tr>
+</tbody></table>
+<p>This is some new info. Mace and Axe used to beat Bow and be very close to Sword. This is not true at the high levels anymore. Sword has moved way out in front of everything except Bow with best Ammo. Most 400 weapons don't match a 370 sword. Atlatl damage is very respectable now. Staff and Dagger both slipped a couple of percentage points farther away from everything else. UA and Spear are still very similar.
+</p><p><br />
+Details of the calculation:
+</p><p>I used Sol Chen's formula:
+</p><p>DoT = (max dmg)*((1-crit chance)*(2-variance)/2 + (crit chance)*(crit multiplier))*(coord/str mod)*(bow mod)*(rate-of-fire)
+</p><p>max dmg = weapon max+blooddrinker+UA mod
+</p><p>Ua mod = skill/20, considering only true skill, not any Heartseeker or weapon mods
+</p><p>crit chance=0.10 for most weapons, (Base Skill - 100)/600 for CS melee, (Base Skill - 60)/600 for CS missile
+</p><p>crit multiplier=2 for most weapons (some old-school quest weapons had higher), (Base Skill - 40)/60 for melee weapons, (Base Skill)/60 for missile weapons
+</p><p>coord/str mod = 1+(Stat-55)*.008 UA, Bow, Xbow, TW and 1+(Stat-55)*.011 for other weapons. Bow, Xbow and Dagger use Coordination, Thrown Weapons and all other melee weapons use Strength.
+</p><p>Bow mod = (100+bow/xbow/alatl mod)/100
+</p><p><br />
+I used these values for the new weapons:
+</p>
+<table class="wikitable" border="1">
+<tbody><tr>
+<th>Req
+</th>
+<th>Max Dmg 400
+</th>
+<th>Max Dmg 370
+</th>
+<th>Max Dmg 350
+</th>
+<th>Max Dmg 325
+</th>
+<th>variance
+</th></tr>
+<tr>
+<td>sword
+</td>
+<td>55
+</td>
+<td>50
+</td>
+<td>45
+</td>
+<td>40
+</td>
+<td>0.4
+</td></tr>
+<tr>
+<td>axe
+</td>
+<td>46
+</td>
+<td>42
+</td>
+<td>38
+</td>
+<td>36
+</td>
+<td>0.4
+</td></tr>
+<tr>
+<td>hammer
+</td>
+<td>43
+</td>
+<td>39
+</td>
+<td>35
+</td>
+<td>33
+</td>
+<td>0.4
+</td></tr>
+<tr>
+<td>mace
+</td>
+<td>42
+</td>
+<td>38
+</td>
+<td>36
+</td>
+<td>34
+</td>
+<td>0.25
+</td></tr>
+<tr>
+<td>spiked
+</td>
+<td>41
+</td>
+<td>37
+</td>
+<td>35
+</td>
+<td>33
+</td>
+<td>0.25
+</td></tr>
+<tr>
+<td>spear
+</td>
+<td>40
+</td>
+<td>36
+</td>
+<td>32
+</td>
+<td>28
+</td>
+<td>0.45
+</td></tr>
+<tr>
+<td>naginata
+</td>
+<td>39
+</td>
+<td>35
+</td>
+<td>31
+</td>
+<td>27
+</td>
+<td>0.45
+</td></tr>
+<tr>
+<td>ua
+</td>
+<td>26
+</td>
+<td>22
+</td>
+<td>20
+</td>
+<td>16
+</td>
+<td>0.5
+</td></tr>
+<tr>
+<td>staff
+</td>
+<td>26
+</td>
+<td>24
+</td>
+<td>20
+</td>
+<td>18
+</td>
+<td>0.25
+</td></tr>
+<tr>
+<td>dagger
+</td>
+<td>26
+</td>
+<td>24
+</td>
+<td>20
+</td>
+<td>18
+</td>
+<td>0.3
+</td></tr>
+</tbody></table>
+<p>I assumed all weapons were AR/RR imbues, and then had 9 appropriate tinkers added. A good tinkering calculator is here: <a rel="nofollow" class="external free" href="http://pwp.netcabo.pt/sergioloff/WepTinker.html">http://pwp.netcabo.pt/sergioloff/WepTinker.html</a>
+</p><p>Weapon Maxes can be found here: <a rel="nofollow" class="external free" href="http://www.emerald-order.com/plugins/loottracker_db_weapons.php">http://www.emerald-order.com/plugins/loottracker_db_weapons.php</a> .
+</p><p><br />
+I welcome questions and comments. PM me or say hello if you play on Frostfell.
+</p><p>Sneaky Percy / Erudine the Second
+</p></div><div id="catlinks" class="catlinks" data-mw="interface"><div id="mw-normal-catlinks" class="mw-normal-catlinks"><a class="acw-nolink">Category</a>: <ul><li><a href="/wiki/Category~3ACombat.html" title="Category:Combat">Combat</a></li></ul></div></div><div class="visualClear"></div></div></div>
+		<div class="visualClear"></div>
+	</div>
+	<div id="column-one" >
+		<h2>Navigation menu</h2>
+		<div class="portlet" id="p-logo" role="banner">
+			<a href="/wiki/Home.html" class="mw-wiki-logo"></a>
+		</div>
+		<div id="sidebar">
+		<div role="navigation" class="portlet" id="p-navigation"><h3>Navigation</h3><div class="pBody"><ul><li><a class="acw-nolink">Home</a></li><li><a class="acw-nolink">Quests</a></li><li><a class="acw-nolink">Creatures</a></li><li><a class="acw-nolink">Items</a></li><li><a class="acw-nolink">Locations</a></li><li><a class="acw-nolink">Tailoring</a></li><li><a class="acw-nolink">Patches</a></li><li><a class="acw-nolink">Live Events</a></li><li><a class="acw-nolink">Getting Started</a></li></ul></div></div><div role="search" class="portlet" id="p-search"><h3><label for="searchInput">Search</label></h3><div class="pBody" id="searchBody"><form action="/search.html" id="searchform"><input type="search" name="q" id="searchInput" placeholder="Search page titles" autocomplete="off"> <input type="submit" class="searchButton" value="Go"></form><div id="acw-suggest"></div></div></div>
+		</div>
+		<a href="#sidebar" title="Jump to navigation"
+			class="menu-toggle" id="sidebar-toggle"></a>
+		<a href="#p-personal" title="user tools"
+			class="menu-toggle" id="p-personal-toggle"></a>
+		<a href="#globalWrapper" title="back to top"
+			class="menu-toggle" id="globalWrapper-toggle"></a>
+	</div>
+	<!-- end of the left (by default at least) column -->
+	<div class="visualClear"></div>
+	<div id="footer" role="contentinfo"><ul id="f-list"><li>Archived copy of the Asheron's Call Community Wiki (ACCW, formerly acpedia.org). Text written by the ACCW community and contributors; Asheron's Call is a trademark of its owners. Read-only archive.</li></ul></div>
+</div>
+<script src="/static/search.js" defer></script></body>
+</html>

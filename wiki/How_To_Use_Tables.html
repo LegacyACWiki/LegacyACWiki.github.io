@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html class="client-nojs" lang="en" dir="ltr">
+<head>
+<meta charset="UTF-8">
+<title>How To Use Tables - Asheron&#x27;s Call Community Wiki</title>
+<meta name="ResourceLoaderDynamicStyles" content="">
+<meta name="format-detection" content="telephone=no">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes, minimum-scale=0.25, maximum-scale=5.0">
+<link rel="stylesheet" href="/static/wiki.css"><link rel="icon" href="/favicon.ico"></head>
+<body class="mediawiki ltr sitedir-ltr ns-0 ns-subject page-How_To_Use_Tables skin-monobook action-view"><div id="globalWrapper">
+	<div id="column-content">
+		<div id="content" class="mw-body" role="main"><a id="top"></a><h1 id="firstHeading" class="firstHeading mw-first-heading"><span class="mw-page-title-main">How To Use Tables</span></h1><div id="bodyContent" class="mw-body-content"><div id="siteSub">From Asheron&#x27;s Call Community Wiki</div><div id="contentSub"></div><div class="mw-content-ltr mw-parser-output" lang="en" dir="ltr"><p><i><b>Related topics:</b> <a href="/wiki/Help~3AContents.html" title="Help:Contents">Main Help</a>, <a href="https://en.wikipedia.org/wiki/Help:Table" class="extiw" title="wikipedia:Help:Table">Wikipedia Tables</a></i>
+</p>
+<div id="toc" class="toc" role="navigation" aria-labelledby="mw-toc-heading"><input type="checkbox" role="button" id="toctogglecheckbox" class="toctogglecheckbox" style="display:none" /><div class="toctitle" lang="en" dir="ltr"><h2 id="mw-toc-heading">Contents</h2><span class="toctogglespan"><label class="toctogglelabel" for="toctogglecheckbox"></label></span></div>
+<ul>
+<li class="toclevel-1 tocsection-1"><a href="#A_Simple_Example"><span class="tocnumber">1</span> <span class="toctext">A Simple Example</span></a>
+<ul>
+<li class="toclevel-2 tocsection-2"><a href="#Basic_Table_Wiki_Markup"><span class="tocnumber">1.1</span> <span class="toctext">Basic Table Wiki Markup</span></a></li>
+<li class="toclevel-2 tocsection-3"><a href="#Wikitable_Class"><span class="tocnumber">1.2</span> <span class="toctext">Wikitable Class</span></a></li>
+</ul>
+</li>
+<li class="toclevel-1 tocsection-4"><a href="#Colors"><span class="tocnumber">2</span> <span class="toctext">Colors</span></a></li>
+<li class="toclevel-1 tocsection-5"><a href="#Cell_Borders"><span class="tocnumber">3</span> <span class="toctext">Cell Borders</span></a></li>
+<li class="toclevel-1 tocsection-6"><a href="#Alignment"><span class="tocnumber">4</span> <span class="toctext">Alignment</span></a></li>
+<li class="toclevel-1 tocsection-7"><a href="#Sorting"><span class="tocnumber">5</span> <span class="toctext">Sorting</span></a></li>
+<li class="toclevel-1 tocsection-8"><a href="#Captions"><span class="tocnumber">6</span> <span class="toctext">Captions</span></a></li>
+<li class="toclevel-1 tocsection-9"><a href="#Nested_Tables"><span class="tocnumber">7</span> <span class="toctext">Nested Tables</span></a></li>
+<li class="toclevel-1 tocsection-10"><a href="#Colspan_and_Rowspan"><span class="tocnumber">8</span> <span class="toctext">Colspan and Rowspan</span></a></li>
+<li class="toclevel-1 tocsection-11"><a href="#Frames"><span class="tocnumber">9</span> <span class="toctext">Frames</span></a></li>
+<li class="toclevel-1 tocsection-12"><a href="#Decimal_Point_Alignment"><span class="tocnumber">10</span> <span class="toctext">Decimal Point Alignment</span></a></li>
+</ul>
+</div>
+<h2><span class="mw-headline" id="A_Simple_Example">A Simple Example</span></h2>
+<h3><span class="mw-headline" id="Basic_Table_Wiki_Markup">Basic Table Wiki Markup</span></h3>
+<h3><span class="mw-headline" id="Wikitable_Class">Wikitable Class</span></h3>
+<p>The "wikitable" class provides a nice looking table without having to remember or specify all the details each time you create a table. This is because the wikitable class in <a class="acw-nolink">MediaWiki:Common.css</a> contains a number of table.wikitable CSS style rules. These are all applied at once when you mark a table with this class. You can then add additional style rules if desired. These override the class's rules, allowing you to use the class style as a base and build up on it.
+</p>
+<table cellpadding="20">
+<tbody><tr valign="top">
+<td><b>Code:</b><br />
+<pre style="width:160px">{|class="wikitable"
+!A
+!B
+|-
+|100
+|200
+|}
+</pre>
+</td>
+<td><b>Result:</b><br />
+<table class="wikitable">
+<tbody><tr>
+<th>A
+</th>
+<th>B
+</th></tr>
+<tr>
+<td>100
+</td>
+<td>200
+</td></tr></tbody></table>
+</td></tr></tbody></table>
+<h2><span class="mw-headline" id="Colors">Colors</span></h2>
+<h2><span class="mw-headline" id="Cell_Borders">Cell Borders</span></h2>
+<h2><span class="mw-headline" id="Alignment">Alignment</span></h2>
+<h2><span class="mw-headline" id="Sorting">Sorting</span></h2>
+<p>Tables can be made sortable by adding <code>class="sortable"</code>. For more details see <a href="https://en.wikipedia.org/wiki/Help:Sorting" class="extiw" title="wikipedia:Help:Sorting">Help:Sorting</a>. If the table already has a class qualifier add sortable separated by a space, for example <code>class="wikitable sortable"</code>.
+</p>
+<table cellpadding="20">
+<tbody><tr valign="top">
+<td><b>Code:</b><br />
+<pre style="width:240px">{|class="wikitable sortable"
+!A&#160;!!B&#160;!!C
+|-
+|500 ||200 ||Cat
+|-
+|300 ||400 ||Aardvark
+|-
+|100 ||50 ||Yak
+|-
+|}
+</pre>
+</td>
+<td><b>Result:</b><br />
+<table class="wikitable sortable">
+<tbody><tr>
+<th>A</th>
+<th>B</th>
+<th>C
+</th></tr>
+<tr>
+<td>500</td>
+<td>200</td>
+<td>Cat
+</td></tr>
+<tr>
+<td>300</td>
+<td>400</td>
+<td>Aardvark
+</td></tr>
+<tr>
+<td>100</td>
+<td>50</td>
+<td>Yak
+</td></tr>
+</tbody></table>
+</td></tr></tbody></table>
+<h2><span class="mw-headline" id="Captions">Captions</span></h2>
+<h2><span class="mw-headline" id="Nested_Tables">Nested Tables</span></h2>
+<h2><span class="mw-headline" id="Colspan_and_Rowspan">Colspan and Rowspan</span></h2>
+<h2><span class="mw-headline" id="Frames">Frames</span></h2>
+<p>This example demonstrates how to use the "frame" attribute to control the borders around a table. The thickness of the lines can be specified using "border" and the width in pixels. The frame feature is only supported in modern browsers. The first nine examples change only the frame parameter, the last three also change the border:
+</p>
+<pre style="width:160px; align=center">{|frame="??"
+!A
+!B
+|-
+|100
+|200
+|}
+</pre>
+<table cellpadding="20">
+<tbody><tr align="center">
+<td>frame="border"<br /><br />
+<table frame="border">
+<tbody><tr>
+<th>A
+</th>
+<th>B
+</th></tr>
+<tr>
+<td>100
+</td>
+<td>200
+</td></tr></tbody></table>
+</td>
+<td>frame="above"<br /><br />
+<table frame="above">
+<tbody><tr>
+<th>A
+</th>
+<th>B
+</th></tr>
+<tr>
+<td>100
+</td>
+<td>200
+</td></tr></tbody></table>
+</td>
+<td>frame="below"<br /><br />
+<table frame="below">
+<tbody><tr>
+<th>A
+</th>
+<th>B
+</th></tr>
+<tr>
+<td>100
+</td>
+<td>200
+</td></tr></tbody></table>
+</td></tr>
+<tr align="center">
+<td>frame="hsides"<br /><br />
+<table frame="hsides">
+<tbody><tr>
+<th>A
+</th>
+<th>B
+</th></tr>
+<tr>
+<td>100
+</td>
+<td>200
+</td></tr></tbody></table>
+</td>
+<td>frame="vsides"<br /><br />
+<table frame="vsides">
+<tbody><tr>
+<th>A
+</th>
+<th>B
+</th></tr>
+<tr>
+<td>100
+</td>
+<td>200
+</td></tr></tbody></table>
+</td>
+<td>frame="lhs"<br /><br />
+<table frame="lhs">
+<tbody><tr>
+<th>A
+</th>
+<th>B
+</th></tr>
+<tr>
+<td>100
+</td>
+<td>200
+</td></tr></tbody></table>
+</td></tr>
+<tr align="center">
+<td>frame="rhs"<br /><br />
+<table frame="rhs">
+<tbody><tr>
+<th>A
+</th>
+<th>B
+</th></tr>
+<tr>
+<td>100
+</td>
+<td>200
+</td></tr></tbody></table>
+</td>
+<td>frame="box"<br /><br />
+<table frame="box">
+<tbody><tr>
+<th>A
+</th>
+<th>B
+</th></tr>
+<tr>
+<td>100
+</td>
+<td>200
+</td></tr></tbody></table>
+</td>
+<td>frame="void"<br /><br />
+<table frame="void">
+<tbody><tr>
+<th>A
+</th>
+<th>B
+</th></tr>
+<tr>
+<td>100
+</td>
+<td>200
+</td></tr></tbody></table>
+</td></tr>
+<tr align="center">
+<td>frame="border" border="3"<br /><br />
+<table frame="border" border="3">
+<tbody><tr>
+<th>A
+</th>
+<th>B
+</th></tr>
+<tr>
+<td>100
+</td>
+<td>200
+</td></tr></tbody></table>
+</td>
+<td>frame="hsides" border="2"<br /><br />
+<table frame="hsides" border="2">
+<tbody><tr>
+<th>A
+</th>
+<th>B
+</th></tr>
+<tr>
+<td>100
+</td>
+<td>200
+</td></tr></tbody></table>
+</td>
+<td>frame="vsides" border="3"<br /><br />
+<table frame="vsides" border="3">
+<tbody><tr>
+<th>A
+</th>
+<th>B
+</th></tr>
+<tr>
+<td>100
+</td>
+<td>200
+</td></tr></tbody></table>
+</td></tr></tbody></table>
+<h2><span class="mw-headline" id="Decimal_Point_Alignment">Decimal Point Alignment</span></h2></div><div id="catlinks" class="catlinks" data-mw="interface"><div id="mw-normal-catlinks" class="mw-normal-catlinks"><a class="acw-nolink">Categories</a>: <ul><li><a href="/wiki/Category~3AHelp.html" title="Category:Help">Help</a></li><li><a href="/wiki/Category~3AIn_Progress.html" title="Category:In Progress">In Progress</a></li></ul></div></div><div class="visualClear"></div></div></div>
+		<div class="visualClear"></div>
+	</div>
+	<div id="column-one" >
+		<h2>Navigation menu</h2>
+		<div class="portlet" id="p-logo" role="banner">
+			<a href="/wiki/Home.html" class="mw-wiki-logo"></a>
+		</div>
+		<div id="sidebar">
+		<div role="navigation" class="portlet" id="p-navigation"><h3>Navigation</h3><div class="pBody"><ul><li><a class="acw-nolink">Home</a></li><li><a class="acw-nolink">Quests</a></li><li><a class="acw-nolink">Creatures</a></li><li><a class="acw-nolink">Items</a></li><li><a class="acw-nolink">Locations</a></li><li><a class="acw-nolink">Tailoring</a></li><li><a class="acw-nolink">Patches</a></li><li><a class="acw-nolink">Live Events</a></li><li><a class="acw-nolink">Getting Started</a></li></ul></div></div><div role="search" class="portlet" id="p-search"><h3><label for="searchInput">Search</label></h3><div class="pBody" id="searchBody"><form action="/search.html" id="searchform"><input type="search" name="q" id="searchInput" placeholder="Search page titles" autocomplete="off"> <input type="submit" class="searchButton" value="Go"></form><div id="acw-suggest"></div></div></div>
+		</div>
+		<a href="#sidebar" title="Jump to navigation"
+			class="menu-toggle" id="sidebar-toggle"></a>
+		<a href="#p-personal" title="user tools"
+			class="menu-toggle" id="p-personal-toggle"></a>
+		<a href="#globalWrapper" title="back to top"
+			class="menu-toggle" id="globalWrapper-toggle"></a>
+	</div>
+	<!-- end of the left (by default at least) column -->
+	<div class="visualClear"></div>
+	<div id="footer" role="contentinfo"><ul id="f-list"><li>Archived copy of the Asheron's Call Community Wiki (ACCW, formerly acpedia.org). Text written by the ACCW community and contributors; Asheron's Call is a trademark of its owners. Read-only archive.</li></ul></div>
+</div>
+<script src="/static/search.js" defer></script></body>
+</html>

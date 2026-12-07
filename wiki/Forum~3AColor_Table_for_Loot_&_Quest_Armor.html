@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html class="client-nojs" lang="en" dir="ltr">
+<head>
+<meta charset="UTF-8">
+<title>Forum:Color Table for Loot &amp; Quest Armor - Asheron&#x27;s Call Community Wiki</title>
+<meta name="ResourceLoaderDynamicStyles" content="">
+<meta name="format-detection" content="telephone=no">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes, minimum-scale=0.25, maximum-scale=5.0">
+<link rel="stylesheet" href="/static/wiki.css"><link rel="icon" href="/favicon.ico"></head>
+<body class="mediawiki ltr sitedir-ltr ns-110 ns-subject page-Forum_Color_Table_for_Loot___Quest_Armor skin-monobook action-view"><div id="globalWrapper">
+	<div id="column-content">
+		<div id="content" class="mw-body" role="main"><a id="top"></a><h1 id="firstHeading" class="firstHeading mw-first-heading"><span class="mw-page-title-namespace">Forum</span><span class="mw-page-title-separator">:</span><span class="mw-page-title-main">Color Table for Loot &amp; Quest Armor</span></h1><div id="bodyContent" class="mw-body-content"><div id="siteSub">From Asheron&#x27;s Call Community Wiki</div><div id="contentSub"></div><div class="mw-content-ltr mw-parser-output" lang="en" dir="ltr"><div class="forumheader" style="margin-bottom: .25em">
+<table style="background-color:inherit;">
+<tbody><tr>
+<td><b>Forums:</b> <a href="/wiki/Forum~3AIndex.html" title="Forum:Index">Index</a> <b>→</b>
+</td>
+<td>
+<table style="background-color:inherit;">
+<tbody><tr>
+<td><a href="/wiki/Forum~3AGeneral.html" title="Forum:General">General</a>
+</td></tr></tbody></table>
+</td>
+<td><b>→</b> Color Table for Loot &#38; Quest Armor
+</td></tr></tbody></table></div>
+<p><br />
+</p>
+<dl><dd><table border="0" cellpadding="0" cellspacing="0" class="toccolours" style="float:none; padding: 5px 5px 5px 5px;">
+<tbody><tr>
+<td>
+<p>On the base of the original DCS color table, extended on Rhesus's page, I'm working on a sortable table for all the armor ingame (see <a class="acw-nolink">User:Sanddh/Sandbox</a>. This to make tailoring easier, since using the RGB for different Armor styles, different pieces can be matched better. Few questions:
+</p>
+<ul><li>The table is getting rather long, since there are over 7,000 colors used ingame. Not all are in the table, but still. How much can the wiki take? If it is not possible to keep it in one table, anyone have a suggestion on how to separate it in different tables?</li>
+<li>Of course, I will make references to the original sources, but I'm planning to extend the table with the colors I found ingame. To what extent is it problematic when it comes to licenses?</li>
+<li>The colors not in the table. I use DCS to obtain the AC ID number. Is there anyway to extract the RGB from an item?</li></ul>
+<p>Thx! --<a class="acw-nolink">Sanddh</a> 02:41, 4 September 2011 (EST)
+</p>
+</td></tr></tbody></table></dd></dl>
+<dl><dd><dl><dd><table border="0" cellpadding="0" cellspacing="0" class="toccolours" style="float:none; padding: 5px 5px 5px 5px;">
+<tbody><tr>
+<td>
+<p>Vtank can give you the hex for colors, select an item then type /vt propertydump to get any info you could possibly want for said item.
+<br />
+This is my olthoi celdon bp:
+</p>
+<ul><li>[VTank] Palette Entry 0: ID 0x000485, Ex Color: 393939, 216/24</li>
+<li>[VTank] Palette Entry 1: ID 0x00044D, Ex Color: A75D00, 186/12</li>
+<li>[VTank] Palette Entry 2: ID 0x00044D, Ex Color: BE8100, 174/12</li>
+<li>[VTank] Palette Entry 3: ID 0x001121, Ex Color: 0E0D0C, 174/66</li>
+<li>[VTank] Palette Entry 4: ID 0x001E30, Ex Color: 323232, 174/33</li>
+<li>[VTank] Palette Entry 5: ID 0x0015DF, Ex Color: 2D2D2D, 207/33</li></ul>
+<p>--<a class="acw-nolink">Immortalbob</a> 02:53, 4 September 2011 (EST)
+</p>
+</td></tr></tbody></table></dd></dl></dd></dl>
+<dl><dd><dl><dd><dl><dd><table border="0" cellpadding="0" cellspacing="0" class="toccolours" style="float:none; padding: 5px 5px 5px 5px;">
+<tbody><tr>
+<td>
+<p>Thx, it doesn't work 1 to 1 with the DCS-color system (my Slateblack bp (AC ID 1691), with only one color, has hex 000000 in Vtank and 262626 in DCS), but at least it will be an approximation of the colors. Though sometimes it does seem off, using the hex numbers in a graphic proggie and the image I see on screen. Verdalim dyed bunny slippers for example show a far darker shade (050803) by id-ing them with propertydump compared with taking a screening and doing some hovering with a graphics proggie. Playing around with the color palette of my graphics proggie showed that usually putting the light +38 approaches the DCS and the ingame colors more, so I'm using that value for now in the table, and will include the Vtank Palette ID and original hex.
+--<a class="acw-nolink">Sanddh</a> 04:20, 4 September 2011 (EST)
+</p>
+</td></tr></tbody></table></dd></dl></dd></dl></dd></dl>
+<dl><dd><table border="0" cellpadding="0" cellspacing="0" class="toccolours" style="float:none; padding: 5px 5px 5px 5px;">
+<tbody><tr>
+<td>
+<p>Ok, the basics are kinda done, thx to a friend who wrote a quick proggie to split the color channels from the hex. It will still need a huge notes section since I think I reached the limits of what can be done on the wiki without embedding widgets.<br />The goal still is for players to put in a certain ID/Palette and a tolerance, with the output of one or more IDs/palettes which are within that tolerance, so people can match different armor types and/or quest items, but for now random sorting, the human eye and external color calculators will have to do. It will still be only an approach to what armor will look like ingame, but ah well. <br />
+Question is, if it is usable, where to place it. Subpage of tailoring maybe?
+</p><p>--<a class="acw-nolink">Sanddh</a> 04:24, 8 September 2011 (EST)
+</p>
+</td></tr></tbody></table></dd></dl></div><div id="catlinks" class="catlinks" data-mw="interface"><div id="mw-normal-catlinks" class="mw-normal-catlinks"><a class="acw-nolink">Category</a>: <ul><li><a href="/wiki/Category~3AGeneral.html" title="Category:General">General</a></li></ul></div></div><div class="visualClear"></div></div></div>
+		<div class="visualClear"></div>
+	</div>
+	<div id="column-one" >
+		<h2>Navigation menu</h2>
+		<div class="portlet" id="p-logo" role="banner">
+			<a href="/wiki/Home.html" class="mw-wiki-logo"></a>
+		</div>
+		<div id="sidebar">
+		<div role="navigation" class="portlet" id="p-navigation"><h3>Navigation</h3><div class="pBody"><ul><li><a class="acw-nolink">Home</a></li><li><a class="acw-nolink">Quests</a></li><li><a class="acw-nolink">Creatures</a></li><li><a class="acw-nolink">Items</a></li><li><a class="acw-nolink">Locations</a></li><li><a class="acw-nolink">Tailoring</a></li><li><a class="acw-nolink">Patches</a></li><li><a class="acw-nolink">Live Events</a></li><li><a class="acw-nolink">Getting Started</a></li></ul></div></div><div role="search" class="portlet" id="p-search"><h3><label for="searchInput">Search</label></h3><div class="pBody" id="searchBody"><form action="/search.html" id="searchform"><input type="search" name="q" id="searchInput" placeholder="Search page titles" autocomplete="off"> <input type="submit" class="searchButton" value="Go"></form><div id="acw-suggest"></div></div></div>
+		</div>
+		<a href="#sidebar" title="Jump to navigation"
+			class="menu-toggle" id="sidebar-toggle"></a>
+		<a href="#p-personal" title="user tools"
+			class="menu-toggle" id="p-personal-toggle"></a>
+		<a href="#globalWrapper" title="back to top"
+			class="menu-toggle" id="globalWrapper-toggle"></a>
+	</div>
+	<!-- end of the left (by default at least) column -->
+	<div class="visualClear"></div>
+	<div id="footer" role="contentinfo"><ul id="f-list"><li>Archived copy of the Asheron's Call Community Wiki (ACCW, formerly acpedia.org). Text written by the ACCW community and contributors; Asheron's Call is a trademark of its owners. Read-only archive.</li></ul></div>
+</div>
+<script src="/static/search.js" defer></script></body>
+</html>

@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html class="client-nojs" lang="en" dir="ltr">
+<head>
+<meta charset="UTF-8">
+<title>Forum:Individual Creature Template (Atarax Jan 2009) - Asheron&#x27;s Call Community Wiki</title>
+<meta name="ResourceLoaderDynamicStyles" content="">
+<meta name="format-detection" content="telephone=no">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes, minimum-scale=0.25, maximum-scale=5.0">
+<link rel="stylesheet" href="/static/wiki.css"><link rel="icon" href="/favicon.ico"></head>
+<body class="mediawiki ltr sitedir-ltr ns-110 ns-subject page-Forum_Individual_Creature_Template__Atarax_Jan_2009_ skin-monobook action-view"><div id="globalWrapper">
+	<div id="column-content">
+		<div id="content" class="mw-body" role="main"><a id="top"></a><h1 id="firstHeading" class="firstHeading mw-first-heading"><span class="mw-page-title-namespace">Forum</span><span class="mw-page-title-separator">:</span><span class="mw-page-title-main">Individual Creature Template (Atarax Jan 2009)</span></h1><div id="bodyContent" class="mw-body-content"><div id="siteSub">From Asheron&#x27;s Call Community Wiki</div><div id="contentSub"></div><div class="mw-content-ltr mw-parser-output" lang="en" dir="ltr"><div class="forumheader" style="margin-bottom: .25em">
+<table style="background-color:inherit;">
+<tbody><tr>
+<td><b>Forums:</b> <a href="/wiki/Forum~3AIndex.html" title="Forum:Index">Index</a> <b>→</b>
+</td>
+<td>
+<table style="background-color:inherit;">
+<tbody><tr>
+<td><a href="/wiki/Forum~3AGeneral.html" title="Forum:General">General</a>
+</td></tr></tbody></table>
+</td>
+<td><b>→</b> Individual Creature Template (Atarax Jan 2009)
+</td></tr></tbody></table></div>
+<p><br />
+</p>
+<dl><dd><table border="0" cellpadding="0" cellspacing="0" class="toccolours" style="float:none; padding: 5px 5px 5px 5px;">
+<tbody><tr>
+<td>
+<p><i><b>To:</b> Tlosk</i><br />
+I was thinking the that you could use the Class Variable to dynamically build the [[Category:Creature Class]] portion. That would eliminate any edits required at the bottom of the page for a typical creature. --Atarax 13:21, 23 January 2009 (CST)
+</p>
+</td></tr></tbody></table></dd></dl>
+<dl><dd><dl><dd><table border="0" cellpadding="0" cellspacing="0" class="toccolours" style="float:none; padding: 5px 5px 5px 5px;">
+<tbody><tr>
+<td>
+<p><i><b>To:</b> Atarax</i><br />
+I've added that feature to the template, it can have it twice (at the bottom too), but it now automatically adds the Creature Category, the Class Category, and if there is a Subclass, that too. So you can just normally leave the bottom blank now when using the Creature page template and it will categorize itself according to what is put into the Class and Subclass fields.
+</p>
+</td></tr></tbody></table></dd></dl></dd></dl>
+<p><br />
+</p>
+<dl><dd><table border="0" cellpadding="0" cellspacing="0" class="toccolours" style="float:none; padding: 5px 5px 5px 5px;">
+<tbody><tr>
+<td>
+<p>The <a href="/wiki/Creature_Template.html" class="mw-redirect" title="Individual Creature Template">Individual Creature Template</a> has been significantly changed in form though not in substance. It now uses a template for the table that lets you fill out the data in line rather than amongst tons of formatting info. The notes section has been kept out of the wiki template because there's a lot of variability there and also for a technical reason (you can't have actual page sections like == Notes == within a wiki template because when you click on edit it will take you to the template page and not stay on the page where the template is being used. Also just to clarify, a <a href="/wiki/Page_Templates.html" title="Page Templates">Page Template</a> is what we use as a skeleton for an entire page, a <a href="/wiki/Wiki_Templates.html" title="Wiki Templates">Wiki Template</a> is a smaller section of formatting code that is used within a page. So a page template can contain several wiki templates as part of it.
+</p>
+</td></tr></tbody></table></dd></dl>
+<dl><dd><dl><dd><table border="0" cellpadding="0" cellspacing="0" class="toccolours" style="float:none; padding: 5px 5px 5px 5px;">
+<tbody><tr>
+<td>
+<p>I made two more tweaks, now any stat left blank will automatically show as&#160;?? so when go back to fill them in don't have to erase and for the xp just put the number. --<a class="acw-nolink">Tlosk</a> 06:37, 23 January 2009 (CST)
+</p>
+</td></tr></tbody></table></dd></dl></dd></dl>
+<dl><dd><dl><dd><dl><dd><table border="0" cellpadding="0" cellspacing="0" class="toccolours" style="float:none; padding: 5px 5px 5px 5px;">
+<tbody><tr>
+<td>
+<p><i><b>To:</b> Tlosk</i><br />
+Nice, those changes will work. Question... Can you use the variables in more than one page on the page? Like <i>Class</i>? Or is it a 1 to 1 relationship? The other suggestion I have is to change some of the wording at the bottom to make the <i>What Links Here</i> line be automated instead of relying on someone to properly pluralize it. So, by default even the <i>Class</i>, Maybe something like this:
+</p>
+<pre>* [[:Special:Whatlinkshere/{{PAGENAME}}|Locations]] where a {{PAGENAME}} can be found. 
+</pre>
+<p>--<a class="acw-nolink">Atarax</a> 16:35, 23 January 2009 (CST)
+</p>
+</td></tr></tbody></table></dd></dl></dd></dl></dd></dl>
+<dl><dd><dl><dd><dl><dd><dl><dd><dl><dd><table border="0" cellpadding="0" cellspacing="0" class="toccolours" style="float:none; padding: 5px 5px 5px 5px;">
+<tbody><tr>
+<td>
+<p><i><b>To:</b> Atarax</i><br />
+That's a good idea, to avoid agreement issues (a/an etc) I made it so it just says "* &lt;Name&gt; Locations." and added it the creature template. As I'm going through the old creature entries and changing them I've come across quite a few that were either missing the plural name all together or weren't pluralized so this will make it a lot better. 
+</p><p>For example:
+</p>
+<pre>{{Locations|{{PAGENAME}}}}
+</pre>
+<p>displays as:
+</p>
+<ul><li><a class="acw-nolink">Individual Creature Template (Atarax Jan 2009) Locations</a>. <small>(<a class="acw-nolink">Dungeons</a> | <a class="acw-nolink">Landscape Spawns</a> | <a class="acw-nolink">Points of Interest</a>)</small></li></ul>
+<p>--<a class="acw-nolink">Tlosk</a> 13:08, 23 January 2009 (CST)
+</p>
+</td></tr></tbody></table></dd></dl></dd></dl></dd></dl></dd></dl></dd></dl></div><div id="catlinks" class="catlinks" data-mw="interface"><div id="mw-normal-catlinks" class="mw-normal-catlinks"><a class="acw-nolink">Category</a>: <ul><li><a href="/wiki/Category~3AGeneral.html" title="Category:General">General</a></li></ul></div></div><div class="visualClear"></div></div></div>
+		<div class="visualClear"></div>
+	</div>
+	<div id="column-one" >
+		<h2>Navigation menu</h2>
+		<div class="portlet" id="p-logo" role="banner">
+			<a href="/wiki/Home.html" class="mw-wiki-logo"></a>
+		</div>
+		<div id="sidebar">
+		<div role="navigation" class="portlet" id="p-navigation"><h3>Navigation</h3><div class="pBody"><ul><li><a class="acw-nolink">Home</a></li><li><a class="acw-nolink">Quests</a></li><li><a class="acw-nolink">Creatures</a></li><li><a class="acw-nolink">Items</a></li><li><a class="acw-nolink">Locations</a></li><li><a class="acw-nolink">Tailoring</a></li><li><a class="acw-nolink">Patches</a></li><li><a class="acw-nolink">Live Events</a></li><li><a class="acw-nolink">Getting Started</a></li></ul></div></div><div role="search" class="portlet" id="p-search"><h3><label for="searchInput">Search</label></h3><div class="pBody" id="searchBody"><form action="/search.html" id="searchform"><input type="search" name="q" id="searchInput" placeholder="Search page titles" autocomplete="off"> <input type="submit" class="searchButton" value="Go"></form><div id="acw-suggest"></div></div></div>
+		</div>
+		<a href="#sidebar" title="Jump to navigation"
+			class="menu-toggle" id="sidebar-toggle"></a>
+		<a href="#p-personal" title="user tools"
+			class="menu-toggle" id="p-personal-toggle"></a>
+		<a href="#globalWrapper" title="back to top"
+			class="menu-toggle" id="globalWrapper-toggle"></a>
+	</div>
+	<!-- end of the left (by default at least) column -->
+	<div class="visualClear"></div>
+	<div id="footer" role="contentinfo"><ul id="f-list"><li>Archived copy of the Asheron's Call Community Wiki (ACCW, formerly acpedia.org). Text written by the ACCW community and contributors; Asheron's Call is a trademark of its owners. Read-only archive.</li></ul></div>
+</div>
+<script src="/static/search.js" defer></script></body>
+</html>

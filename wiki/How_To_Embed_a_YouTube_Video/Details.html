@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html class="client-nojs" lang="en" dir="ltr">
+<head>
+<meta charset="UTF-8">
+<title>How To Embed a YouTube Video/Details - Asheron&#x27;s Call Community Wiki</title>
+<meta name="ResourceLoaderDynamicStyles" content="">
+<meta name="format-detection" content="telephone=no">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes, minimum-scale=0.25, maximum-scale=5.0">
+<link rel="stylesheet" href="/static/wiki.css"><link rel="icon" href="/favicon.ico"></head>
+<body class="mediawiki ltr sitedir-ltr ns-0 ns-subject page-How_To_Embed_a_YouTube_Video_Details skin-monobook action-view"><div id="globalWrapper">
+	<div id="column-content">
+		<div id="content" class="mw-body" role="main"><a id="top"></a><h1 id="firstHeading" class="firstHeading mw-first-heading"><span class="mw-page-title-main">How To Embed a YouTube Video/Details</span></h1><div id="bodyContent" class="mw-body-content"><div id="siteSub">From Asheron&#x27;s Call Community Wiki</div><div id="contentSub"></div><div class="mw-content-ltr mw-parser-output" lang="en" dir="ltr"><table border="0" cellpadding="8" align="right">
+<tbody><tr>
+<td><div id="toc" class="toc" role="navigation" aria-labelledby="mw-toc-heading"><input type="checkbox" role="button" id="toctogglecheckbox" class="toctogglecheckbox" style="display:none" /><div class="toctitle" lang="en" dir="ltr"><h2 id="mw-toc-heading">Contents</h2><span class="toctogglespan"><label class="toctogglelabel" for="toctogglecheckbox"></label></span></div>
+<ul>
+<li class="toclevel-1 tocsection-1"><a href="#What_video_sites_are_supported?"><span class="tocnumber">1</span> <span class="toctext">What video sites are supported?</span></a></li>
+<li class="toclevel-1 tocsection-2"><a href="#How_do_I_add_a_YouTube_video?"><span class="tocnumber">2</span> <span class="toctext">How do I add a YouTube video?</span></a></li>
+<li class="toclevel-1 tocsection-3"><a href="#Can_I_display_the_video_at_a_smaller_size?"><span class="tocnumber">3</span> <span class="toctext">Can I display the video at a smaller size?</span></a></li>
+<li class="toclevel-1 tocsection-4"><a href="#Can_I_add_a_caption?"><span class="tocnumber">4</span> <span class="toctext">Can I add a caption?</span></a></li>
+<li class="toclevel-1 tocsection-5"><a href="#Can_I_center_the_video,_or_move_it_to_the_right?"><span class="tocnumber">5</span> <span class="toctext">Can I center the video, or move it to the right?</span></a></li>
+<li class="toclevel-1 tocsection-6"><a href="#Other_usable_video_sites"><span class="tocnumber">6</span> <span class="toctext">Other usable video sites</span></a></li>
+<li class="toclevel-1 tocsection-7"><a href="#Examples_of_embedded_video"><span class="tocnumber">7</span> <span class="toctext">Examples of embedded video</span></a></li>
+</ul>
+</div>
+</td></tr>
+</tbody></table>
+<p>This page documents how to use the older YouTube video extension (which was adapted to embed videos from several other sites) on any page using simple code. The video is not uploaded to ACCWiki, but <i>embedded</i>, meaning it is stored on YouTube, then called from there to be viewed on ACCWiki. Clicking the YouTube logo in the lower right of a playing video will take you to the YouTube page for that video.
+</p>
+<h2><span id="What_video_sites_are_supported.3F"></span><span class="mw-headline" id="What_video_sites_are_supported?">What video sites are supported?</span></h2>
+<p>This extension allows the embedding of videos from <a rel="nofollow" class="external text" href="http://www.youtube.com">YouTube</a>, <a rel="nofollow" class="external text" href="http://video.google.com/">Google Video</a>, <a rel="nofollow" class="external text" href="http://www.archive.org/details/movies">Archive.org</a>, <a rel="nofollow" class="external text" href="http://blip.tv/">Blip.tv</a> and <a rel="nofollow" class="external text" href="http://www.gametrailers.com/">GameTrailers.com</a>, as well as <a rel="nofollow" class="external text" href="http://www.tangler.com/">Tangler forums</a>.
+</p>
+<h2><span id="How_do_I_add_a_YouTube_video.3F"></span><span class="mw-headline" id="How_do_I_add_a_YouTube_video?">How do I add a YouTube video?</span></h2>
+<p>To add a YouTube video, you need the id code for the video. The easiest way to find this is to look at the URL of the You Tube page for the video. The string of letters and numbers after "v=" in the URL is the id code. So for the URL: <b>http://www.youtube.com/watch?v=lVuXnUr2VUQ</b> the id code would be <b>lVuXnUr2VUQ</b>. If you aren't sure what to use, you can add the whole url in place of the id code.
+</p><p>YouTube videos are embedded using two tags, with the id code for the video you want to show between them:
+</p>
+<pre><code>&lt;youtube&gt;id code&lt;/youtube&gt;</code> 
+</pre>
+<p>"id code" is the code from the URL.  So in our example, you would use:
+</p>
+<pre><code>&lt;youtube&gt;lVuXnUr2VUQ&lt;/youtube&gt;</code> 
+</pre>
+<h2><span id="Can_I_display_the_video_at_a_smaller_size.3F"></span><span class="mw-headline" id="Can_I_display_the_video_at_a_smaller_size?">Can I display the video at a smaller size?</span></h2>
+<p>You can change the width and height of the video box, to a maximum of 640x385 pixels. For best results, the height should be about 3/5 (60%) of the width.  Some examples of good ratios include 200x120, 375x275, and 500x300.  
+</p><p>If you specify width <i>and</i> height, and those settings are not in proportion to the YouTube screen, then you will have empty space around the video.  In most cases, the width determines the screen size in this situation.
+</p>
+<ul><li>Width is controlled with <code>width="xxx"</code>, where xxx is the number of pixels.  The default is 640 pixels.</li>
+<li>Height is controlled in the same way with <code>height="xxx"</code>.  The default is 385 pixels.</li></ul>
+<p>A full example would be:
+</p>
+<pre><code>&lt;youtube width="200" height="120"&gt;lVuXnUr2VUQ&lt;/youtube&gt;</code>
+</pre>
+<table width="90%">
+<tbody><tr style="vertical-align:top; text-align:center;">
+<td>width="500" height="300":<br />
+<p>&lt;youtube width="500" height="300"&gt;lVuXnUr2VUQ&lt;/youtube&gt;
+</p>
+</td>
+<td>width="375" height="225":<br />
+<p>&lt;youtube width="375" height="225"&gt;lVuXnUr2VUQ&lt;/youtube&gt;
+</p>
+</td>
+<td>width="200" height="120":<br />
+<p>&lt;youtube width="200" height="120"&gt;lVuXnUr2VUQ&lt;/youtube&gt;
+</p>
+</td></tr></tbody></table>
+<h2><span id="Can_I_add_a_caption.3F"></span><span class="mw-headline" id="Can_I_add_a_caption?">Can I add a caption?</span></h2>
+<p>You can add a caption to a video using the image thumbnail styles.  You can use all normal wikitext formatting in your caption.
+</p><p>The basic form is:
+</p>
+<pre>&lt;div&gt;
+&lt;div class="thumbcaption"&gt;CAPTION&lt;/div&gt;
+&lt;youtube width="200" height="120"&gt;ID&lt;/youtube&gt;
+&lt;/div&gt;
+</pre>
+<p>This code places the caption, in a smaller font, below the video:
+</p>
+<pre>&lt;div class="thumb tright" style="width:256px;"&gt; 
+&lt;div class="thumbinner"&gt;
+&lt;youtube width="200" height="120"&gt;ID&lt;/youtube&gt;
+&lt;div class="thumbcaption"&gt;
+CAPTION
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+</pre>
+<h2><span id="Can_I_center_the_video.2C_or_move_it_to_the_right.3F"></span><span class="mw-headline" id="Can_I_center_the_video,_or_move_it_to_the_right?">Can I center the video, or move it to the right?</span></h2>
+<div class="thumb tright" style="width:256px;">
+<div class="thumbinner">
+<div class="thumbcaption">This is an important caption.</div>
+<p>&lt;youtube width="200" height="120"&gt;lVuXnUr2VUQ&lt;/youtube&gt;
+</p>
+</div>
+</div>
+<p>You can control video placement using the image thumbnail style.
+</p><p>In this example you can add a video with a width of 250px, float it to the right of the page, and add a caption at the top. Simply edit the ID and CAPTION and pixel sizes to suit. 
+</p>
+<pre>&lt;div class="thumb tright" style="width:256px;"&gt;
+&lt;div class="thumbinner"&gt;
+&lt;div class="thumbcaption"&gt;CAPTION&lt;/div&gt;
+&lt;youtube width="200" height="120"&gt;ID&lt;/youtube&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+</pre>
+<h2><span class="mw-headline" id="Other_usable_video_sites">Other usable video sites</span></h2>
+<p>The video extension also supports several other video hosting sites. Replace "id" with the unique identifier each site uses in their URLs.
+</p>
+<dl><dt>Google Video</dt></dl>
+<ul><li><code>&lt;gvideo gvid="id" width="width" height="height" /&gt;</code></li>
+<li><code>&lt;gvideo width height&gt;id&lt;/&gt;</code></li></ul>
+<dl><dt>Archive.org audio and video</dt></dl>
+<ul><li><code>&lt;aovideo aovid width height /&gt;</code></li>
+<li><code>&lt;aoaudio aoaid width height /&gt;</code></li></ul>
+<dl><dt>GameTrailers.com video</dt></dl>
+<ul><li><code>&lt;gtrailer gtid="id"/&gt;</code></li>
+<li><code>&lt;gtrailer&gt;id&lt;/gtrailer&gt;</code></li></ul>
+<dl><dt>Tangler forum</dt></dl>
+<ul><li><code>&lt;tangler tid gid /&gt;</code></li>
+<li><code>&lt;tangler&gt; tid | gid &lt;/tangler&gt;</code></li>
+<li><code>&lt;tangler&gt;id=xxx|gid=xxx&lt;/tangler&gt;</code></li></ul>
+<h2><span class="mw-headline" id="Examples_of_embedded_video">Examples of embedded video</span></h2>
+<ul><li><a href="/wiki/Category~3AVideo.html" title="Category:Video">Category:Video</a></li></ul></div><div id="catlinks" class="catlinks" data-mw="interface"><div id="mw-normal-catlinks" class="mw-normal-catlinks"><a class="acw-nolink">Category</a>: <ul><li><a href="/wiki/Category~3AHelp.html" title="Category:Help">Help</a></li></ul></div></div><div class="visualClear"></div></div></div>
+		<div class="visualClear"></div>
+	</div>
+	<div id="column-one" >
+		<h2>Navigation menu</h2>
+		<div class="portlet" id="p-logo" role="banner">
+			<a href="/wiki/Home.html" class="mw-wiki-logo"></a>
+		</div>
+		<div id="sidebar">
+		<div role="navigation" class="portlet" id="p-navigation"><h3>Navigation</h3><div class="pBody"><ul><li><a class="acw-nolink">Home</a></li><li><a class="acw-nolink">Quests</a></li><li><a class="acw-nolink">Creatures</a></li><li><a class="acw-nolink">Items</a></li><li><a class="acw-nolink">Locations</a></li><li><a class="acw-nolink">Tailoring</a></li><li><a class="acw-nolink">Patches</a></li><li><a class="acw-nolink">Live Events</a></li><li><a class="acw-nolink">Getting Started</a></li></ul></div></div><div role="search" class="portlet" id="p-search"><h3><label for="searchInput">Search</label></h3><div class="pBody" id="searchBody"><form action="/search.html" id="searchform"><input type="search" name="q" id="searchInput" placeholder="Search page titles" autocomplete="off"> <input type="submit" class="searchButton" value="Go"></form><div id="acw-suggest"></div></div></div>
+		</div>
+		<a href="#sidebar" title="Jump to navigation"
+			class="menu-toggle" id="sidebar-toggle"></a>
+		<a href="#p-personal" title="user tools"
+			class="menu-toggle" id="p-personal-toggle"></a>
+		<a href="#globalWrapper" title="back to top"
+			class="menu-toggle" id="globalWrapper-toggle"></a>
+	</div>
+	<!-- end of the left (by default at least) column -->
+	<div class="visualClear"></div>
+	<div id="footer" role="contentinfo"><ul id="f-list"><li>Archived copy of the Asheron's Call Community Wiki (ACCW, formerly acpedia.org). Text written by the ACCW community and contributors; Asheron's Call is a trademark of its owners. Read-only archive.</li></ul></div>
+</div>
+<script src="/static/search.js" defer></script></body>
+</html>

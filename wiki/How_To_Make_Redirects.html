@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html class="client-nojs" lang="en" dir="ltr">
+<head>
+<meta charset="UTF-8">
+<title>How To Make Redirects - Asheron&#x27;s Call Community Wiki</title>
+<meta name="ResourceLoaderDynamicStyles" content="">
+<meta name="format-detection" content="telephone=no">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes, minimum-scale=0.25, maximum-scale=5.0">
+<link rel="stylesheet" href="/static/wiki.css"><link rel="icon" href="/favicon.ico"></head>
+<body class="mediawiki ltr sitedir-ltr ns-0 ns-subject page-How_To_Make_Redirects skin-monobook action-view"><div id="globalWrapper">
+	<div id="column-content">
+		<div id="content" class="mw-body" role="main"><a id="top"></a><h1 id="firstHeading" class="firstHeading mw-first-heading"><span class="mw-page-title-main">How To Make Redirects</span></h1><div id="bodyContent" class="mw-body-content"><div id="siteSub">From Asheron&#x27;s Call Community Wiki</div><div id="contentSub"></div><div class="mw-content-ltr mw-parser-output" lang="en" dir="ltr"><table border="0" cellpadding="8" align="right">
+<tbody><tr>
+<td><div id="toc" class="toc" role="navigation" aria-labelledby="mw-toc-heading"><input type="checkbox" role="button" id="toctogglecheckbox" class="toctogglecheckbox" style="display:none" /><div class="toctitle" lang="en" dir="ltr"><h2 id="mw-toc-heading">Contents</h2><span class="toctogglespan"><label class="toctogglelabel" for="toctogglecheckbox"></label></span></div>
+<ul>
+<li class="toclevel-1 tocsection-1"><a href="#Redirect_a_Search_Term"><span class="tocnumber">1</span> <span class="toctext">Redirect a Search Term</span></a></li>
+<li class="toclevel-1 tocsection-2"><a href="#Redirect_an_Image"><span class="tocnumber">2</span> <span class="toctext">Redirect an Image</span></a></li>
+<li class="toclevel-1 tocsection-3"><a href="#Redirect_a_Misspelling"><span class="tocnumber">3</span> <span class="toctext">Redirect a Misspelling</span></a></li>
+<li class="toclevel-1 tocsection-4"><a href="#Categorize_a_Redirect"><span class="tocnumber">4</span> <span class="toctext">Categorize a Redirect</span></a></li>
+</ul>
+</div>
+</td></tr>
+</tbody></table>
+<h2><span class="mw-headline" id="Redirect_a_Search_Term">Redirect a Search Term</span></h2>
+<p>This may serve as some help to those of you who are unsure of how to create redirects (i.e: when someone searches for "alch" and there exists a page for Alchemy they will see a page does not exist page, however you can create a page that redirects a search for "alch" to the Alchemy page.
+</p>
+<figure class="mw-halign-right" typeof="mw:File/Thumb"><a href="/images/f/f1/Redirect1.gif" class="mw-file-description"><img src="/images/thumb/f/f1/Redirect1.gif/500px-Redirect1.gif" width="500" height="127" class="mw-file-element" /></a><figcaption> Example search result for "alch"</figcaption></figure>
+<p><br />
+To accomplish this, first you would search for "alch", then you would choose create this page.
+</p><p>You would then add the following code to the "alch" page:
+</p>
+<hr />
+<p><code>#Redirect [[Alchemy]]</code>
+</p>
+<hr />
+<p>Now whenever a user searched for the term "alch" they would get the Alchemy page instead.
+</p><p>This has many, many practical uses and serves to make navigating a good wiki much more streamlined, so when you create a page that has common abbreviations, consider redirecting those abbreviations to your intended content page.
+</p>
+<h2><span class="mw-headline" id="Redirect_an_Image">Redirect an Image</span></h2>
+<p>Previously you could add a redirect to an image's file page and then clicking on the image anywhere it was used would send you to the redirect rather than the file page. After the upgrade to Mediawiki 1.14 this no longer works.
+</p><p>Instead you can now use the link parameter to direct to another page when the image is clicked. This parameter must be set each time the image is used. Some templates will automatically set this parameter, such as <tt><a class="acw-nolink">{{Icon}}</a></tt>.
+</p><p>For example:
+</p>
+<pre>[[File:Pyreal Mote Icon.png|link=Pyreal Mote]] [[File:Pyreal Mote Icon.png|link=Golem]]
+</pre>
+<p>would display as:
+</p><p><span class="mw-default-size" typeof="mw:File"><a href="/wiki/Pyreal_Mote.html" title="Pyreal Mote"><img src="/images/6/6c/Pyreal_Mote_Icon.png" width="32" height="32" class="mw-file-element" /></a></span> <span class="mw-default-size" typeof="mw:File"><a href="/wiki/Golem.html" title="Golem"><img src="/images/6/6c/Pyreal_Mote_Icon.png" width="32" height="32" class="mw-file-element" /></a></span>
+</p><p>Note that even though the same image is used both times, the first image will take you to <a href="/wiki/Pyreal_Mote.html" title="Pyreal Mote">Pyreal Mote</a> when clicked while the second will take you to <a href="/wiki/Golem.html" title="Golem">Golem</a>. The popup text will always the same as the link. See <a href="/wiki/How_To_Use_Images.html" title="How To Use Images">How To Use Images</a> for more information.
+</p>
+<h2><span class="mw-headline" id="Redirect_a_Misspelling">Redirect a Misspelling</span></h2>
+<p>In general redirects for misspellings are discouraged, however you are free to use your judgment in deciding whether it would be a good idea in a specific case.
+</p>
+<h2><span class="mw-headline" id="Categorize_a_Redirect">Categorize a Redirect</span></h2>
+<p>In some situations it may be desirable to categorize individual redirects. For example, alternative names of quests may redirect to a single writeup but it would be desirable to categorize each name as a quest. This way all the name variations will show up when searching through <a href="/wiki/Category~3AQuest.html" title="Category:Quest">Category:Quest</a>. Another example would be categorizing Acid Lure I to VI each as <a href="/wiki/Category~3AItem_Enchantment_Spell.html" title="Category:Item Enchantment Spell">Category:Item Enchantment Spell</a> even though they all redirect to the Spell List page <a href="/wiki/Acid_Lure_(Spell).html" title="Acid Lure (Spell)">Acid Lure (Spell)</a>.
+</p><p><b>Warning:</b> The mediawiki parsing engine will ignore any text past the first line of a redirect page. This means all category tags must be on the same line as the redirect or they will be ignored.
+</p>
+<pre>CORRECT:
+#Redirect [[Acid Lure (Spell)]][[Category:Item Enchantment Spell]]
+INCORRECT (WILL NOT BE CATEGORIZED):
+#Redirect [[Acid Lure (Spell)]]
+[[Category:Item Enchantment Spell]]
+</pre></div><div id="catlinks" class="catlinks" data-mw="interface"><div id="mw-normal-catlinks" class="mw-normal-catlinks"><a class="acw-nolink">Category</a>: <ul><li><a href="/wiki/Category~3AHelp.html" title="Category:Help">Help</a></li></ul></div></div><div class="visualClear"></div></div></div>
+		<div class="visualClear"></div>
+	</div>
+	<div id="column-one" >
+		<h2>Navigation menu</h2>
+		<div class="portlet" id="p-logo" role="banner">
+			<a href="/wiki/Home.html" class="mw-wiki-logo"></a>
+		</div>
+		<div id="sidebar">
+		<div role="navigation" class="portlet" id="p-navigation"><h3>Navigation</h3><div class="pBody"><ul><li><a class="acw-nolink">Home</a></li><li><a class="acw-nolink">Quests</a></li><li><a class="acw-nolink">Creatures</a></li><li><a class="acw-nolink">Items</a></li><li><a class="acw-nolink">Locations</a></li><li><a class="acw-nolink">Tailoring</a></li><li><a class="acw-nolink">Patches</a></li><li><a class="acw-nolink">Live Events</a></li><li><a class="acw-nolink">Getting Started</a></li></ul></div></div><div role="search" class="portlet" id="p-search"><h3><label for="searchInput">Search</label></h3><div class="pBody" id="searchBody"><form action="/search.html" id="searchform"><input type="search" name="q" id="searchInput" placeholder="Search page titles" autocomplete="off"> <input type="submit" class="searchButton" value="Go"></form><div id="acw-suggest"></div></div></div>
+		</div>
+		<a href="#sidebar" title="Jump to navigation"
+			class="menu-toggle" id="sidebar-toggle"></a>
+		<a href="#p-personal" title="user tools"
+			class="menu-toggle" id="p-personal-toggle"></a>
+		<a href="#globalWrapper" title="back to top"
+			class="menu-toggle" id="globalWrapper-toggle"></a>
+	</div>
+	<!-- end of the left (by default at least) column -->
+	<div class="visualClear"></div>
+	<div id="footer" role="contentinfo"><ul id="f-list"><li>Archived copy of the Asheron's Call Community Wiki (ACCW, formerly acpedia.org). Text written by the ACCW community and contributors; Asheron's Call is a trademark of its owners. Read-only archive.</li></ul></div>
+</div>
+<script src="/static/search.js" defer></script></body>
+</html>

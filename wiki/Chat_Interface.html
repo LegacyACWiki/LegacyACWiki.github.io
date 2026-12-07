@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html class="client-nojs" lang="en" dir="ltr">
+<head>
+<meta charset="UTF-8">
+<title>Chat Interface - Asheron&#x27;s Call Community Wiki</title>
+<meta name="ResourceLoaderDynamicStyles" content="">
+<meta name="format-detection" content="telephone=no">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes, minimum-scale=0.25, maximum-scale=5.0">
+<link rel="stylesheet" href="/static/wiki.css"><link rel="icon" href="/favicon.ico"></head>
+<body class="mediawiki ltr sitedir-ltr ns-0 ns-subject page-Chat_Interface skin-monobook action-view"><div id="globalWrapper">
+	<div id="column-content">
+		<div id="content" class="mw-body" role="main"><a id="top"></a><h1 id="firstHeading" class="firstHeading mw-first-heading"><span class="mw-page-title-main">Chat Interface</span></h1><div id="bodyContent" class="mw-body-content"><div id="siteSub">From Asheron&#x27;s Call Community Wiki</div><div id="contentSub"></div><div class="mw-content-ltr mw-parser-output" lang="en" dir="ltr"><p><i><b>Related topics:</b> <a href="/wiki/User_Interface.html" title="User Interface">User Interface</a></i>
+</p><p>This is a general guide to chat in AC and the commands used. For a full list of all possible commands that can be entered into the interface, see the <a href="/wiki/Commands.html" title="Commands">Commands</a> section.
+</p>
+<div id="toc" class="toc" role="navigation" aria-labelledby="mw-toc-heading"><input type="checkbox" role="button" id="toctogglecheckbox" class="toctogglecheckbox" style="display:none" /><div class="toctitle" lang="en" dir="ltr"><h2 id="mw-toc-heading">Contents</h2><span class="toctogglespan"><label class="toctogglelabel" for="toctogglecheckbox"></label></span></div>
+<ul>
+<li class="toclevel-1 tocsection-1"><a href="#Chat_Channels"><span class="tocnumber">1</span> <span class="toctext">Chat Channels</span></a>
+<ul>
+<li class="toclevel-2 tocsection-2"><a href="#Local_Chat_Channel"><span class="tocnumber">1.1</span> <span class="toctext">Local Chat Channel</span></a></li>
+<li class="toclevel-2 tocsection-3"><a href="#Global_Chat_Channels"><span class="tocnumber">1.2</span> <span class="toctext">Global Chat Channels</span></a></li>
+<li class="toclevel-2 tocsection-4"><a href="#Joining_and_Leaving_a_Global_Channel"><span class="tocnumber">1.3</span> <span class="toctext">Joining and Leaving a Global Channel</span></a></li>
+<li class="toclevel-2 tocsection-5"><a href="#Talking_in_a_Global_Channel"><span class="tocnumber">1.4</span> <span class="toctext">Talking in a Global Channel</span></a></li>
+</ul>
+</li>
+<li class="toclevel-1 tocsection-6"><a href="#Squelching"><span class="tocnumber">2</span> <span class="toctext">Squelching</span></a></li>
+<li class="toclevel-1 tocsection-7"><a href="#Chat_Windows"><span class="tocnumber">3</span> <span class="toctext">Chat Windows</span></a></li>
+<li class="toclevel-1 tocsection-8"><a href="#Click_Name_to_Tell"><span class="tocnumber">4</span> <span class="toctext">Click Name to Tell</span></a></li>
+<li class="toclevel-1 tocsection-9"><a href="#Images"><span class="tocnumber">5</span> <span class="toctext">Images</span></a></li>
+<li class="toclevel-1 tocsection-10"><a href="#See_also"><span class="tocnumber">6</span> <span class="toctext">See also</span></a></li>
+<li class="toclevel-1 tocsection-11"><a href="#Update_History"><span class="tocnumber">7</span> <span class="toctext">Update History</span></a></li>
+</ul>
+</div>
+<h2><span class="mw-headline" id="Chat_Channels">Chat Channels</span></h2>
+<h3><span class="mw-headline" id="Local_Chat_Channel">Local Chat Channel</span></h3>
+<p>The local chat channel is the original and standard method of communication within the game.  It consists messages from players and NPCs near the player's current location.  The local chat channel cannot be used with /join or /leave like the other global channels, but it can be turned on or off using the config options.
+</p>
+<h3><span class="mw-headline" id="Global_Chat_Channels">Global Chat Channels</span></h3>
+<table class="wikitable">
+<tbody><tr>
+<th>Channel
+</th>
+<th>Default
+</th>
+<th><a href="/wiki/Options_Panel.html#Chat" title="Options Panel">Checkbox Text</a>
+</th>
+<th>Tool Tip
+</th>
+<th>Chat Prefixes
+</th>
+<th>Tag
+</th></tr>
+<tr>
+<td>General</td>
+<td>On</td>
+<td>Listen to General Chat.</td>
+<td>When this option is enabled, you can hear and speak on the global General chat channel. This channel is for general discussions about Asheron's Call.</td>
+<td>general, cg</td>
+<td>[General]
+</td></tr>
+<tr>
+<td>Trade</td>
+<td>On</td>
+<td>Listen to Trade Chat.</td>
+<td>When this option is enabled, you can hear and speak on the global Trade chat channel. This channel is for arranging in-game trades with other players.</td>
+<td>trade, ct</td>
+<td>[Trade]
+</td></tr>
+<tr>
+<td>LFG</td>
+<td>On</td>
+<td>Listen to LFG Chat.</td>
+<td>When this option is enabled, you can hear and speak on the global Looking For Group chat channel. This channel helps you find other players to adventure with.</td>
+<td>lfg, clfg</td>
+<td>[LFG]
+</td></tr>
+<tr>
+<td>Roleplay</td>
+<td>Off</td>
+<td>Listen to Roleplay Chat.</td>
+<td>When this option is enabled, you can hear and speak on the global Roleplay chat channel. This channel is for in-character roleplaying and for discussions about roleplaying in Asheron's Call.</td>
+<td>roleplay, crp</td>
+<td>[Roleplay]
+</td></tr>
+<tr>
+<td>Society</td>
+<td>Off</td>
+<td>Listen to Society Chat.</td>
+<td>When this option is enabled, you can hear and speak on the global <a href="/wiki/Societies_of_Dereth.html" title="Societies of Dereth">Society</a> chat channel. This channel is for coordination Society based quests and for discussions about your Society affiliation in Asheron's Call.</td>
+<td>society, soc</td>
+<td>[Society]
+</td></tr></tbody></table>
+<h3><span class="mw-headline" id="Joining_and_Leaving_a_Global_Channel">Joining and Leaving a Global Channel</span></h3>
+<p>All global channels can be joined and/or left in one of two ways:
+</p><p>Through a checkbox in the Character Settings tab of the Options UI Panel. Note that this change takes effect as soon as the checkbox is used; the Apply button does not need to be pressed before this change takes effect.
+</p><p>Through a text command:
+</p>
+<ul><li>/join [channel name]</li>
+<li>/leave [channel name]</li></ul>
+<p>The text command is just a shortcut to the UI checkbox, and it sets the checkbox as appropriate. The player will see a confirmation message (the society channel does not have a confirmation message) in their chat area when they have entered or left a channel using either text commands or the interface checkboxes:
+</p><p>For example <i>/join general</i> will result in the following text message appearing:
+</p>
+<dl><dd><font color="green">You have entered the General channel.</font></dd></dl>
+<p>And typing <i>/leave general</i> will result in the following message:
+</p>
+<dl><dd><font color="green">You have left the General channel.</font></dd></dl>
+<p>See the Global Chat Channel Summary above for channel names and tags.
+</p><p>Players are automatically joined to any channels that they have checked when they login, and they will also see the join messages on login.
+</p>
+<h3><span class="mw-headline" id="Talking_in_a_Global_Channel">Talking in a Global Channel</span></h3>
+<p>Players can prefix any text they wish to send to the channel with the command symbol (/ or @) and the channel name. For instance, the following will send the message to the trade channel.
+</p><p>@ct I have Elysa's Crystal that I'm willing to trade for 4 MMDs!
+</p><p>In addition, players can also set their Chat Bar menu so that everything they type without a prefix automatically goes to the selected channel.
+</p><p>You may also join or leave a channel by selecting it from your <a href="/wiki/Options_Panel.html#Character_Options" title="Options Panel">Character Options panel</a>, under Chat.
+</p><p>Note that players can only send text to a channel if they are currently listening to it. Players who attempt to send text to a channel that they are not listening to will see the message:
+</p>
+<dl><dd><font color="green">You are not listening to the Trade channel!</font></dd></dl>
+<p>When a player receives text from a global channel, that text will be prefixed by a channel tag (detailed below) and the name of the character who sent the text. For instance, other players listening to the trade channel when I sent the text above will see:
+</p><p>[Trade] Mor'gan says, "I have Elysa's Crystal that I'm willing to trade for 4 MMDs!"
+</p><p>All global channels will display in the same text color: a kind of blue-grey.
+</p>
+<h2><span class="mw-headline" id="Squelching">Squelching</span></h2>
+<p>Squelching rules apply to text in global chat channels in the same way that they apply to text sent in open local chat ("says"). That is, if I have a character is explicitly squelched, I will never see anything that that character says. If I have the character's account squelched, I will not see things that other characters on that account say as well.
+</p>
+<h2><span class="mw-headline" id="Chat_Windows">Chat Windows</span></h2>
+<p>Clicking the four numbered buttons to the left of the interface will toggle a floating chat window that can be dragged around the 3D area and resized at will. The size and position of each window will be saved for each character. The floating chat windows are translucent; in normal circumstances, items can be selected through the window, and hovering the mouse over the chat window will darken it and cause it to intercept mouse clicks.
+</p><p>By default, all text types are displayed in the main chat window and no chat types are displayed in the floating windows. The player can, however, open the new Chat tab in the Options panel to select which types of chat display in which windows. Players may choose to display the following types of text in any (or no) windows:
+</p>
+<ul><li>Area Chat (@say, @emote)</li>
+<li>Private Chat (@tell)</li>
+<li>Fellowship</li>
+<li>Allegiance (includes Allegiance Broadcast)</li>
+<li>General</li>
+<li>Trade</li>
+<li>LFG</li>
+<li>Roleplay</li>
+<li>Combat (not including magic)</li>
+<li>Magic</li></ul>
+<p>Gameplay (includes Recall, Craft, Advancement, Housing and System Messages, etc anything which is not communication from another player or Combat/Magic)
+</p><p>The Gameplay category will always display in the main window (unless individual components are filtered by the @filter command). In this way we guarantee that you cannot accidentally miss important system messages more easily than they can now. The Gameplay category can be turned on or off in the floating windows, however.
+</p><p>Note that this functionality is in addition to the existing text filtering capabilities. In addition, @filter allows players to filter out subtypes within the "Other" category.
+</p><p>In addition, players can also adjust the active and inactive opacity of the floating chat windows in the new Chat options tab (although note that this slider controls all four floating windows at once; it is not a window-by-window control).
+</p>
+<h2><span class="mw-headline" id="Click_Name_to_Tell">Click Name to Tell</span></h2>
+<p>You can click on the name of another player when that name appears in the chat window as the originator of communication, and the following will happen:
+</p><p>The chat entry bar will gain focus
+</p><p>The text "@tell , " will appear in the chat entry bar (minus quotes).
+</p><p>The cursor will be at the end of this text, so that the clicking player can immediately continue with a private message to the clicked character.
+</p>
+<h2><span class="mw-headline" id="Images">Images</span></h2>
+<p>Click image for full size.
+</p>
+<ul class="gallery mw-gallery-traditional" style="max-width: 729px;">
+		<li class="gallerybox" style="width: 235px">
+			<div class="thumb" style="width: 230px; height: 230px;"><span typeof="mw:File"><a href="/images/0/0c/Teaser_200509ACVault_B.jpg" class="mw-file-description" title="Floating Chat Windows"><img alt="Floating Chat Windows" src="/images/thumb/0/0c/Teaser_200509ACVault_B.jpg/200px-Teaser_200509ACVault_B.jpg" width="200" height="150" class="mw-file-element" /></a></span></div>
+			<div class="gallerytext">Floating Chat Windows</div>
+		</li>
+		<li class="gallerybox" style="width: 235px">
+			<div class="thumb" style="width: 230px; height: 230px;"><span typeof="mw:File"><a href="/images/6/67/Teaser_200401_A.jpg" class="mw-file-description" title="Players talking on the Allegiance Channel"><img alt="Players talking on the Allegiance Channel" src="/images/thumb/6/67/Teaser_200401_A.jpg/200px-Teaser_200401_A.jpg" width="200" height="145" class="mw-file-element" /></a></span></div>
+			<div class="gallerytext">Players talking on the Allegiance Channel</div>
+		</li>
+		<li class="gallerybox" style="width: 235px">
+			<div class="thumb" style="width: 230px; height: 230px;"><span typeof="mw:File"><a href="/images/9/9c/Chat_Options_Panel_Live.jpg" class="mw-file-description" title="Chat Options Panel"><img alt="Chat Options Panel" src="/images/thumb/9/9c/Chat_Options_Panel_Live.jpg/113px-Chat_Options_Panel_Live.jpg" width="113" height="200" class="mw-file-element" /></a></span></div>
+			<div class="gallerytext"><a href="/wiki/Options_Panel.html#Chat_Options" title="Options Panel">Chat Options Panel</a></div>
+		</li>
+</ul>
+<h2><span class="mw-headline" id="See_also">See also</span></h2>
+<ul><li><a href="/wiki/Common_Derethian_Abbreviations.html" title="Common Derethian Abbreviations">Common Derethian Abbreviations</a></li>
+<li><a href="/wiki/Messaging_Commands.html" title="Messaging Commands">Messaging Commands</a></li></ul>
+<h2><span class="mw-headline" id="Update_History">Update History</span></h2>
+<div style="max-height:280px; overflow-y:scroll; overflow-x: auto; border:1px solid #DDD; border-style:solid none; margin-top: none; background-color:#FEFEFE;"><a href="/wiki/Mirror,_Mirror.html" title="Mirror, Mirror">Mirror, Mirror</a>
+<ul><li>Allegiance chat channel introduced.</li>
+<li>Color of /tells that you send are now a dull yellow color to distinguish them from the bright yellow /tells you receive.</li></ul>
+<p><a href="/wiki/Under_Cover_of_Night.html" title="Under Cover of Night">Under Cover of Night</a>
+</p>
+<ul><li>Global chat channels introduced.</li>
+<li>Floating windows for different channels added.</li></ul>
+<p><a href="/wiki/Reprisals.html" title="Reprisals">Reprisals</a>
+</p>
+<ul><li>"Click to tell" feature added to global chat channels.</li></ul></div></div><div id="catlinks" class="catlinks" data-mw="interface"><div id="mw-normal-catlinks" class="mw-normal-catlinks"><a class="acw-nolink">Category</a>: <ul><li><a href="/wiki/Category~3AUser_Interface.html" title="Category:User Interface">User Interface</a></li></ul></div></div><div class="visualClear"></div></div></div>
+		<div class="visualClear"></div>
+	</div>
+	<div id="column-one" >
+		<h2>Navigation menu</h2>
+		<div class="portlet" id="p-logo" role="banner">
+			<a href="/wiki/Home.html" class="mw-wiki-logo"></a>
+		</div>
+		<div id="sidebar">
+		<div role="navigation" class="portlet" id="p-navigation"><h3>Navigation</h3><div class="pBody"><ul><li><a class="acw-nolink">Home</a></li><li><a class="acw-nolink">Quests</a></li><li><a class="acw-nolink">Creatures</a></li><li><a class="acw-nolink">Items</a></li><li><a class="acw-nolink">Locations</a></li><li><a class="acw-nolink">Tailoring</a></li><li><a class="acw-nolink">Patches</a></li><li><a class="acw-nolink">Live Events</a></li><li><a class="acw-nolink">Getting Started</a></li></ul></div></div><div role="search" class="portlet" id="p-search"><h3><label for="searchInput">Search</label></h3><div class="pBody" id="searchBody"><form action="/search.html" id="searchform"><input type="search" name="q" id="searchInput" placeholder="Search page titles" autocomplete="off"> <input type="submit" class="searchButton" value="Go"></form><div id="acw-suggest"></div></div></div>
+		</div>
+		<a href="#sidebar" title="Jump to navigation"
+			class="menu-toggle" id="sidebar-toggle"></a>
+		<a href="#p-personal" title="user tools"
+			class="menu-toggle" id="p-personal-toggle"></a>
+		<a href="#globalWrapper" title="back to top"
+			class="menu-toggle" id="globalWrapper-toggle"></a>
+	</div>
+	<!-- end of the left (by default at least) column -->
+	<div class="visualClear"></div>
+	<div id="footer" role="contentinfo"><ul id="f-list"><li>Archived copy of the Asheron's Call Community Wiki (ACCW, formerly acpedia.org). Text written by the ACCW community and contributors; Asheron's Call is a trademark of its owners. Read-only archive.</li></ul></div>
+</div>
+<script src="/static/search.js" defer></script></body>
+</html>

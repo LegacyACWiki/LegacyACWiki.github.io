@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html class="client-nojs" lang="en" dir="ltr">
+<head>
+<meta charset="UTF-8">
+<title>Forum:&quot;Introduced in&quot; standard (An Adventurer Feb 2009) - Asheron&#x27;s Call Community Wiki</title>
+<meta name="ResourceLoaderDynamicStyles" content="">
+<meta name="format-detection" content="telephone=no">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes, minimum-scale=0.25, maximum-scale=5.0">
+<link rel="stylesheet" href="/static/wiki.css"><link rel="icon" href="/favicon.ico"></head>
+<body class="mediawiki ltr sitedir-ltr ns-110 ns-subject page-Forum__Introduced_in__standard__An_Adventurer_Feb_2009_ skin-monobook action-view"><div id="globalWrapper">
+	<div id="column-content">
+		<div id="content" class="mw-body" role="main"><a id="top"></a><h1 id="firstHeading" class="firstHeading mw-first-heading"><span class="mw-page-title-namespace">Forum</span><span class="mw-page-title-separator">:</span><span class="mw-page-title-main">&quot;Introduced in&quot; standard (An Adventurer Feb 2009)</span></h1><div id="bodyContent" class="mw-body-content"><div id="siteSub">From Asheron&#x27;s Call Community Wiki</div><div id="contentSub"></div><div class="mw-content-ltr mw-parser-output" lang="en" dir="ltr"><div class="forumheader" style="margin-bottom: .25em">
+<table style="background-color:inherit;">
+<tbody><tr>
+<td><b>Forums:</b> <a href="/wiki/Forum~3AIndex.html" title="Forum:Index">Index</a> <b>→</b>
+</td>
+<td>
+<table style="background-color:inherit;">
+<tbody><tr>
+<td><a href="/wiki/Forum~3AGeneral.html" title="Forum:General">General</a>
+</td></tr></tbody></table>
+</td>
+<td><b>→</b> &#34;Introduced in&#34; standard (An Adventurer Feb 2009)
+</td></tr></tbody></table></div>
+<p><br />
+</p>
+<dl><dd><table border="0" cellpadding="0" cellspacing="0" class="toccolours" style="float:none; padding: 5px 5px 5px 5px;">
+<tbody><tr>
+<td>
+<p>I think we should make a standard for the "Introduced in" text that is displayed at the top of most pages. I think "<b>Introduced in:</b> [[??]]" used on creatures and possibly other page types should be phased out in favor of the "From the [[??]] quest introduced in the [[??]] event." standard used on items. Like items, if the creature is not from a quest, the first section is deleted and it just states "Introduced in the [[??]] event."
+</p><p>Which brings up a request for Tlosk or anyone else that knows about templates: Can we make a template for this, that is able to display either the quest + patch <i>or</i> just the patch? For example:
+</p>
+<pre>{{Intro|Frore|Sudden Season}}</pre>
+<p>Would display as:<br />From the <a href="/wiki/Frore.html" title="Frore">Frore</a> quest introduced in the <a href="/wiki/Sudden_Season.html" title="Sudden Season">Sudden Season</a> event.
+</p><p>and
+</p>
+<pre>{{Intro|N/A|Sudden Season}}</pre>
+<p>Would display as:<br />Introduced in the <a href="/wiki/Sudden_Season.html" title="Sudden Season">Sudden Season</a> event.
+</p><p>Would that be possible? --<a class="acw-nolink">An Adventurer</a> 20:20, 1 February 2009 (CST)
+</p><p>edit: I forgot about "updated in". Maybe the template would look more like
+</p>
+<pre>{{Intro
+ | Quest = 
+ | Patch =
+ | Update = Patch1, Patch2
+}}
+</pre>
+<p>And perhaps it would be easier to create a template if it was displayed like this:
+</p>
+<dl><dd>From: [[Quest]]. Introduced in: [[Patch]]. Updated in: [[Patch]], [[Patch]].</dd></dl>
+<p>--<a class="acw-nolink">An Adventurer</a> 20:36, 1 February 2009 (CST)
+</p>
+</td></tr></tbody></table></dd></dl>
+<dl><dd><dl><dd><table border="0" cellpadding="0" cellspacing="0" class="toccolours" style="float:none; padding: 5px 5px 5px 5px;">
+<tbody><tr>
+<td>
+<p>I've gone through a couple iterations while I was working on the <a href="/wiki/Key_Template.html" title="Key Template">Key Template</a> over the weekend. Currently what I'm using is a little awkward but works for everything (noun agreement and modifiers always break on something when used) but it is grammatical. I moved updates to the Notes section so that a description of what was done in the update can also be included. The format is "From {{{Quest}}} introduced in {{{Patch}}}."
+</p><p>I will change the format for creatures to do what you suggested. So where the quest field is blank or left out completely it will use Introduced in ... but when a quest is specified, for things like boss creatures that are strongly associated with a particular quest, it will use From .... introduced in .... --<a class="acw-nolink">Tlosk</a> 06:50, 2 February 2009 (CST)
+</p>
+</td></tr></tbody></table></dd></dl></dd></dl>
+<dl><dd><dl><dd><dl><dd><table border="0" cellpadding="0" cellspacing="0" class="toccolours" style="float:none; padding: 5px 5px 5px 5px;">
+<tbody><tr>
+<td>
+<p><i><b>To:</b> Tlosk</i><br />
+I like the idea that An Adventurer had, however it might be good to change the formatting a bit, since everything is introduced but not everything has a qu--<a class="acw-nolink">An Adventurer</a> 12:58, 2 February 2009 (CST)est. For Example:
+</p>
+<pre>{{Intro|Sudden Season|Frore}}</pre>
+<p>Would display as:<br />From the <a href="/wiki/Frore.html" title="Frore">Frore</a> quest, introduced in the <a href="/wiki/Sudden_Season.html" title="Sudden Season">Sudden Season</a> event.
+</p><p>And for items with no quest:
+</p>
+<pre>{{Intro|Sudden Season}}</pre>
+<p>Would display as:<br />Introduced in the <a href="/wiki/Sudden_Season.html" title="Sudden Season">Sudden Season</a> event.
+</p><p>The other alternative is to ONLY list the introduction at the top, like <b>Introduced in:</b> <a href="/wiki/Sudden_Season.html" title="Sudden Season">Sudden Season</a>, and then underneath it, have a comma separated list of related quests like this example of the <a href="/wiki/Empyrean_Golem_Stone.html" title="Empyrean Golem Stone">Empyrean Golem Stone</a>:
+</p>
+<pre>{{Intro|Rekindling the Light|Crafting Golems, Diemos Flagging}}</pre>
+<p>Would display as<br /><b>Introduced in:</b> <a href="/wiki/Rekindling_the_Light.html" title="Rekindling the Light">Rekindling the Light</a>.<br /><b>Related Quests:</b> <a href="/wiki/Crafting_Golems.html" title="Crafting Golems">Crafting Golems</a>, <a href="/wiki/Diemos_Flagging.html" title="Diemos Flagging">Diemos Flagging</a>.
+</p><p>Any of those options would work, however it would be nice if we had a template that was designed to hold multiple quests. --<a class="acw-nolink">Atarax</a> 11:37, 2 February 2009 (CST)
+</p>
+</td></tr></tbody></table></dd></dl></dd></dl></dd></dl>
+<dl><dd><dl><dd><dl><dd><dl><dd><table border="0" cellpadding="0" cellspacing="0" class="toccolours" style="float:none; padding: 5px 5px 5px 5px;">
+<tbody><tr>
+<td>
+<p>I think having each piece of info a separate line like this might actually be a better format. And since it isn't trying to form the information into a sentence, we don't have to worry about the (Quest) at the end of quest names. I think if we go with this, we should still include the "Updated In" section at the top - this is a useful tool for navigation. For example, say you are trying to find a quest, and you know it was added in the patch that Branith's staff was updated. You search branith's staff and right at the top is the patch link you are looking for. --<a class="acw-nolink">An Adventurer</a> 12:58, 2 February 2009 (CST)
+</p>
+</td></tr></tbody></table></dd></dl></dd></dl></dd></dl></dd></dl>
+<dl><dd><dl><dd><dl><dd><dl><dd><dl><dd><table border="0" cellpadding="0" cellspacing="0" class="toccolours" style="float:none; padding: 5px 5px 5px 5px;">
+<tbody><tr>
+<td>
+<p><i><b>To:</b> An Adventurer</i><br />
+My only concern is when quests are updated multiple times, which has happened a lot, especially recently with mana forge keys.  Its always nice to see what was changed/updated in addition to when it was updated.  This is why I propose that it be included in the notes setcion, or somewhere else on the page.  If we add it to the top, it would have to be duplicated below if we want to describe what was updated in each patch. Maybe something like this would be useful?
+</p>
+<pre>{{Updated|Patch Name|Added a [[Mana Forge Key]] to the rewards.}}
+{{Updated|Patch Name|Increased XP Reward}}
+</pre>
+<p>Might show up as something like:
+</p>
+<ul><li>Updated during <a class="acw-nolink">Patch Name</a>: Added a <a href="/wiki/Mana_Forge_Key.html" title="Mana Forge Key">Mana Forge Key</a> to the rewards.</li>
+<li>Updated during <a class="acw-nolink">Patch Name</a>: Increased XP Reward.</li></ul>
+<p>Just an idea... Any direction we take is fine by me. --<a class="acw-nolink">Atarax</a> 13:19, 2 February 2009 (CST)
+</p>
+</td></tr></tbody></table></dd></dl></dd></dl></dd></dl></dd></dl></dd></dl>
+<dl><dd><dl><dd><dl><dd><dl><dd><dl><dd><dl><dd><table border="0" cellpadding="0" cellspacing="0" class="toccolours" style="float:none; padding: 5px 5px 5px 5px;">
+<tbody><tr>
+<td>
+<p><i><b>To:</b> Atarax</i><br />
+Quest pages don't use the "introduced in" standard. They have intro and update patch info in the summary, with details of updates in the general section.
+</p><p>Items and creatures are rarely updated multiple times, and certainly not in any ways that require explanation in notes sections. For example, when an item is updated we don't need to explain what was changed, we will include post- and pre-patch stats on the page, like the <a href="/wiki/Crystal_Sword.html" title="Crystal Sword">Crystal Sword</a>. As for monsters - for the most part, updates to monsters is not worth mentioning. Knowing that a creature had a new trophy added, or got updated stats, isn't really useful information since only the current version of a creature can still exist in the game. The only time I can think of when a creature update would be useful is for big changes to bosses, like the various changes that happened to aerbax.
+</p><p>If we do ever feel like including old stats of creatures (I have both the original and AC:DM strategy guides, I have lots of info on old stats), we could simply include them in a fashion similar to old stats of items - list them on the page, below notes. --<a class="acw-nolink">An Adventurer</a> 13:34, 2 February 2009 (CST)
+</p>
+</td></tr></tbody></table></dd></dl></dd></dl></dd></dl></dd></dl></dd></dl></dd></dl>
+<dl><dd><dl><dd><dl><dd><dl><dd><dl><dd><dl><dd><dl><dd><table border="0" cellpadding="0" cellspacing="0" class="toccolours" style="float:none; padding: 5px 5px 5px 5px;">
+<tbody><tr>
+<td>
+<p><i><b>To:</b> An Adventurer</i><br />
+Sounds good to me.  So it appears the answer is to have multiple lines.  <b>Introduced In:</b>, <b>Updated In:</b>, and <b>Related Quests:</b>.  Would we ever possibly want to add Related Topics to this?  Should it be kept separate?  It wouldn't happen very often I would imagine. --<a class="acw-nolink">Atarax</a> 13:52, 2 February 2009 (CST)
+</p>
+</td></tr></tbody></table></dd></dl></dd></dl></dd></dl></dd></dl></dd></dl></dd></dl></dd></dl>
+<dl><dd><dl><dd><dl><dd><dl><dd><dl><dd><dl><dd><dl><dd><dl><dd><table border="0" cellpadding="0" cellspacing="0" class="toccolours" style="float:none; padding: 5px 5px 5px 5px;">
+<tbody><tr>
+<td>
+<p><i><b>To:</b> Atarax, Tlosk</i><br />
+I cannot see any instance where we would need to use the related topics template on an item or creature, and only rarely on NPCs. Related topics should be kept its own template, and always be displayed as the first line. For the intro template, I agree. The 3 line method looks like the best solution.
+</p><p>As for the template itself. Tlosk has included the intro patch + quest as lines within the creature template and key template. I think that the intro template should be a separate wiki template - one that is placed at the top of Item, Creatuer, and NPC templates. This will make it easier to update if we decide to make changes, because we won't have to change the template code for npcs, creatures, armor, shields, jewelry, melee weapons, keys, and so on. There are a lot of page types that use the "introduced in" line, it would be much better to have it its own template. --<a class="acw-nolink">An Adventurer</a> 14:05, 2 February 2009 (CST)
+</p>
+</td></tr></tbody></table></dd></dl></dd></dl></dd></dl></dd></dl></dd></dl></dd></dl></dd></dl></dd></dl>
+<dl><dd><dl><dd><dl><dd><dl><dd><dl><dd><dl><dd><dl><dd><dl><dd><dl><dd><table border="0" cellpadding="0" cellspacing="0" class="toccolours" style="float:none; padding: 5px 5px 5px 5px;">
+<tbody><tr>
+<td>
+<p><i><b>To:</b> Atarax, An Adventurer</i><br />
+I mocked up some options, see what you think: <a href="/wiki/Sandbox_Two.html" title="Sandbox Two">Sandbox Two</a>. --<a class="acw-nolink">Tlosk</a> 16:54, 2 February 2009 (CST)
+</p>
+</td></tr></tbody></table></dd></dl></dd></dl></dd></dl></dd></dl></dd></dl></dd></dl></dd></dl></dd></dl></dd></dl>
+<dl><dd><dl><dd><dl><dd><dl><dd><dl><dd><dl><dd><dl><dd><dl><dd><dl><dd><dl><dd><table border="0" cellpadding="0" cellspacing="0" class="toccolours" style="float:none; padding: 5px 5px 5px 5px;">
+<tbody><tr>
+<td>
+<p><i><b>To:</b> Tlosk</i><br />
+I like 1 and 6 the best, but would change "Quests" to "Related Quests". I think 1 would work best, because most entries are not updated, and only from 1 quest, so with 6 you would have these two little bits of info spread all the way across the page. But with 1 they are closer together. --<a class="acw-nolink">An Adventurer</a> 17:19, 2 February 2009 (CST)
+</p>
+</td></tr></tbody></table></dd></dl></dd></dl></dd></dl></dd></dl></dd></dl></dd></dl></dd></dl></dd></dl></dd></dl></dd></dl>
+<dl><dd><dl><dd><dl><dd><table border="0" cellpadding="0" cellspacing="0" class="toccolours" style="float:none; padding: 5px 5px 5px 5px;">
+<tbody><tr>
+<td>
+<p>I added a 7th example to <a href="/wiki/Sandbox_Two.html" title="Sandbox Two">Sandbox Two</a> that combines 1 and 6, the full width box for uniformity and left justification for the text (couldn't figure that out before) and have a more typical text (1 quest and no updates) for comparison.
+</p><p>If there's one variable with an arbitrary number of parameters you can have the formatting in the template, but with more than one it isn't practical so the bracketing will need to be done manually the same as is done for trophies with creatures. For example:
+</p>
+<pre>{{Intro
+ | Patch Introduced = [[Sins of the Fathers]]
+ | Related Quests = [[Hidden Presents]], [[Pets]]
+ | Updated = [[Shifting Tactics]], [[Ancient Enemies]]
+}}
+</pre>
+<p>--<a class="acw-nolink">Tlosk</a> 03:15, 3 February 2009 (CST)
+</p>
+</td></tr></tbody></table></dd></dl></dd></dl></dd></dl>
+<dl><dd><dl><dd><dl><dd><dl><dd><table border="0" cellpadding="0" cellspacing="0" class="toccolours" style="float:none; padding: 5px 5px 5px 5px;">
+<tbody><tr>
+<td>
+<p><i><b>To:</b> Tlosk</i><br />
+7 looks very nice. It has my approval to be the basis for the intro template. --<a class="acw-nolink">An Adventurer</a> 09:44, 3 February 2009 (CST)
+</p>
+</td></tr></tbody></table></dd></dl></dd></dl></dd></dl></dd></dl>
+<dl><dd><dl><dd><dl><dd><dl><dd><table border="0" cellpadding="0" cellspacing="0" class="toccolours" style="float:none; padding: 5px 5px 5px 5px;">
+<tbody><tr>
+<td>
+<p><i><b>To:</b> Tlosk</i><br />
+Yes, I like 7 as well.  I actually enjoyed the Icons in #3, but they were too hard to read for someone unfamiliar with what they represent.  Lets go with 7 and move on, I assume we could always adjust them in the future if we wanted to. --<a class="acw-nolink">Atarax</a> 10:21, 3 February 2009 (CST)
+</p>
+</td></tr></tbody></table></dd></dl></dd></dl></dd></dl></dd></dl>
+<dl><dd><table border="0" cellpadding="0" cellspacing="0" class="toccolours" style="float:none; padding: 5px 5px 5px 5px;">
+<tbody><tr>
+<td>
+<p><i><b>To:</b> An Adventurer, Tlosk</i><br />
+I'm thinking it may be a good idea to create an <i>extended</i>, <i>large</i>, or <i>vertical</i> version of the intro template fragment for articles that contain a lot of quest references. For example I was looking at the <a href="/wiki/Empowered_Armor_of_Perfect_Light_Sets.html" title="Empowered Armor of Perfect Light Sets">Empowered Armor of Perfect Light Sets</a> article that An Adventurer is working on, and honestly, the intro template does not work well here.  There are so many "related" quests, that the top of the page is completely smashed, even on 1024x768.  It would look decent for pages like this if the <i>Related Quests</i> portion was on its own line below the <i>Introduced</i> and <i>Updated</i> lines. Any thoughts on this? --<a class="acw-nolink">Atarax</a> 14:02, 4 February 2009 (CST)
+</p>
+</td></tr></tbody></table></dd></dl>
+<dl><dd><dl><dd><table border="0" cellpadding="0" cellspacing="0" class="toccolours" style="float:none; padding: 5px 5px 5px 5px;">
+<tbody><tr>
+<td>
+<p><i><b>To:</b> Atarax</i><br />
+I think that the Empowereed Armor of Perfect Light will be a rare exception. First, it is really two sets combined in one page. Since they were introduced at different patches I had to show that. And three of the quest names and one of the patch names happens to be very long.<br /><br />The intro template is going to be used on creatures, NPCs, and all types of items. For the majority of these entries, there will only be "introduced in" and "related quest" links. A few will have updates, and fewer will have multiple quests. I don't think we need to modify the template to work with these more rare occurrences. I'll just edit the PL armor page with shortened link names, or maybe make a Quiddity Seed Quest disambiguation page similar to the burun kings page. --<a class="acw-nolink">An Adventurer</a> 14:17, 4 February 2009 (CST)
+</p>
+</td></tr></tbody></table></dd></dl></dd></dl>
+<dl><dd><dl><dd><dl><dd><table border="0" cellpadding="0" cellspacing="0" class="toccolours" style="float:none; padding: 5px 5px 5px 5px;">
+<tbody><tr>
+<td>
+<p><i><b>To:</b> An Adventurer</i><br />
+Works for me. /signed --<a class="acw-nolink">Atarax</a> 14:42, 4 February 2009 (CST)
+</p>
+</td></tr></tbody></table></dd></dl></dd></dl></dd></dl>
+<dl><dd><dl><dd><dl><dd><dl><dd><table border="0" cellpadding="0" cellspacing="0" class="toccolours" style="float:none; padding: 5px 5px 5px 5px;">
+<tbody><tr>
+<td>
+<p>I hadn't mentioned this, but I also had in the back of my head to have a section either on the template's page itself or on its talk page for a box of nontemplate code, that is all the code you'd use to produce the page without using any templates, this would allow you to manually tweak things for those exception pages where you want to deviate from the template. (Also it would help serve as a reference as the template code is just about unintelligible the first time you look at it.) --<a class="acw-nolink">Tlosk</a> 16:27, 4 February 2009 (CST)
+</p>
+</td></tr></tbody></table></dd></dl></dd></dl></dd></dl></dd></dl></div><div id="catlinks" class="catlinks" data-mw="interface"><div id="mw-normal-catlinks" class="mw-normal-catlinks"><a class="acw-nolink">Category</a>: <ul><li><a href="/wiki/Category~3AGeneral.html" title="Category:General">General</a></li></ul></div></div><div class="visualClear"></div></div></div>
+		<div class="visualClear"></div>
+	</div>
+	<div id="column-one" >
+		<h2>Navigation menu</h2>
+		<div class="portlet" id="p-logo" role="banner">
+			<a href="/wiki/Home.html" class="mw-wiki-logo"></a>
+		</div>
+		<div id="sidebar">
+		<div role="navigation" class="portlet" id="p-navigation"><h3>Navigation</h3><div class="pBody"><ul><li><a class="acw-nolink">Home</a></li><li><a class="acw-nolink">Quests</a></li><li><a class="acw-nolink">Creatures</a></li><li><a class="acw-nolink">Items</a></li><li><a class="acw-nolink">Locations</a></li><li><a class="acw-nolink">Tailoring</a></li><li><a class="acw-nolink">Patches</a></li><li><a class="acw-nolink">Live Events</a></li><li><a class="acw-nolink">Getting Started</a></li></ul></div></div><div role="search" class="portlet" id="p-search"><h3><label for="searchInput">Search</label></h3><div class="pBody" id="searchBody"><form action="/search.html" id="searchform"><input type="search" name="q" id="searchInput" placeholder="Search page titles" autocomplete="off"> <input type="submit" class="searchButton" value="Go"></form><div id="acw-suggest"></div></div></div>
+		</div>
+		<a href="#sidebar" title="Jump to navigation"
+			class="menu-toggle" id="sidebar-toggle"></a>
+		<a href="#p-personal" title="user tools"
+			class="menu-toggle" id="p-personal-toggle"></a>
+		<a href="#globalWrapper" title="back to top"
+			class="menu-toggle" id="globalWrapper-toggle"></a>
+	</div>
+	<!-- end of the left (by default at least) column -->
+	<div class="visualClear"></div>
+	<div id="footer" role="contentinfo"><ul id="f-list"><li>Archived copy of the Asheron's Call Community Wiki (ACCW, formerly acpedia.org). Text written by the ACCW community and contributors; Asheron's Call is a trademark of its owners. Read-only archive.</li></ul></div>
+</div>
+<script src="/static/search.js" defer></script></body>
+</html>

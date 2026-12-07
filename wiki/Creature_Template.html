@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html class="client-nojs" lang="en" dir="ltr">
+<head>
+<meta charset="UTF-8">
+<title>Creature Template - Asheron&#x27;s Call Community Wiki</title>
+<meta name="ResourceLoaderDynamicStyles" content="">
+<meta name="format-detection" content="telephone=no">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes, minimum-scale=0.25, maximum-scale=5.0">
+<link rel="stylesheet" href="/static/wiki.css"><link rel="icon" href="/favicon.ico"></head>
+<body class="mediawiki ltr sitedir-ltr ns-0 ns-subject page-Creature_Template skin-monobook action-view"><div id="globalWrapper">
+	<div id="column-content">
+		<div id="content" class="mw-body" role="main"><a id="top"></a><h1 id="firstHeading" class="firstHeading mw-first-heading"><span class="mw-page-title-main">Creature Template</span></h1><div id="bodyContent" class="mw-body-content"><div id="siteSub">From Asheron&#x27;s Call Community Wiki</div><div id="contentSub"></div><div class="mw-content-ltr mw-parser-output" lang="en" dir="ltr"><table border="0" cellpadding="8" align="right">
+<tbody><tr>
+<td><div id="toc" class="toc" role="navigation" aria-labelledby="mw-toc-heading"><input type="checkbox" role="button" id="toctogglecheckbox" class="toctogglecheckbox" style="display:none" /><div class="toctitle" lang="en" dir="ltr"><h2 id="mw-toc-heading">Contents</h2><span class="toctogglespan"><label class="toctogglelabel" for="toctogglecheckbox"></label></span></div>
+<ul>
+<li class="toclevel-1 tocsection-1"><a href="#Wiki_Code"><span class="tocnumber">1</span> <span class="toctext">Wiki Code</span></a></li>
+<li class="toclevel-1 tocsection-2"><a href="#Default_Example"><span class="tocnumber">2</span> <span class="toctext">Default Example</span></a></li>
+</ul>
+</div>
+</td></tr>
+</tbody></table>
+<p><i><b>Related topics:</b> <a href="/wiki/Creatures.html" title="Creatures">Creatures</a>, <a href="/wiki/Page_Templates.html" title="Page Templates">Page Templates</a>, <a href="/wiki/Wiki_Swiss_Tool.html" title="Wiki Swiss Tool">Wiki Swiss Tool</a>, <a class="acw-nolink">{{Creature}}</a>, <a class="acw-nolink">{{Intro}}</a>, <a class="acw-nolink">{{Spawn Map}}</a>, <a class="acw-nolink">{{Locations}}</a>, <a class="acw-nolink">{{Creature Item List}}</a></i>
+</p><p>Use this template for individual creature pages, copy and paste the wiki code into the page and fill in the creature's information. If at all possible use an in game screen shot that is 300x400 pixels and append "Live" to the name. For example, Pyreal Golem Live.jpg. If using a 300x400 stats panel, use the creature name, e.g. Pyreal Golem.jpg.
+</p><p><b>Miscellaneous Points:</b>
+</p>
+<ul><li>Spawn maps are useful primarily for creatures that spawn on the terrain, and unique creatures  that spawn only in certain areas. If this is an indoor only monster or a boss, you can delete the Spawn Map reference. See <a href="/wiki/Wiki_Swiss_Tool.html#Spawn_Maps" title="Wiki Swiss Tool">Wiki Swiss Tool#Spawn Maps</a> for details on making a new one or updating an old one.</li>
+<li>Normally Quest is left blank, however for creatures that are strongly associated with a particular quest, like boss creatures, you can specify one or more quests.</li>
+<li>For Misc. Creature Class, set the subclass to what is actually in the ID panel. Normally subclass can be left out or blank, however for non Misc creatures that have a subclass (like mu-miyah) you can still put it in in case we incorporate this into the table in the future.</li>
+<li>For trophies and items that are dropped there are three options:
+<ol><li>Plain text, for example "None"</li>
+<li>Enclose in wiki link brackets, this allows you the freedom to specify a different name, e.g. [[Pyreal Mote|Mote]].</li>
+<li>List trophies with the list template, e.g. {{Creature Item List|Pyreal Mote|Diamond Heart|Ancient Empyrean Trinket}}.</li></ol></li>
+<li>If this is a creature that never spawns outdoors then do not include a <a href="/wiki/Spawn_Map.html" title="Spawn Map">Spawn Map</a>.</li>
+<li>Any stats/patch fields left blank will automatically show up as&#160;??.</li>
+<li>Unlike most pages, this page will automatically categorize itself by Creature, Class, and Subclass if one is given. Putting the categories again manually will not hurt anything, but is not necessary.</li>
+<li>For a boss creature, set Boss = True, if left blank or anything other than True the page will not be categorized as a Boss Creature.</li>
+<li>If you need to use an <a class="acw-nolink">alias</a> in a non-trophy or non-Intro field, use {{!}} to separate the link from its alias.</li></ul>
+<h2><span class="mw-headline" id="Wiki_Code">Wiki Code</span></h2><p>
+&lt;section begin=Creature /&gt;</p><pre style="width:auto; overflow:auto">{{Intro
+ | Patch Introduced = 
+ |   Related Quests = 
+ |          Updated = 
+}}
+{{Creature
+ |            Name = 
+ |           Image =  Live.jpg
+ |           Class = 
+ |        Subclass = 
+ |           Title = 
+ |            Boss = 
+ |           Level = 
+ |        Strength = 
+ |       Endurance = 
+ |    Coordination = 
+ |       Quickness = 
+ |           Focus = 
+ |            Self = 
+ |          Health = 
+ |         Stamina = 
+ |            Mana = 
+ |   Melee Defense = 
+ |    Melee Attack = 
+ | Missile Defense = 
+ |  Missile Attack = 
+ |   Magic Defense = 
+ |    Magic Attack = 
+ |              XP = 
+ |       Luminance = 
+ |      Weaknesses = 
+ |         Attacks = 
+ |        Trophies = {{Creature Item List|}}
+ |       Loot Tier = 
+ |   Wielded Items = {{Creature Item List Large|}}
+ |     Spells Cast = 
+}}
+== Notes ==
+{{Locations|{{PAGENAME}}}}
+*&#160;??
+{{Spawn Map|{{PAGENAME}}}} (Remove if only spawns in dungeons)
+== Update History ==
+{{Update History|
+Patch Name
+*&#160;??
+}}
+</pre><p>&lt;section end=Creature /&gt;
+</p><h2><span class="mw-headline" id="Default_Example">Default Example</span></h2>
+<p>See <a href="/wiki/Illu_Sclavus_Soldier.html" title="Illu Sclavus Soldier">Illu Sclavus Soldier</a> for the results of the example code below:
+</p>
+<pre style="width:auto; overflow:auto">{{Intro
+ | Patch Introduced = [[Who Watches the Virindi?]]
+ |   Related Quests = [[Masks and Guises]]
+ |          Updated = 
+}}
+{{Creature
+ |            Name = Illu Sclavus Soldier
+ |           Image = Illu Sclavus Soldier Live.jpg
+ |           Class = Sclavus
+ |        Subclass = 
+ |            Boss = 
+ |           Level = 235
+ |        Strength = 420
+ |       Endurance = 400
+ |    Coordination = 405
+ |       Quickness = 480
+ |           Focus = 400
+ |            Self = 400
+ |          Health = 1000
+ |         Stamina = 1000
+ |            Mana = 750
+ |   Melee Defense = 
+ |    Melee Attack = 
+ | Missile Defense = 
+ |  Missile Attack = 
+ |   Magic Defense = 
+ |    Magic Attack = 
+ |              XP = 814,000
+ |       Luminance = None
+ |      Weaknesses = Frost
+ |         Attacks = Slash, Pierce, Bludgeon
+ |        Trophies = {{Creature Item List|Pristine Mana Shard|Large Sclavus Hide|Moons Stamp|Misshapen Bone Fragment|Armored Sclavus Head (Gold)}}
+ |       Loot Tier = 7
+ |   Wielded Items = {{Creature Item List Large|T'thuun Aegis|T'thuun Shield|T'thuun Bow|T'thuun Claw|T'thuun Dagger|T'thuun Mace|T'thuun Spear|T'thuun Sword}}
+ |     Spells Cast = '''War:''' [[Disintegration]], [[Tempest]], [[Alset's Coil]], [[Ilservian's Flame]] &lt;br&gt; '''Life:''' [[Enervation]], [[Heart Rend]], [[Essence Void]], [[Anemia]]
+}}
+== Notes ==
+{{Locations|{{PAGENAME}}}}
+* Found at the [[Moarsman City]].
+{{Spawn Map|{{PAGENAME}}}}
+</pre></div><div id="catlinks" class="catlinks" data-mw="interface"><div id="mw-normal-catlinks" class="mw-normal-catlinks"><a class="acw-nolink">Category</a>: <ul><li><a href="/wiki/Category~3APage_Template.html" title="Category:Page Template">Page Template</a></li></ul></div></div><div class="visualClear"></div></div></div>
+		<div class="visualClear"></div>
+	</div>
+	<div id="column-one" >
+		<h2>Navigation menu</h2>
+		<div class="portlet" id="p-logo" role="banner">
+			<a href="/wiki/Home.html" class="mw-wiki-logo"></a>
+		</div>
+		<div id="sidebar">
+		<div role="navigation" class="portlet" id="p-navigation"><h3>Navigation</h3><div class="pBody"><ul><li><a class="acw-nolink">Home</a></li><li><a class="acw-nolink">Quests</a></li><li><a class="acw-nolink">Creatures</a></li><li><a class="acw-nolink">Items</a></li><li><a class="acw-nolink">Locations</a></li><li><a class="acw-nolink">Tailoring</a></li><li><a class="acw-nolink">Patches</a></li><li><a class="acw-nolink">Live Events</a></li><li><a class="acw-nolink">Getting Started</a></li></ul></div></div><div role="search" class="portlet" id="p-search"><h3><label for="searchInput">Search</label></h3><div class="pBody" id="searchBody"><form action="/search.html" id="searchform"><input type="search" name="q" id="searchInput" placeholder="Search page titles" autocomplete="off"> <input type="submit" class="searchButton" value="Go"></form><div id="acw-suggest"></div></div></div>
+		</div>
+		<a href="#sidebar" title="Jump to navigation"
+			class="menu-toggle" id="sidebar-toggle"></a>
+		<a href="#p-personal" title="user tools"
+			class="menu-toggle" id="p-personal-toggle"></a>
+		<a href="#globalWrapper" title="back to top"
+			class="menu-toggle" id="globalWrapper-toggle"></a>
+	</div>
+	<!-- end of the left (by default at least) column -->
+	<div class="visualClear"></div>
+	<div id="footer" role="contentinfo"><ul id="f-list"><li>Archived copy of the Asheron's Call Community Wiki (ACCW, formerly acpedia.org). Text written by the ACCW community and contributors; Asheron's Call is a trademark of its owners. Read-only archive.</li></ul></div>
+</div>
+<script src="/static/search.js" defer></script></body>
+</html>

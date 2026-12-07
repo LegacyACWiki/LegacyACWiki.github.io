@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html class="client-nojs" lang="en" dir="ltr">
+<head>
+<meta charset="UTF-8">
+<title>Developer Chat - 2000/10/18 - Asheron&#x27;s Call Community Wiki</title>
+<meta name="ResourceLoaderDynamicStyles" content="">
+<meta name="format-detection" content="telephone=no">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes, minimum-scale=0.25, maximum-scale=5.0">
+<link rel="stylesheet" href="/static/wiki.css"><link rel="icon" href="/favicon.ico"></head>
+<body class="mediawiki ltr sitedir-ltr ns-0 ns-subject page-Developer_Chat_-_2000_10_18 skin-monobook action-view"><div id="globalWrapper">
+	<div id="column-content">
+		<div id="content" class="mw-body" role="main"><a id="top"></a><h1 id="firstHeading" class="firstHeading mw-first-heading"><span class="mw-page-title-main">Developer Chat - 2000/10/18</span></h1><div id="bodyContent" class="mw-body-content"><div id="siteSub">From Asheron&#x27;s Call Community Wiki</div><div id="contentSub"></div><div class="mw-content-ltr mw-parser-output" lang="en" dir="ltr"><p><i>Original Link (now dead) -</i> <i>No Link Available</i>
+</p>
+<div style="background-color:#000033; border:2px solid #cc9900; width:80%; padding:30px; margin-bottom:20px; margin-left:5%; margin-right:10%">
+<div align="left"><span class="mw-default-size" typeof="mw:File"><a href="/wiki/Microsoft_Zone_Archive.html" title="Click to return to Microsoft Zone Archive"><img alt="Click to return to Microsoft Zone Archive" src="/images/d/d6/Archive_Microsoft_Zone_gamingzone.gif" width="200" height="32" class="mw-file-element" /></a></span></div><br />
+<p><font color="#ffffff"><big>'<b><i></i></b></big></font><b><i><font color="#cc9900"></font></i></b><font color="#cc9900">
+</font></p><font color="#cc9900">
+<hr />
+<p><br />
+nei@turbine&gt; *casts a singular red eye about the room*
+</p><p>+Chaos@AC&gt; Welcome to our Monthly Asheron's Call Developer's Chat.
+</p><p>+Chaos@AC&gt; With us today is one of the Lead Designers, Eri Izawa and Producer, Charles Bandes.
+</p><p>+Chaos@AC&gt; A few reminders of the ground rules:
+</p><p>+Chaos@AC&gt; 1. You must have your question typed out and ready to cut &amp; paste when your turn is up
+</p><p>+Chaos@AC&gt; 2. Limit one question per person will be strictly enforced.
+</p><p>+Chaos@AC&gt; 3. The question *must* appear in the first line you post. If not, you will be moved back to watching.
+</p><p>+Chaos@AC&gt; 4. You may support your question with up to 2 additional lines of text.
+</p><p>+Chaos@AC&gt; 5. If the developer needs more information, we will move you back to asking.
+</p><p>+Chaos@AC&gt; 6. Repeat Questions will not get a response other then 'Asked and Answered'.
+</p><p>+Chaos@AC&gt; Please watch for your question being asked before you.
+</p><p>+Chaos@AC&gt; 7. As always, the Code of Conduct is in full effect during the chat.
+</p><p>+Chaos@AC&gt; This is all in an effort to keep the chat running more smoothly, make it more informative and give more people a chance to ask questions.
+</p><p>+Chaos@AC&gt; With that, I will hand over the floor to Eri for introductions and we will be off to the questions.
+</p><p>rei@Turbine&gt; I'm Eri "reijin" Izawa, lead designer for Asheron's Call and general spec shuffler.
+</p><p>rei@Turbine&gt; With me are:
+</p><p>rei@Turbine&gt; Jesse "Nei" Kurlancheek, game designer, scripter, general systems guy.
+</p><p>rei@Turbine&gt; David "Crowley" Javier, game designer, dungeon maker, and dialogue meister.
+</p><p>rei@Turbine&gt; Ken Troop, Martine's tormenter, is with us tonight.
+</p><p>rei@Turbine&gt; Cardell Kerr is the Mask Meister.
+</p><p>rei@Turbine&gt; Sean "artist extraordinaire" Huxter, lead artist, is also with us tonight.
+</p><p>rei@Turbine&gt; Charley producerly-figure, is with us....
+</p><p>rei@Turbine&gt; And Jason, techno artist with attitude is also with us&#160;:)
+</p><p>rei@Turbine&gt; As usual, I'd like to talk about how we answer questions.
+</p><p>rei@Turbine&gt; To give you an idea of our schedule, we are already hard at work on the November event.
+</p><p>rei@Turbine&gt; We generally cannot give you concrete dates or feature details for anything new that we're not pretty sure is going in.
+</p><p>rei@Turbine&gt; Also, because we have so much planned, new requests on the boards or from here may not be implemented til some time after the suggestion is made.
+</p><p>nei@turbine&gt; if he's got attitude, what do i have? _&lt;
+</p><p>rei@Turbine&gt; A BAD attitude.
+</p><p>rei@Turbine&gt; But I want to assure you that we are listening!
+</p><p>rei@Turbine&gt; And here's one more announcement:
+</p><p>rei@Turbine&gt; We recognize the changes to heaumes significantly altered many characters'appearances through no action of their own, and further that many players found the change to be aggravating.
+</p><p>jason@Turbine&gt; Hey, I'm working on top secret lunch picking technology.. Opps, now I'm gonna have to kill you..
+</p><p>rei@Turbine&gt; In this case, we have decided to go ahead and revert existing heaumes to the way they used to be to rectify the situation.
+</p><p>rei@Turbine&gt; The new "smooth look" helms will still be available as "armets," and all newly generated heaumes will be upgraded with more detailed artwork.
+</p><p>rei@Turbine&gt; OK, I'm done.
+</p><p>rei@Turbine&gt; Let's get rolling!
+</p><p>LillithsJabber&gt; Question: Could we see new portals to dungeons placed some where more interesting than out in the open?
+</p><p>LillithsJabber&gt; i.e.Some Portals now are in Crypts, I know of one in a statue head, also know of another that is up a flight a stairs in the desert. Although this is not as important as the content inside a dungeon, the portal placement can create the mood(excitement)...
+</p><p>LillithsJabber&gt; for what may lie inside. Could we please see more of this creativity? Perhaps a portal within the trunk of a large tree or one behind a waterfall (is that even possible?) - Shouts out to Nei but not to Devilmouse =P Done. GA.
+</p><p>Crowley@turbine&gt; We can put portals in more interesting locations. There've been some good ideas bounced around about this.
+</p><p>nei@turbine&gt; i put portals in my pocket to keep them safe.
+</p><p>Crowley@turbine&gt; Having stuff inside a tree would be cool, and that's an idea we've thought of, but it requires more dev time that usually ends up going to other things.
+</p><p>Crowley@turbine&gt; But yeah, we'd like to do more with "atmosphere" than just plopping stuff down on landscape.
+</p><p>Crowley@turbine&gt; So your suggestion is noted, thanks.
+</p><p>Crowley@turbine&gt; Done
+</p><p>Minuo_of_LC&gt; What kind of love is lockpick looking at? Right now lockpick is only a minor convenience. No one needs to spend 6 skill credits to be able to lag through a door. There are no good chests that can be picked. Might you be able to make a switch that ...
+</p><p>Minuo_of_LC&gt; can be picked and opens 10 doors? That way it would take a lot longer to lag through them.
+</p><p>rei@Turbine&gt; Yes, we are thinking about how lockpicking can be helped....
+</p><p>rei@Turbine&gt; Lockpick-requiring doors and chests are still part of the solution, but we are interested in interesting suggestions too&#160;:)
+</p><p>rei@Turbine&gt; Thanks.
+</p><p>rei@Turbine&gt; Done.
+</p><p>eedmond&gt; Can you make more quest items a bit better? The Fenmalain shield is useless and so is the new crystal bow cause fragment pieces are so hard to get and so valuable nobody wants to waste them on arrows. I Like the new Gharu and Sho Masks. DONE.
+</p><p>Crowley@turbine&gt; Sure. We'll make quest items "better."
+</p><p>Crowley@turbine&gt; Done
+</p><p>fathercordell&gt; Q: Will you please "fix" the trade skills so new items merge with similar items in the backpack upon creation?
+</p><p>fathercordell&gt; It can't be that hard to do, it's the exact thing that happens when you pick an item up, surely you must be able to fool the client into thinking it's just picked the item up. I'm developing alchemy related RSI with so much clicking.
+</p><p>fathercordell&gt; And a major shout out to whoever worked on the new underground city. It's gorgeous. Buy them all beer and charge my account. Oh, and my devilmouse wannabe wants cheese on his holtburger, please make an ingame cheeseburger. GA.
+</p><p>Crowley@turbine&gt; please give us your account number and expiration date (jk)
+</p><p>Charley@Turbine&gt; There actually is a fix to that already
+</p><p>Charley@Turbine&gt; For some reason people don' t know about this, (even some of the folks here) but I use it all the time
+</p><p>nei@turbine&gt; on the upside: in november, alchemists will save 200+ clicks/per 50 infusions made...
+</p><p>nei@turbine&gt; it's not all that great, but it takes the pain out of the first step in the process.
+</p><p>Charley@Turbine&gt; If you select an item, say an arrowhead, and hit the "f" key, it will stack automatically
+</p><p>Charley@Turbine&gt; Not perfect, but it helps a lot.
+</p><p>Charley@Turbine&gt; done
+</p><p>Miles667&gt; Will you fix the Ranking System,( help us out ) its been a year and nobody can hang onto rank 8 let alone higher, It would be easier to have it go off the # of followers instead of a set structure. That way you dont have 600+ followers and are rank 5-6.
+</p><p>Miles667&gt; Instead of rank 9, with the limited # of people per server due to lag issues. The chance of too many rank 9+ people is very minimal. Belag Strongbow- Leafcull
+</p><p>nei@turbine&gt; rank system doesn't seem to be broken to me.
+</p><p>nei@turbine&gt; if you can maintain a rank 8+ allegiance that means something.
+</p><p>nei@turbine&gt; sure the tools aren't there, but i've known 1200+ groups... if they organzied right, they'd hit 10
+</p><p>nei@turbine&gt; *shrug*
+</p><p>nei@turbine&gt; done.
+</p><p>rei@Turbine&gt; We are also kicking around ideas to make maintaining an allegiance easier.
+</p><p>rei@Turbine&gt; Done.
+</p><p>Scutter_0&gt; Well, me first question was jacked so here is one a friend wanted to know. What OS / Platform does AC run on? Hey guys, kudos for the absolute best game I have ever played. Ever. Period. Thanks! -Fizzlus Maximus of HG. (Shouts Paz, Erde, and Ghough!)*GA*
+</p><p>nei@turbine&gt; ac runs on windows.
+</p><p>nei@turbine&gt; color me confused.
+</p><p>nei@turbine&gt; done.
+</p><p>+Chaos@AC&gt; Robz, you're up!
+</p><p>Buffy_Becca&gt; Q: What non combat skills and content are being developed and if you cant tell me that, what do you want to see in the area of noncombat skills and content. ( Petion lets get Sean a nickname . Bring back jesse, devilmouse stinks&#160;;) Done )
+</p><p>rei@Turbine&gt; There are no definite NEW non-combat skills in the pipeline.
+</p><p>rei@Turbine&gt; We add non-combat material all the time (e.g., dresses, pumpkins, etc.)
+</p><p>rei@Turbine&gt; We can't go into future specifics though&#160;:)
+</p><p>rei@Turbine&gt; Done.
+</p><p>doh_jhed_con&gt; Q: Can you *permanently* fix the Three Towers Quest in the Dires (the one where the Accolyte opens the portal on its death)? It's almost ALWAYS broken! I've run to the dungeon 5 times since it was put in, and only ONCE was it working...
+</p><p>doh_jhed_con&gt; Every other time, something was broken. In fact just this week, a few of my friends and I were there, all of whom had completed it before, and we couldn't even get into the 2nd tower. We couldn't even complete 2 of the 3 things to get the
+</p><p>doh_jhed_con&gt; dungeon portal open, and all the advocates said "we were told it is NOT broken" even though it clearly was (we'd all done it successfully before, some of us multiple times!). Maybe you'd consider changing it to a regular, dependable portal.
+</p><p>doh_jhed_con&gt; Hail Doh Jheds! Buff the Skulker!! and Down with Sticky!!!!! Done.
+</p><p>Charley@Turbine&gt; We are aware of a bug in that quest, but it's a tricky one. It seems that sometimes if players complete the quest out of order it will confuse some of the mechanics. We're working on a fix, but we have no ETA.
+</p><p>Charley@Turbine&gt; done
+</p><p>Collosis&gt; Can we get a key map option that allows us to put items in the first container after the backpack or last container selected(like the F key works for the main backpack)? Any empty container can be moved to the first slot after the backpack with ease.
+</p><p>Collosis&gt; This would facilitate the speed at which loot can be organized and/or sold, for everyone. Great job on the masks&#160;:) and especially the game&#160;;) done
+</p><p>rei@Turbine&gt; It's something worth looking into, certainly.
+</p><p>rei@Turbine&gt; Thanks.
+</p><p>rei@Turbine&gt; Done.
+</p><p>jkircher&gt; Q: Are there any plans for "Seeker" type spells? The existing bolt-style spells work for creatures standing still or charging at you, but are inadequate against targets changing their speed or going after a comrade. Even creatures attacking someone ...
+</p><p>jkircher&gt; else can throw the lead of a "bolt" or "streak". See <a rel="nofollow" class="external free" href="http://members.home.net/cdrradar/acspellseek.html">http://members.home.net/cdrradar/acspellseek.html</a> for an idea on implementation. Don't worry, no java or anything, straight HTML. Suggestion: ...
+</p><p>jkircher&gt; A *hug* social? (Tilt torso and head to the right, bring arms around, left high, right low, lean forward a small amount - just a thought) Ajianta on Frostfell. Done. GA. Whatever.
+</p><p>nei@turbine&gt; no. simple as that.
+</p><p>nei@turbine&gt; done.
+</p><p>ashputtle01&gt; May we please have another way to earn skill points; either through a buy-back, a one-time quest, or simply purchase them with XPs? I love this game, but have too much time invested in this character to reroll. May we please have another way to earn s
+</p><p>ashputtle01&gt; I'll do what ever it takes to save my sorcerer; a trip to Aerlinthe or the heart of the Obsidian Plains, or even to the Turbine offices with a cooler of beer and a stack of pizzas. (done) I'll do what ever it takes to save my sorcerer; a trip to Aerlinth
+</p><p>Charley@Turbine&gt; What kind of pizzas?
+</p><p>nei@turbine&gt; i was about to say no... until i saw the part about the beer.
+</p><p>rei@Turbine&gt; There are no current plans to implement that, sorry... we also do encourage creating new characters.
+</p><p>nei@turbine&gt; but no, the only thing i could see are one-time quests for at most a single point or MAYBE two.
+</p><p>rei@Turbine&gt; Done.
+</p><p>nei@turbine&gt; done.
+</p><p>Cravin1414&gt; Are there gonna be anymore new servers and if so think its possible to have a RACE war server where say for instance sho are nonpk to other sho but are pk to the other races and vice versus? This is something me and a few friends would like to see! Done
+</p><p>Crowley@turbine&gt; ewww, race wars, all sorts of creepy connotations there
+</p><p>nei@turbine&gt; especially with our 3 human races...
+</p><p>nei@turbine&gt; eegads.
+</p><p>rei@Turbine&gt; We are not going to have racewar servers&#160;:)
+</p><p>Crowley@turbine&gt; as for new servers... I don't think that's our row to hoe
+</p><p>rei@Turbine&gt; Done.
+</p><p>Crowley@turbine&gt; Done
+</p><p>cwpool&gt; I am a level 64 Aluvian female mage without my dagger skill, I am a member of a very large Monarchy 2000+ and have found that many of us females are without our heritage skill...
+</p><p>cwpool&gt; With the new quests: Atlans, Ravenous, Hollow and the new masks we are finding quests useless to us. I hear this is a bug and if it is will you be fixing it? TY GA
+</p><p>rei@Turbine&gt; Hmm, that's a difficult bug....
+</p><p>rei@Turbine&gt; We are looking into what can be done, but it's not an easy situation.
+</p><p>rei@Turbine&gt; Done.
+</p><p>mike_henry&gt; Q: Any ETA on when we are gonna be able to know where a monster hit us? I.E. "Drudge Skulker hits you on your abdomen for 64 points of electrical damage"...that would help alot and add alot more realism...
+</p><p>mike_henry&gt; I would also like to say hi to my awesome monarchy that doesn't care about me, and all my cool friends who just use me as bait...kudos to the guy who designed Soul Fearing Quest...done
+</p><p>rei@Turbine&gt; No ETA, but it's still in our want-to-do-list.
+</p><p>rei@Turbine&gt; Done.
+</p><p>meolas&gt; Competitive ( want to have a shot at montly events and drop ),OVER 3 months,30 bu knife slower then 135 cestus, atlan 2-8 *LMAO*,no doable monster loot weapons,we have waited long enough.what does this all mean, DAGGER... THIS YEAR?????? JUST GET IT DONE.
+</p><p>meolas&gt; done
+</p><p>nei@turbine&gt; well, if that was the "Dagger complaint"...
+</p><p>poll3975&gt; Can Mentors and Items that permanently increase skills be added to the game? ex Raising my Alchemy skill with xp from killing skeletons....
+</p><p>nei@turbine&gt; wait
+</p><p>nei@turbine&gt; go back
+</p><p>nei@turbine&gt; stop
+</p><p>poll3975&gt; Are fleshless jaws clacking alchemy formulae?&#160;:) I'd rather quest for secret books on Entarra's Mystical Flying Potion. Such items pour X xp into a skill maybe lvling the char. Usable once/char. Mentors meet you weekly to teach...
+</p><p>+Chaos@AC&gt; Hold on a sec Poll, ok?
+</p><p>poll3975&gt; sure
+</p><p>+Chaos@AC&gt; thanks!
+</p><p>nei@turbine&gt; dagger fix: pt 1 in november... quick fix..
+</p><p>nei@turbine&gt; pt 2 (the interesting one): "after that"
+</p><p>nei@turbine&gt; pt 1 = tweaks to some weapons.
+</p><p>nei@turbine&gt; pt 2 = something that will have other classes crying since dagger got something cooler than them =p
+</p><p>nei@turbine&gt; done.
+</p><p>+Chaos@AC&gt; Okay Nei, thanks&#160;:)
+</p><p>+Chaos@AC&gt; Poll go ahead and finish out your question please&#160;:)
+</p><p>poll3975&gt; their skill. Each meeting skill may go up by 5 pts. Limit char to 1 mentor, must pay NPC mentors appropriately. Mentor must have skill char &amp; limited # of students. Done properly great use of patrons w/new Mentor skill. Thnx for the game &amp; chat. Done.
+</p><p>+Chaos@AC&gt; thanks!
+</p><p>rei@Turbine&gt; It's a neat concept, probably difficult to balance, and not likely any time soon.
+</p><p>rei@Turbine&gt; Done.
+</p><p>SmokeBuddha&gt; Are there any plans to make Missile Def. a viable skill? Missile Def. is only an 8 credit arcane. I would like to see high lvl monsters shooting hard hitting missiles or the option to sell it back, as it is it is utterly worthless. Thanks for your time.
+</p><p>SmokeBuddha&gt; Koji Miyamoto of Frostfell of TBU Monarchy.
+</p><p>SmokeBuddha&gt; done
+</p><p>nei@turbine&gt; (the conversation is being held presently)
+</p><p>rei@Turbine&gt; It's certainly a good issue ... we'll have to look into it. There aren't current plans but that could always change.
+</p><p>rei@Turbine&gt; Done.
+</p><p>shekoush&gt; Q: r staff users going to get some luv soon? staffers r the only melee users that don't have a quest/special weapon, unarmed have Hammud, sword have SoLL; axe have SoC (u get the idea). pls don't tell me we have the atlan/rav/hollow cuz all melee have'm
+</p><p>shekoush&gt; done
+</p><p>nei@turbine&gt; *coughs something about the atlan...*
+</p><p>nei@turbine&gt; but there's more staffing coming your way shortly.
+</p><p>Crowley@turbine&gt; Staff (and spear!) are getting quest items some time soon
+</p><p>nei@turbine&gt; done.
+</p><p>Crowley@turbine&gt; Done
+</p><p>Fry9&gt; Question: I was wondering if u can improve the platemail?... same burden, and armor level. however improve the protects like the superior helm. The reason i ask this...
+</p><p>Fry9&gt; hang on
+</p><p>Fry9&gt; platemail is ... well... horrible for darktide, and when i thought of knights, and armor, i thought of platemail... i'm not talking about store bought,
+</p><p>Fry9&gt; it could be quest platemail, spread out around the land.... simular to that superior helm... [in difficulty to get, and in protects]
+</p><p>nei@turbine&gt; talk to cheeseman...
+</p><p>nei@turbine&gt; he loves his plate =p
+</p><p>Fry9&gt; done.==== nei@turbine *casts a singular red eye about the room* sounds like og, never saids anything, just looks around.
+</p><p>nei@turbine&gt; there exists plate that has GOOD ele prots...
+</p><p>Crowley@turbine&gt; lol
+</p><p>nei@turbine&gt; the problem is on DT, you'll be dropping it all the time.
+</p><p>nei@turbine&gt; (instead ask for a price reduction in the metal armors.... *Hint*)
+</p><p>nei@turbine&gt; done.
+</p><p>starchboy&gt; Hello, I was wondering if you could add in some type of clothing that you could wear over your armor like a sircoat or a robe or something you could use for guild destinction Done.
+</p><p>rei@Turbine&gt; That's an interesting question that has been kicked around for a very long time (before AC came out actually)
+</p><p>rei@Turbine&gt; However, it is not currently possible.
+</p><p>rei@Turbine&gt; We are not likely to do it any time soon.
+</p><p>rei@Turbine&gt; Done.
+</p><p>+zParaduck&gt; Hello! Do you plan to have a live destruction of a town on Thanksgiving by Giant Turkeys (or similar)?
+</p><p>+zParaduck&gt; They could be 2-3 times as tall as a human and go around in packs stampeding Dereth and causing cahos among the land! A live destruction of towns would be cool! *Imagines seeing a turkey casting War Magic Inept. V on him*
+</p><p>+zParaduck&gt; Stampeding Turkeys.....Turkey Feather Robes =) Chaos in Dereth rules! PS: Note to Sean to check your e-mail. Thanks for these chats and nice updates ^_^ Shootouts to those who asked :p Done
+</p><p>sean@Turbine&gt; Ok, who's been leaking November's event?
+</p><p>Crowley@turbine&gt; I've seen rampaging turkeys in the South Park FPS. Not going to repeat that here.
+</p><p>nei@turbine&gt; turkeys? feh! who needs em when a single bunny can crush a town by himself?
+</p><p>rei@Turbine&gt; Thanksgiving vs. Easter?
+</p><p>nei@turbine&gt; moving along.
+</p><p>Polloc9&gt; what is better against blunt attack.... olthoi helm 230al below, heaume 150al average, or superior helm 100 al above average, ..... [assuming no buffs] .... done
+</p><p>Crowley@turbine&gt; I have some plans for poultry-based loving, but prolly not for Nov
+</p><p>Crowley@turbine&gt; (done)
+</p>
+jason@Turbine&gt; the bunny 0\/\/</font></div></div><div id="catlinks" class="catlinks" data-mw="interface"><div id="mw-normal-catlinks" class="mw-normal-catlinks"><a class="acw-nolink">Categories</a>: <ul><li><a href="/wiki/Category~3AUpdate.html" title="Category:Update">Update</a></li><li><a href="/wiki/Category~3AMicrosoft_Zone_Archive.html" title="Category:Microsoft Zone Archive">Microsoft Zone Archive</a></li><li><a href="/wiki/Category~3ADeveloper_Chat.html" title="Category:Developer Chat">Developer Chat</a></li></ul></div></div><div class="visualClear"></div></div></div>
+		<div class="visualClear"></div>
+	</div>
+	<div id="column-one" >
+		<h2>Navigation menu</h2>
+		<div class="portlet" id="p-logo" role="banner">
+			<a href="/wiki/Home.html" class="mw-wiki-logo"></a>
+		</div>
+		<div id="sidebar">
+		<div role="navigation" class="portlet" id="p-navigation"><h3>Navigation</h3><div class="pBody"><ul><li><a class="acw-nolink">Home</a></li><li><a class="acw-nolink">Quests</a></li><li><a class="acw-nolink">Creatures</a></li><li><a class="acw-nolink">Items</a></li><li><a class="acw-nolink">Locations</a></li><li><a class="acw-nolink">Tailoring</a></li><li><a class="acw-nolink">Patches</a></li><li><a class="acw-nolink">Live Events</a></li><li><a class="acw-nolink">Getting Started</a></li></ul></div></div><div role="search" class="portlet" id="p-search"><h3><label for="searchInput">Search</label></h3><div class="pBody" id="searchBody"><form action="/search.html" id="searchform"><input type="search" name="q" id="searchInput" placeholder="Search page titles" autocomplete="off"> <input type="submit" class="searchButton" value="Go"></form><div id="acw-suggest"></div></div></div>
+		</div>
+		<a href="#sidebar" title="Jump to navigation"
+			class="menu-toggle" id="sidebar-toggle"></a>
+		<a href="#p-personal" title="user tools"
+			class="menu-toggle" id="p-personal-toggle"></a>
+		<a href="#globalWrapper" title="back to top"
+			class="menu-toggle" id="globalWrapper-toggle"></a>
+	</div>
+	<!-- end of the left (by default at least) column -->
+	<div class="visualClear"></div>
+	<div id="footer" role="contentinfo"><ul id="f-list"><li>Archived copy of the Asheron's Call Community Wiki (ACCW, formerly acpedia.org). Text written by the ACCW community and contributors; Asheron's Call is a trademark of its owners. Read-only archive.</li></ul></div>
+</div>
+<script src="/static/search.js" defer></script></body>
+</html>

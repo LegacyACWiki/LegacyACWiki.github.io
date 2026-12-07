@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html class="client-nojs" lang="en" dir="ltr">
+<head>
+<meta charset="UTF-8">
+<title>Category:Magic Absorbing - Asheron&#x27;s Call Community Wiki</title>
+<meta name="ResourceLoaderDynamicStyles" content="">
+<meta name="format-detection" content="telephone=no">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes, minimum-scale=0.25, maximum-scale=5.0">
+<link rel="stylesheet" href="/static/wiki.css"><link rel="icon" href="/favicon.ico"></head>
+<body class="mediawiki ltr sitedir-ltr ns-14 ns-subject page-Category_Magic_Absorbing skin-monobook action-view"><div id="globalWrapper">
+	<div id="column-content">
+		<div id="content" class="mw-body" role="main"><a id="top"></a><h1 id="firstHeading" class="firstHeading mw-first-heading"><span class="mw-page-title-namespace">Category</span><span class="mw-page-title-separator">:</span><span class="mw-page-title-main">Magic Absorbing</span></h1><div id="bodyContent" class="mw-body-content"><div id="siteSub">From Asheron&#x27;s Call Community Wiki</div><div id="contentSub"></div><div class="mw-content-ltr mw-parser-output" lang="en" dir="ltr"><p>Magic Absorbing will negate a portion of all magical projectile attacks. The maximum amount of damage negated depends on the item and is based on the base magic defense (for Tomes and the Fetish of the Dark Idols) or the base shield (for all shields) of the character wielding the item. Maximum damage reduction is achieved at 319 base <a href="/wiki/Magic_Defense.html" title="Magic Defense">Magic Defense</a> (for Tomes and the Fetish of the Dark Idols) and 433 base <a href="/wiki/Shield.html" title="Shield">Shield</a> (for all shields).  Specialized shield can provide 100% of the maximum absorption of the item while trained shield maxes at 80% of the items maximum benefit.
+</p>
+<div id="toc" class="toc" role="navigation" aria-labelledby="mw-toc-heading"><input type="checkbox" role="button" id="toctogglecheckbox" class="toctogglecheckbox" style="display:none" /><div class="toctitle" lang="en" dir="ltr"><h2 id="mw-toc-heading">Contents</h2><span class="toctogglespan"><label class="toctogglelabel" for="toctogglecheckbox"></label></span></div>
+<ul>
+<li class="toclevel-1 tocsection-1"><a href="#Formulas"><span class="tocnumber">1</span> <span class="toctext">Formulas</span></a>
+<ul>
+<li class="toclevel-2 tocsection-2"><a href="#Shields"><span class="tocnumber">1.1</span> <span class="toctext">Shields</span></a></li>
+<li class="toclevel-2 tocsection-3"><a href="#Tomes_and_Bows"><span class="tocnumber">1.2</span> <span class="toctext">Tomes and Bows</span></a></li>
+</ul>
+</li>
+<li class="toclevel-1 tocsection-4"><a href="#Items"><span class="tocnumber">2</span> <span class="toctext">Items</span></a></li>
+<li class="toclevel-1 tocsection-5"><a href="#Analysis"><span class="tocnumber">3</span> <span class="toctext">Analysis</span></a></li>
+</ul>
+</div>
+<h2><span class="mw-headline" id="Formulas">Formulas</span></h2>
+<h3><span class="mw-headline" id="Shields">Shields</span></h3>
+<p>The formula to determine magic absorption for shields:
+</p>
+<ul><li>RED = 100% * ((CAP * ST * SKILL * 0.0030) - (CAP * ST *.3))</li></ul>
+<ul><li>Where:
+<ul><li>RED = Reduction%</li>
+<li>CAP = Maximum reduction/100%</li>
+<li>ST = 1.0 for specialized, 0.8 for trained/untrained</li>
+<li>SKILL = 100 to 433 (above 433 base shield you always achieve the maximum&#160;%)</li></ul></li></ul>
+<h3><span class="mw-headline" id="Tomes_and_Bows">Tomes and Bows</span></h3>
+<p>The formula to determine magic absorption for Tomes and the Fetish of the Dark Idols:
+</p>
+<ul><li>For a 25% maximum item: (magic absorbing&#160;%) = 25 - (0.1 * (319 - base magic defense))</li>
+<li>For a 10% maximum item: (magic absorbing&#160;%) = 10 - (0.4 * (319 - base magic defense))</li></ul>
+<h2><span class="mw-headline" id="Items">Items</span></h2>
+<table class="wikitable sortable">
+<tbody><tr>
+<th>Equipment
+</th>
+<th>Max Reduction
+</th>
+<th>Calculating Skill
+</th></tr>
+<tr>
+<td><span class="mw-default-size" typeof="mw:File"><a href="/wiki/Aegis_of_the_Gold_Gear.html" title="Aegis of the Gold Gear"><img src="/images/b/b8/Aegis_of_the_Gold_Gear_Icon.png" width="32" height="32" class="mw-file-element" /></a></span> <a href="/wiki/Aegis_of_the_Gold_Gear.html" title="Aegis of the Gold Gear">Aegis of the Gold Gear</a></td>
+<td>25%</td>
+<td>Shield
+</td></tr>
+<tr>
+<td><span class="mw-default-size" typeof="mw:File"><a href="/wiki/Aegis_of_the_Golden_Flame.html" title="Aegis of the Golden Flame"><img src="/images/d/d8/Aegis_of_the_Golden_Flame_Icon.png" width="32" height="32" class="mw-file-element" /></a></span> <a href="/wiki/Aegis_of_the_Golden_Flame.html" title="Aegis of the Golden Flame">Aegis of the Golden Flame</a></td>
+<td>10%</td>
+<td>Shield
+</td></tr>
+<tr>
+<td><span class="mw-default-size" typeof="mw:File"><a href="/wiki/Fetish_of_the_Dark_Idols.html" title="Fetish of the Dark Idols"><img src="/images/1/1c/Fetish_of_the_Dark_Idols_Icon.png" width="32" height="32" class="mw-file-element" /></a></span> <a href="/wiki/Fetish_of_the_Dark_Idols.html" title="Fetish of the Dark Idols">Fetish of the Dark Idols</a></td>
+<td>25%</td>
+<td>Magic Defense
+</td></tr>
+<tr>
+<td><span class="mw-default-size" typeof="mw:File"><a href="/wiki/Gear_Shield.html" title="Gear Shield"><img src="/images/7/74/Gear_Shield_Icon.png" width="32" height="32" class="mw-file-element" /></a></span> <a href="/wiki/Gear_Shield.html" title="Gear Shield">Gear Shield</a></td>
+<td>10%</td>
+<td>Shield
+</td></tr>
+<tr>
+<td><span class="mw-default-size" typeof="mw:File"><a href="/wiki/Raven_Aegis.html" title="Raven Aegis"><img src="/images/9/92/Raven_Aegis_Icon.png" width="32" height="32" class="mw-file-element" /></a></span> <a href="/wiki/Raven_Aegis.html" title="Raven Aegis">Raven Aegis</a></td>
+<td>25%</td>
+<td>Shield
+</td></tr>
+<tr>
+<td><span class="mw-default-size" typeof="mw:File"><a href="/wiki/Sanguinary_Aegis.html" title="Sanguinary Aegis"><img src="/images/9/99/Sanguinary_Aegis_Icon.png" width="32" height="32" class="mw-file-element" /></a></span> <a href="/wiki/Sanguinary_Aegis.html" title="Sanguinary Aegis">Sanguinary Aegis</a></td>
+<td>25%</td>
+<td>Shield
+</td></tr>
+<tr>
+<td><span class="mw-default-size" typeof="mw:File"><a href="/wiki/Shield_of_Engorgement.html" title="Shield of Engorgement"><img src="/images/3/3b/Shield_of_Engorgement_Icon.png" width="32" height="32" class="mw-file-element" /></a></span> <a href="/wiki/Shield_of_Engorgement.html" title="Shield of Engorgement">Shield of Engorgement</a></td>
+<td>15%</td>
+<td>Shield
+</td></tr>
+<tr>
+<td><span class="mw-default-size" typeof="mw:File"><a href="/wiki/Shield_of_Isin_Dule.html" title="Shield of Isin Dule"><img src="/images/2/26/Shield_of_Isin_Dule_Icon.png" width="32" height="32" class="mw-file-element" /></a></span> <a href="/wiki/Shield_of_Isin_Dule.html" title="Shield of Isin Dule">Shield of Isin Dule</a></td>
+<td>10%</td>
+<td>Shield
+</td></tr>
+<tr>
+<td><span class="mw-default-size" typeof="mw:File"><a href="/wiki/Shield_of_Perfect_Light.html" title="Shield of Perfect Light"><img src="/images/6/63/Shield_of_Perfect_Light_Icon.png" width="32" height="32" class="mw-file-element" /></a></span> <a href="/wiki/Shield_of_Perfect_Light.html" title="Shield of Perfect Light">Shield of Perfect Light</a></td>
+<td>10%</td>
+<td>Shield
+</td></tr>
+<tr>
+<td><span class="mw-default-size" typeof="mw:File"><a href="/wiki/Tome_of_Caustics.html" title="Tome of Caustics"><img src="/images/6/69/Tome_of_Caustics_Icon.png" width="32" height="32" class="mw-file-element" /></a></span> <a href="/wiki/Tome_of_Caustics.html" title="Tome of Caustics">Tome of Caustics</a></td>
+<td>10%</td>
+<td>Magic Defense
+</td></tr>
+<tr>
+<td><span class="mw-default-size" typeof="mw:File"><a href="/wiki/Tome_of_Chill.html" title="Tome of Chill"><img src="/images/9/97/Tome_of_Chill_Icon.png" width="32" height="32" class="mw-file-element" /></a></span> <a href="/wiki/Tome_of_Chill.html" title="Tome of Chill">Tome of Chill</a></td>
+<td>10%</td>
+<td>Magic Defense
+</td></tr>
+<tr>
+<td><span class="mw-default-size" typeof="mw:File"><a href="/wiki/Tome_of_Flame.html" title="Tome of Flame"><img src="/images/0/0f/Tome_of_Flame_Icon.png" width="32" height="32" class="mw-file-element" /></a></span> <a href="/wiki/Tome_of_Flame.html" title="Tome of Flame">Tome of Flame</a></td>
+<td>10%</td>
+<td>Magic Defense
+</td></tr>
+</tbody></table>
+<h2><span class="mw-headline" id="Analysis">Analysis</span></h2>
+<ul><li>A character with trained/specialized shield skill can achieve maximum absorption fairly easily, as their base shield can likely be raised over 433.</li>
+<li>A character that does not have shield or missile weapons trained can still benefit from magic absorbing items by using a shield or imbued missile weapon with no wield requirement.
+<ul><li>A character with untrained shield wielding a 25% shield with 10 base Strength and Coordination gives:
+<ul><li>((.25 * .8 * 200 * .0030) - (.25 * .8 * .3) = .06 or 6% absorption</li></ul></li>
+<li>A character with untrained shield wielding a 25% shield with 100 base Strength and Coordination gives:
+<ul><li>((.25 * .8 * 290 * .0030) - (.25 * .8 * .3) = .114 or 11.4% absorption</li></ul></li>
+<li>A character wielding a Fetish of the Dark Idols imbued missile weapon with 10 base Focus and Willpower and trained Magic Defense gives:
+<ul><li>25 - (.1 * (319 - 265)) = 19.6% absorption</li></ul></li>
+<li>A character wielding a Fetish of the Dark Idols imbued missile weapon with 100 base Focus and Willpower and trained Magic Defense gives:
+<ul><li>25 - (.1 * (319 - 291)) = 22.2% absorption</li></ul></li>
+<li>A character wielding a Fetish of the Dark Idols imbued missile weapon with 10 base Focus and Willpower and specialized Magic Defense gives:
+<ul><li>25 - (.1 * (319 - 293)) = 22.4% absorption</li></ul></li>
+<li>A character wielding a Fetish of the Dark Idols imbued missile weapon with 100 base Focus and Willpower and specialized Magic Defense gives:
+<ul><li>25 - (.1 * (319 - 319)) = 25% absorption</li></ul></li></ul></li>
+<li>So for non-shield, non-missile weapon characters, an imbued no wield missile weapon provides the most absorption.  Mages can also use one of the tomes to get a lower amount of absorption but still be able to cast spells.</li></ul></div><div class="mw-category-generated"><h2>Pages in category "Magic Absorbing"</h2><p>17 total.</p><div class="mw-category" style="column-width:20em"><ul><li><a class="acw-nolink">Aegis of the Gold Gear</a></li><li><a class="acw-nolink">Aegis of the Golden Flame</a></li><li><a class="acw-nolink">Fetish of the Dark Idols</a></li><li><a class="acw-nolink">Gear Shield</a></li><li><a class="acw-nolink">Oak Corrupted Heartwood Wand</a></li><li><a class="acw-nolink">Oak Stormwood Wand</a></li><li><a class="acw-nolink">Raven Aegis</a></li><li><a class="acw-nolink">Raven Bow</a></li><li><a class="acw-nolink">Raven Crossbow</a></li><li><a class="acw-nolink">Sanguinary Aegis</a></li><li><a class="acw-nolink">Shield of Engorgement</a></li><li><a class="acw-nolink">Shield of Isin Dule</a></li><li><a class="acw-nolink">Shield of Perfect Light</a></li><li><a class="acw-nolink">Stormwood Wand</a></li><li><a class="acw-nolink">Tome of Caustics</a></li><li><a class="acw-nolink">Tome of Chill</a></li><li><a class="acw-nolink">Tome of Flame</a></li></ul></div></div><div id="catlinks" class="catlinks" data-mw="interface"><div id="mw-normal-catlinks" class="mw-normal-catlinks"><a class="acw-nolink">Category</a>: <ul><li><a href="/wiki/Category~3ASpecial_Property.html" title="Category:Special Property">Special Property</a></li></ul></div></div><div class="visualClear"></div></div></div>
+		<div class="visualClear"></div>
+	</div>
+	<div id="column-one" >
+		<h2>Navigation menu</h2>
+		<div class="portlet" id="p-logo" role="banner">
+			<a href="/wiki/Home.html" class="mw-wiki-logo"></a>
+		</div>
+		<div id="sidebar">
+		<div role="navigation" class="portlet" id="p-navigation"><h3>Navigation</h3><div class="pBody"><ul><li><a class="acw-nolink">Home</a></li><li><a class="acw-nolink">Quests</a></li><li><a class="acw-nolink">Creatures</a></li><li><a class="acw-nolink">Items</a></li><li><a class="acw-nolink">Locations</a></li><li><a class="acw-nolink">Tailoring</a></li><li><a class="acw-nolink">Patches</a></li><li><a class="acw-nolink">Live Events</a></li><li><a class="acw-nolink">Getting Started</a></li></ul></div></div><div role="search" class="portlet" id="p-search"><h3><label for="searchInput">Search</label></h3><div class="pBody" id="searchBody"><form action="/search.html" id="searchform"><input type="search" name="q" id="searchInput" placeholder="Search page titles" autocomplete="off"> <input type="submit" class="searchButton" value="Go"></form><div id="acw-suggest"></div></div></div>
+		</div>
+		<a href="#sidebar" title="Jump to navigation"
+			class="menu-toggle" id="sidebar-toggle"></a>
+		<a href="#p-personal" title="user tools"
+			class="menu-toggle" id="p-personal-toggle"></a>
+		<a href="#globalWrapper" title="back to top"
+			class="menu-toggle" id="globalWrapper-toggle"></a>
+	</div>
+	<!-- end of the left (by default at least) column -->
+	<div class="visualClear"></div>
+	<div id="footer" role="contentinfo"><ul id="f-list"><li>Archived copy of the Asheron's Call Community Wiki (ACCW, formerly acpedia.org). Text written by the ACCW community and contributors; Asheron's Call is a trademark of its owners. Read-only archive.</li></ul></div>
+</div>
+<script src="/static/search.js" defer></script></body>
+</html>

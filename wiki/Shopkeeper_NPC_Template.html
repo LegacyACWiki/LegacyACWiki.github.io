@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html class="client-nojs" lang="en" dir="ltr">
+<head>
+<meta charset="UTF-8">
+<title>Shopkeeper NPC Template - Asheron&#x27;s Call Community Wiki</title>
+<meta name="ResourceLoaderDynamicStyles" content="">
+<meta name="format-detection" content="telephone=no">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes, minimum-scale=0.25, maximum-scale=5.0">
+<link rel="stylesheet" href="/static/wiki.css"><link rel="icon" href="/favicon.ico"></head>
+<body class="mediawiki ltr sitedir-ltr ns-0 ns-subject page-Shopkeeper_NPC_Template skin-monobook action-view"><div id="globalWrapper">
+	<div id="column-content">
+		<div id="content" class="mw-body" role="main"><a id="top"></a><h1 id="firstHeading" class="firstHeading mw-first-heading"><span class="mw-page-title-main">Shopkeeper NPC Template</span></h1><div id="bodyContent" class="mw-body-content"><div id="siteSub">From Asheron&#x27;s Call Community Wiki</div><div id="contentSub"></div><div class="mw-content-ltr mw-parser-output" lang="en" dir="ltr"><table border="0" cellpadding="8" align="right">
+<tbody><tr>
+<td><div id="toc" class="toc" role="navigation" aria-labelledby="mw-toc-heading"><input type="checkbox" role="button" id="toctogglecheckbox" class="toctogglecheckbox" style="display:none" /><div class="toctitle" lang="en" dir="ltr"><h2 id="mw-toc-heading">Contents</h2><span class="toctogglespan"><label class="toctogglelabel" for="toctogglecheckbox"></label></span></div>
+<ul>
+<li class="toclevel-1 tocsection-1"><a href="#Wiki_Code"><span class="tocnumber">1</span> <span class="toctext">Wiki Code</span></a></li>
+<li class="toclevel-1 tocsection-2"><a href="#Example"><span class="tocnumber">2</span> <span class="toctext">Example</span></a></li>
+<li class="toclevel-1 tocsection-3"><a href="#Inventories"><span class="tocnumber">3</span> <span class="toctext">Inventories</span></a>
+<ul>
+<li class="toclevel-2 tocsection-4"><a href="#Alchemical_Items"><span class="tocnumber">3.1</span> <span class="toctext">Alchemical Items</span></a></li>
+<li class="toclevel-2 tocsection-5"><a href="#Books,_Paper"><span class="tocnumber">3.2</span> <span class="toctext">Books, Paper</span></a></li>
+<li class="toclevel-2 tocsection-6"><a href="#Containers"><span class="tocnumber">3.3</span> <span class="toctext">Containers</span></a></li>
+<li class="toclevel-2 tocsection-7"><a href="#Fletching_Items"><span class="tocnumber">3.4</span> <span class="toctext">Fletching Items</span></a></li>
+<li class="toclevel-2 tocsection-8"><a href="#Keys,_Tools"><span class="tocnumber">3.5</span> <span class="toctext">Keys, Tools</span></a></li>
+<li class="toclevel-2 tocsection-9"><a href="#Miscellaneous"><span class="tocnumber">3.6</span> <span class="toctext">Miscellaneous</span></a></li>
+<li class="toclevel-2 tocsection-10"><a href="#Trade_Notes"><span class="tocnumber">3.7</span> <span class="toctext">Trade Notes</span></a></li>
+</ul>
+</li>
+</ul>
+</div>
+</td></tr>
+</tbody></table>
+<p><i><b>Related topics:</b> <a href="/wiki/Page_Templates.html" title="Page Templates">Page Templates</a>, <a href="/wiki/NPCs.html" title="NPCs">NPCs</a>, <a href="/wiki/Quest_NPC_Template.html" title="Quest NPC Template">Quest NPC Template</a>, <a href="/wiki/Crafter_NPC_Template.html" title="Crafter NPC Template">Crafter NPC Template</a>, <a class="acw-nolink">{{NPC}}</a>, <a class="acw-nolink">{{Intro}}</a>, <a class="acw-nolink">Inventory Table}}</a>, <a class="acw-nolink">Inventory Item</a></i>
+</p><p>Use this template for Vendor NPCs, shopkeepers that sell items, whether for pyreals or for an <a href="/wiki/Currency.html#Alternative_Currencies" class="mw-redirect" title="Alternative Currency">Alternative Currency</a>. If at all possible use an in game screen shot that is 300x400 pixels and append "Live" to the name. For example, Hurnmel the Smith Live.jpg. Place an image of the in game stats panel using just the name (e.g., Hurnmel the Smith.jpg) on the Talk page for future reference.
+</p>
+<ul><li>Leave blank any items that do not apply.</li>
+<li>The page will automatically be categorized as an NPC. Add any additional categories as appropriate, for example <a href="/wiki/Category~3AShopkeeper.html" title="Category:Shopkeeper">Shopkeeper</a> (included in code below), <a href="/wiki/Category~3AQuest_NPC.html" title="Category:Quest NPC">Librarian</a> or <a href="/wiki/Category~3AQuest_NPC.html" title="Category:Quest NPC">Translator</a>.</li>
+<li>Patch introduced, related quests, and updated should be wiki linked (double brackets).</li>
+<li>If there is no live image indicated or if it is "Live.jpg" then a temporary image will be displayed.</li>
+<li>For each category sold, use an <tt><a class="acw-nolink">{{Inventory Table}}</a></tt> to list the items and their prices. Lists of common items are at the bottom of this page, you can copy them and delete the ones that don't apply. You can manually convert the prices or you can use the soon to be released <a href="/wiki/Wiki_Swiss_Tool.html" title="Wiki Swiss Tool">Wiki Swiss Tool 1.05</a> to automatically convert all prices for you.</li></ul>
+<h2><span class="mw-headline" id="Wiki_Code">Wiki Code</span></h2><p>
+&lt;section begin=ShopkeeperNPC /&gt;</p><pre style="width:auto; overflow:auto">{{Intro
+ | Patch Introduced = 
+ |   Related Quests = 
+ |          Updated = 
+}}
+{{NPC
+ |         Name = 
+ |   Live Image =  Live.jpg
+ |         Race = 
+ |        Title = 
+ |       Status = Non-Player Killer
+ |        Level = 
+ |     Strength = 
+ |    Endurance = 
+ | Coordination = 
+ |    Quickness = 
+ |        Focus = 
+ |         Self = 
+ |       Health = 
+ |      Stamina = 
+ |         Mana = 
+ |     Location = 
+}}
+== Notes ==
+* Route: 
+* Sells at [[??%]], buys at [[??%]].
+== Currency ==
+{{Icon Bullet|Pyreal}}
+== Inventory ==
+===&#160;?? ===
+{{Inventory Table
+ | Table Rows = 
+{{Inventory Item |  |  }}
+{{Inventory Item |  |  }}
+{{Inventory Item |  |  }}
+{{Inventory Item |  |  }}
+}}
+== Lore &amp; Dialog ==
+&lt;font color=darkgoldenrod&gt;
+&lt;/font&gt;
+== Update History ==
+{{Update History|
+Patch Name
+*&#160;??
+}}
+[[Category:Shopkeeper]]
+</pre><p>&lt;section end=ShopkeeperNPC /&gt;
+</p><h2><span class="mw-headline" id="Example">Example</span></h2>
+<p>See <a href="/wiki/Hurnmel_the_Smith.html" title="Hurnmel the Smith">Hurnmel the Smith</a> for the results of the example code below:
+</p>
+<pre style="width:auto; overflow:auto">{{Intro
+ | Patch Introduced = [[Dark Materials]]
+ | Related Quests = [[Ancient Mhoire Coin]]s, [[Graveyard]], [[Call of Mhoire Forge]], [[Spectral Weapons]]
+ | Updated = 
+}}
+{{NPC
+ |         Name = Hurnmel the Smith
+ |   Live Image = Hurnmel the Smith Live.jpg
+ |         Race = Ghost
+ |        Title = Ghostly Blacksmith
+ |       Status = Non-Player Killer
+ |        Level = 87
+ |     Strength = 75
+ |    Endurance = 70
+ | Coordination = 70
+ |    Quickness = 50
+ |        Focus = 30
+ |         Self = 30
+ |       Health = 95
+ |      Stamina = 165
+ |         Mana = 70
+ |     Location = 65.4S 44.0W in [[Graveyard]] (only appears at [[Time|night]] and at the bottom of the [[Mhoire Armory]].
+}}
+== Notes ==
+* Route: Take a [[Small Black Hill]] portal to [[Wai Jhou]] and run southeast to [[Graveyard]]. Alternatively you can tie to the exit portal of [[Metos]] north of Graveyard at 61.3S 46.7W.
+* Hurnmel uses [[Alternative Currency | alternative currencies]], [[Ancient Mhoire Coin | Ancient Mhoire coins]] in Graveyard and [[Spectral Ingot]]s in [[Mhoire Armory]].
+* At night [[Time | time]] Hurnmel is located deep inside a bunker behind a hidden wall in the middle of [[Graveyard]] (65.4S 44.0W).
+* He can also be found deep inside the [[Mhoire Armory]], and is always there, however he only sells ingots in this location.
+== Currency ==
+{{Icon Bullet|Ancient Mhoire Coin}} ([[Graveyard]])
+{{Icon Bullet|Spectral Ingot}} [[Spectral Ingot]] ([[Mhoire Armory]])
+== [[Graveyard]] Inventory ==
+=== Books, Paper ===
+{{Inventory Table
+ | Table Rows = 
+{{Inventory Item | Scroll of Ancient Graveyard Recall | 5 }}
+}}
+=== Clothing ===
+{{Inventory Table
+ | Table Rows = 
+{{Inventory Item | Ceremonial Tunic | 15 }}
+{{Inventory Item | Ceremonial Leggings | 15 }}
+}}
+=== Gems ===
+{{Inventory Table
+ | Table Rows = 
+{{Inventory Item | Maelstrom of Souls Gem | 25 }}
+{{Inventory Item | Gem of Spectral Force | 25 }}
+{{Inventory Item | Spectral Shield Armor Augmentation | 25 }}
+{{Inventory Item | Magic Defense Weapon Augmentation | 5 }}
+{{Inventory Item | Spectral Axe Mastery Crystal | 2 }}
+{{Inventory Item | Spectral Bow Mastery Crystal | 2 }}
+{{Inventory Item | Spectral Crossbow Mastery Crystal | 2 }}
+{{Inventory Item | Spectral Dagger Mastery Crystal | 2 }}
+{{Inventory Item | Spectral Mace Mastery Crystal | 2 }}
+{{Inventory Item | Spectral Spear Mastery Crystal | 2 }}
+{{Inventory Item | Spectral Staff Mastery Crystal | 2 }}
+{{Inventory Item | Spectral Sword Mastery Crystal | 2 }}
+{{Inventory Item | Spectral Thrown Weapon Mastery Crystal | 2 }}
+{{Inventory Item | Spectral Unarmed Combat Mastery Crystal | 2 }}
+{{Inventory Item | Spectral Crystal of the Hieromancer | 2 }}
+{{Inventory Item | Spectral Crystal of the Life Giver | 2 }}
+}}
+=== Magic Items ===
+{{Inventory Table
+ | Table Rows = 
+{{Inventory Item | Tome of Chill | 15 }}
+}}
+=== Miscellaneous ===
+{{Inventory Table
+ | Table Rows = 
+{{Inventory Item | Spectral Chill Arrow Bundle | 1 }}
+{{Inventory Item | Spectral Chill Atlatl Dart Bundle | 1 }}
+{{Inventory Item | Spectral Chill Bolt Bundle | 1 }}
+{{Inventory Item | Spectral Binding Stone | 15 }}
+{{Inventory Item | Ancient Emblem of Mhoire | 10 }}
+}}
+=== Weapons ===
+{{Inventory Table
+ | Table Rows = 
+{{Inventory Item | Replica BloodScorch | 25 }}
+}}
+== [[Mhoire Armory]] Inventory ==
+=== Spectral Ingots ===
+{{Inventory Table
+ | Table Rows = 
+{{Inventory Item | Axe Stamped Spectral Ingot | 1 }}
+{{Inventory Item | Claw Stamped Spectral Ingot | 1 }}
+{{Inventory Item | Dagger Stamped Spectral Ingot | 1 }}
+{{Inventory Item | Mace Stamped Spectral Ingot | 1 }}
+{{Inventory Item | Spear Stamped Spectral Ingot | 1 }}
+{{Inventory Item | Staff Stamped Spectral Ingot | 1 }}
+{{Inventory Item | Sword Stamped Spectral Ingot | 1 }}
+{{Inventory Item | Bow Stamped Spectral Ingot | 1 }}
+{{Inventory Item | Crossbow Stamped Spectral Ingot | 1 }}
+{{Inventory Item | Atlatl Stamped Spectral Ingot | 1 }}
+{{Inventory Item | Casting Stamped Spectral Ingot | 1 }}
+}}
+== Lore &amp; Dialog ==
+&lt;font color=darkgoldenrod&gt;Hurnmel the Smith tells you, "It has been many centuries since I have practiced my craft. I will create items for the living, but only for the ancient coins of my lord's house."&lt;br&gt;&lt;/font&gt;
+&lt;font color=darkgoldenrod&gt;Hurnmel the Smith tells you, "the years have stolen memory and skill from me. Choose wisely, for I may create different items in times to come."&lt;br&gt;&lt;/font&gt;
+&lt;font color=darkgoldenrod&gt;Hurnmel the Smith tells you, "You found my sanctum from the daylight. Here I make spectral weapons from the ingots the Forge Golem makes. Bring me a Spectral Ingot and I will sell you one."&lt;br&gt;&lt;/font&gt;
+[[Category:Shopkeeper]]
+[[Category:Empyrean Character]]
+[[Category:Dericost Character]]
+</pre>
+<h2><span class="mw-headline" id="Inventories">Inventories</span></h2>
+<h3><span class="mw-headline" id="Alchemical_Items">Alchemical Items</span></h3>
+<pre>=== Alchemical Items ===
+{{Inventory Table
+ | Table Rows = 
+{{Inventory Item | Alembic | 500 }}
+{{Inventory Item | Aqua Incanta | 5 }}
+{{Inventory Item | Concentrated Aqua Incanta | 250 }}
+{{Inventory Item | Mortar and Pestle | 10 }}
+{{Inventory Item | Neutral Balm | 140 }}
+{{Inventory Item | Eye Dropper | 25,000 }}
+}}
+</pre>
+<h3><span id="Books.2C_Paper"></span><span class="mw-headline" id="Books,_Paper">Books, Paper</span></h3>
+<pre>=== Books, Paper ===
+{{Inventory Table
+ | Table Rows = 
+{{Inventory Item | Parchment| 10 }}
+}}
+</pre>
+<h3><span class="mw-headline" id="Containers">Containers</span></h3>
+<pre>=== Containers ===
+{{Inventory Table
+ | Table Rows = 
+{{Inventory Item | Basket (Black) | 65 }}
+{{Inventory Item | Basket (Brown) | 65 }}
+{{Inventory Item | Basket (Olive) | 65 }}
+{{Inventory Item | Basket (Teal) | 65 }}
+{{Inventory Item | Basket (White) | 65 }}
+{{Inventory Item | Belt Pouch (Black) | 65 }}
+{{Inventory Item | Belt Pouch (Blue) | 65 }}
+{{Inventory Item | Belt Pouch (Green) | 65 }}
+{{Inventory Item | Belt Pouch (Olive) | 65 }}
+{{Inventory Item | Belt Pouch (Purple) | 65 }}
+{{Inventory Item | Belt Pouch (Teal) | 65 }}
+{{Inventory Item | Belt Pouch (White) | 65 }}
+{{Inventory Item | Pack (Blue) | 65 }}
+{{Inventory Item | Pack (Brown) | 65 }}
+{{Inventory Item | Pack (Dark Gray) | 65 }}
+{{Inventory Item | Pack (Green) | 65 }}
+{{Inventory Item | Pack (Gray) | 65 }}
+{{Inventory Item | Pack (Olive) | 65 }}
+{{Inventory Item | Pack (Purple) | 65 }}
+{{Inventory Item | Pack (Red) | 65 }}
+{{Inventory Item | Pack (Teal) | 65 }}
+{{Inventory Item | Pack (White) | 65 }}
+{{Inventory Item | Sack (Brown) | 65 }}
+{{Inventory Item | Sack (Gray) | 65 }}
+{{Inventory Item | Sack (Green) | 65 }}
+{{Inventory Item | Sack (Olive) | 65 }}
+{{Inventory Item | Sack (Red) | 65 }}
+{{Inventory Item | Sack (Teal) | 65 }}
+{{Inventory Item | Sack (White) | 65 }}
+{{Inventory Item | Small Belt Pouch (Aqua) | 65 }}
+{{Inventory Item | Small Belt Pouch (Black) | 65 }}
+{{Inventory Item | Small Belt Pouch (Blue) | 65 }}
+{{Inventory Item | Small Belt Pouch (Green) | 65 }}
+{{Inventory Item | Small Belt Pouch (Olive) | 65 }}
+{{Inventory Item | Small Belt Pouch (Purple) | 65 }}
+{{Inventory Item | Small Belt Pouch (Red) | 65 }}
+{{Inventory Item | Small Belt Pouch (Teal) | 65 }}
+{{Inventory Item | Small Belt Pouch (White) | 65 }}
+}}
+</pre>
+<h3><span class="mw-headline" id="Fletching_Items">Fletching Items</span></h3>
+<pre>=== Fletching Items ===
+{{Inventory Table
+ | Table Rows = 
+{{Inventory Item | Bundle of Arrowshafts | 7 }}
+{{Inventory Item | Bundle of Quarrelshafts | 7 }}
+}}
+</pre>
+<h3><span id="Keys.2C_Tools"></span><span class="mw-headline" id="Keys,_Tools">Keys, Tools</span></h3>
+<pre>=== Keys, Tools ===
+{{Inventory Table
+ | Table Rows = 
+{{Inventory Item | Plain Lockpick | 200 }}
+{{Inventory Item | Reliable Lockpick | 400 }}
+{{Inventory Item | Good Lockpick | 675 }}
+}}
+</pre>
+<h3><span class="mw-headline" id="Miscellaneous">Miscellaneous</span></h3>
+<pre>=== Miscellaneous ===
+{{Inventory Table
+ | Table Rows = 
+{{Inventory Item | Torch | 10 }}
+}}
+</pre>
+<h3><span class="mw-headline" id="Trade_Notes">Trade Notes</span></h3>
+<p><font color="red">Note: The buy price for trade notes is invariant and can be copied verbatim.</font>
+</p>
+<pre>=== Trade Notes ===
+{{Inventory Table
+ | Table Rows = 
+{{Inventory Item | Trade Note (100) | 115 }}
+{{Inventory Item | Trade Note (500) | 575 }}
+{{Inventory Item | Trade Note (1,000) | 1,150 }}
+{{Inventory Item | Trade Note (5,000) | 5,750 }}
+{{Inventory Item | Trade Note (10,000) | 11,500 }}
+{{Inventory Item | Trade Note (50,000) | 57,500 }}
+{{Inventory Item | Trade Note (100,000) | 115,000 }}
+{{Inventory Item | Trade Note (150,000) | 172,500 }}
+{{Inventory Item | Trade Note (200,000) | 230,000 }}
+{{Inventory Item | Trade Note (250,000) | 287,500 }}
+}}
+</pre></div><div id="catlinks" class="catlinks" data-mw="interface"><div id="mw-normal-catlinks" class="mw-normal-catlinks"><a class="acw-nolink">Categories</a>: <ul><li><a href="/wiki/Category~3APage_Template.html" title="Category:Page Template">Page Template</a></li><li><a href="/wiki/Category~3AUpdate.html" title="Category:Update">Update</a></li></ul></div></div><div class="visualClear"></div></div></div>
+		<div class="visualClear"></div>
+	</div>
+	<div id="column-one" >
+		<h2>Navigation menu</h2>
+		<div class="portlet" id="p-logo" role="banner">
+			<a href="/wiki/Home.html" class="mw-wiki-logo"></a>
+		</div>
+		<div id="sidebar">
+		<div role="navigation" class="portlet" id="p-navigation"><h3>Navigation</h3><div class="pBody"><ul><li><a class="acw-nolink">Home</a></li><li><a class="acw-nolink">Quests</a></li><li><a class="acw-nolink">Creatures</a></li><li><a class="acw-nolink">Items</a></li><li><a class="acw-nolink">Locations</a></li><li><a class="acw-nolink">Tailoring</a></li><li><a class="acw-nolink">Patches</a></li><li><a class="acw-nolink">Live Events</a></li><li><a class="acw-nolink">Getting Started</a></li></ul></div></div><div role="search" class="portlet" id="p-search"><h3><label for="searchInput">Search</label></h3><div class="pBody" id="searchBody"><form action="/search.html" id="searchform"><input type="search" name="q" id="searchInput" placeholder="Search page titles" autocomplete="off"> <input type="submit" class="searchButton" value="Go"></form><div id="acw-suggest"></div></div></div>
+		</div>
+		<a href="#sidebar" title="Jump to navigation"
+			class="menu-toggle" id="sidebar-toggle"></a>
+		<a href="#p-personal" title="user tools"
+			class="menu-toggle" id="p-personal-toggle"></a>
+		<a href="#globalWrapper" title="back to top"
+			class="menu-toggle" id="globalWrapper-toggle"></a>
+	</div>
+	<!-- end of the left (by default at least) column -->
+	<div class="visualClear"></div>
+	<div id="footer" role="contentinfo"><ul id="f-list"><li>Archived copy of the Asheron's Call Community Wiki (ACCW, formerly acpedia.org). Text written by the ACCW community and contributors; Asheron's Call is a trademark of its owners. Read-only archive.</li></ul></div>
+</div>
+<script src="/static/search.js" defer></script></body>
+</html>

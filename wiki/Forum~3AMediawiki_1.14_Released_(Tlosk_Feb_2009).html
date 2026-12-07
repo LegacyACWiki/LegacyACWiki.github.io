@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html class="client-nojs" lang="en" dir="ltr">
+<head>
+<meta charset="UTF-8">
+<title>Forum:Mediawiki 1.14 Released (Tlosk Feb 2009) - Asheron&#x27;s Call Community Wiki</title>
+<meta name="ResourceLoaderDynamicStyles" content="">
+<meta name="format-detection" content="telephone=no">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes, minimum-scale=0.25, maximum-scale=5.0">
+<link rel="stylesheet" href="/static/wiki.css"><link rel="icon" href="/favicon.ico"></head>
+<body class="mediawiki ltr sitedir-ltr ns-110 ns-subject page-Forum_Mediawiki_1_14_Released__Tlosk_Feb_2009_ skin-monobook action-view"><div id="globalWrapper">
+	<div id="column-content">
+		<div id="content" class="mw-body" role="main"><a id="top"></a><h1 id="firstHeading" class="firstHeading mw-first-heading"><span class="mw-page-title-namespace">Forum</span><span class="mw-page-title-separator">:</span><span class="mw-page-title-main">Mediawiki 1.14 Released (Tlosk Feb 2009)</span></h1><div id="bodyContent" class="mw-body-content"><div id="siteSub">From Asheron&#x27;s Call Community Wiki</div><div id="contentSub"></div><div class="mw-content-ltr mw-parser-output" lang="en" dir="ltr"><div class="forumheader" style="margin-bottom: .25em">
+<table style="background-color:inherit;">
+<tbody><tr>
+<td><b>Forums:</b> <a href="/wiki/Forum~3AIndex.html" title="Forum:Index">Index</a> <b>→</b>
+</td>
+<td>
+<table style="background-color:inherit;">
+<tbody><tr>
+<td><a href="/wiki/Forum~3AGeneral.html" title="Forum:General">General</a>
+</td></tr></tbody></table>
+</td>
+<td><b>→</b> Mediawiki 1.14 Released (Tlosk Feb 2009)
+</td></tr></tbody></table></div>
+<p><br />
+</p>
+<dl><dd><table border="0" cellpadding="0" cellspacing="0" class="toccolours" style="float:none; padding: 5px 5px 5px 5px;">
+<tbody><tr>
+<td>
+<p>The 1.14 version was released on Sunday, I'm currently testing the upgrade on a test machine and in the next week I'll be upgrading the wiki. This will be a significant move as we are currently running version 1.10 (May 2007). Some preparation can be done ahead of time, however during the final backup and upgrade the wiki will be placed into a read only mode to avoid database conflicts, I'll give at least a 2 day warning before this happens. Help pages will be changed to reflect the changes once the upgrade is complete. Some special pages will appear different and quite a few new options will be available. --<a class="acw-nolink">Tlosk</a> 10:13, 23 February 2009 (CST)
+</p><p>Here are the <a rel="nofollow" class="external text" href="http://svn.wikimedia.org/svnroot/mediawiki/tags/REL1_11_2/phase3/RELEASE-NOTES">1.11</a>, <a rel="nofollow" class="external text" href="http://svn.wikimedia.org/svnroot/mediawiki/tags/REL1_12_4/phase3/RELEASE-NOTES">1.12</a>, <a rel="nofollow" class="external text" href="http://svn.wikimedia.org/svnroot/mediawiki/tags/REL1_13_5/phase3/RELEASE-NOTES">1.13</a>, and <a rel="nofollow" class="external text" href="http://svn.wikimedia.org/svnroot/mediawiki/tags/REL1_14_0/phase3/RELEASE-NOTES">1.14</a> changes that will likely be meaningful to our specific wiki:
+</p><p><b>Images:</b>
+</p>
+<dl><dd><ul><li>The <b>Image</b> namespace has been subsumed by the <b>File</b> namespace, while <b>[[File:Name.jpg]]</b> will still work, the standard is now <b>[[File:Name.jpg]]</b> to display an inline image. <b>[[Media:Name.jpg]]</b> will still create a text link directly to the image and <b>[[:File:Name.jpg]]</b> will link to the image description page.</li>
+<li>A new tag allows a single image to link to many pages instead of just a single page as was previously the case with a redirect on the image's description page. Add the parameter <b>link=page name</b> where the image is used. The image will act as a hypertext link to the specified page. The page name must not be enclosed in square brackets, and it is always interpreted as an internal link. For example, [[File:Pyreal Mote Icon.png|link=Atlan Weapons]] would link to <a href="/wiki/Atlan_Weapons.html" title="Atlan Weapons">Atlan Weapons</a> when the image is clicked. In most cases we will continue using redirects to avoid having to duplicate the link each time the image is used.</li>
+<li>Setting a caption for an image will display the caption explicitly if the image uses a <b>frame</b> and will display a popup caption if the mouse hovers over the image even if there is no frame. Now this popup can differ from the caption by adding the parameter <b>alt=alt text</b>. For example, [[File:Image.jpg|frame|alt=Asheron|Asheron in his tower on the island off the coast of Eastham.]] would display the full caption, but display "Asheron" if hovered.</li>
+<li>The &lt;gallery&gt; tag accepts image names without an Image: prefix (just give name and caption).</li>
+<li>New file cache for the parser that improves page rendering time on pages with several uses of the same image.</li>
+<li>Image moving is now enabled for sysops by default. (2009-03-18 <font color="red">Disabled due to reports of data corruption/loss in some moves.</font><sup><a rel="nofollow" class="external autonumber" href="https://bugzilla.wikimedia.org/show_bug.cgi?id=15842">[1]</a></sup>)</li>
+<li>Image redirects are now cached (nonlogged in users will view the normal page cache instead of forcing a page rendering).</li>
+<li>A warning is shown when hash identical files exist.</li>
+<li>Better proportional view of upright images related to landscape images on a page without nailing the width of upright images to a fixed value.</li>
+<li>New 'border' and 'frameless' keywords added to the [[File:]] syntax.</li>
+<li>Removed hardcoded minimum image name length of three characters.</li>
+<li>Allow HTML attributes on &lt;gallery&gt;.</li></ul></dd></dl>
+<p><b>New Syntax:</b>
+</p>
+<dl><dd><ul><li>{{PAGESINCATEGORY:Category Name}} - For example {{PAGESINCATEGORY:Creature}} would display as 1,824.</li>
+<li>Able to make arbitrary rows of sortable tables sticky (stick to top of table, not sort):  <b>|- class="unsortable"</b></li>
+<li>Added magic word __STATICREDIRECT__ to suppress the redirect fixer.</li>
+<li>Added magic word __HIDDENCAT__, when placed on a category page causes the category to be hidden on article pages.</li>
+<li>New PAGESIZE parser function that returns the size of a page.</li></ul></dd></dl>
+<p><b>Search:</b>
+</p>
+<dl><dd><ul><li>"Did you mean" search feature made more noticeable.</li>
+<li>Drop-down AJAX search suggestions added.</li>
+<li>More relevant search snippets are highlighted.</li>
+<li>Drop-down selection of major search engines (Google, Yahoo, Windows Live, etc).</li></ul></dd></dl>
+<p><b>Special Pages:</b>
+</p>
+<dl><dd><ul><li>The new page <a class="acw-nolink">Special:Log/newusers</a> records new users to the wiki.</li>
+<li>The new page <a class="acw-nolink">Special:LinkSearch</a> displays a search for external links.</li>
+<li>History pages now have a date selector that allows you to display history from a particular month.</li>
+<li><a class="acw-nolink">Mediawiki:pagetitle-view-mainpage</a> message page allows the HTML &lt;title&gt; of the main page to be customized.</li>
+<li><a class="acw-nolink">Special:User contributions</a> now has year and month date selectors.</li>
+<li><a class="acw-nolink">Special:Statistics</a> has many new features.</li>
+<li><a class="acw-nolink">Special:ListUsers</a> displays edit counts.</li>
+<li><a class="acw-nolink">MediaWiki:Uploadfooter</a> now available for just <a class="acw-nolink">Special:Upload</a>.</li>
+<li>Category pages now give an accurate total of items in the category instead of only a range to display.</li>
+<li><a class="acw-nolink">Special:FileDuplicateSearch</a></li>
+<li><a class="acw-nolink">Special:UserRights</a> redesigned.</li>
+<li>Inclusions, links, and redirects can be separately toggled on or off for <a class="acw-nolink">Special:WhatLinksHere</a>.</li>
+<li><a class="acw-nolink">Special:SpecialPages</a> now organized into sections.</li>
+<li>Image links are shown on <a class="acw-nolink">Special:Whatlinkshere</a>.</li>
+<li>Search by first letters or digits in <a class="acw-nolink">Special:Categories</a> added.</li>
+<li><a class="acw-nolink">Special:Recentchangeslinked</a> now has all options that are in <a class="acw-nolink">Special:Recentchanges</a>.</li>
+<li>The search box, toolbox and languages box in the Monobook sidebar can now be moved around arbitrarily using special sections in <a class="acw-nolink">MediaWiki:Sidebar</a>: SEARCH, TOOLBOX and LANGUAGES.</li>
+<li>Added a predefined list of delete reasons to the deletion form.</li>
+<li>Add a predefined list of delete reasons to the file deletion form.</li>
+<li><a class="acw-nolink">Special:Upload</a> now lists permitted/prohibited file extensions.</li>
+<li>Use <a class="acw-nolink">shared.css</a> for all skins and <a class="acw-nolink">oldshared.css</a> in place of <a class="acw-nolink">common.css</a> for pre-Monobook skins.  As always, modifications should go in-wiki to <a class="acw-nolink">MediaWiki:Common.css</a> and <a class="acw-nolink">MediaWiki:Monobook.css.</a></li>
+<li><a class="acw-nolink">Special:Uncategorizedtemplates</a></li></ul></dd></dl>
+<p><b>Miscellaneous:</b>
+</p>
+<dl><dd><ul><li>Configurable per-namespace and per-page notices for the edit form.</li>
+<li>Search matches are now bold only, not red as well.</li>
+<li>When a page doesn't exist, the tab will say "create", not "edit".</li>
+<li>Users moving a page can now move all subpages automatically as well.</li>
+<li>The User class now contains a public function called isActiveEditor. Figures out if a user is active based on at least $wgActiveUserEditCount number of edits in the last $wgActiveUserDays days.</li>
+<li>Duplicate section anchors with differing case are now disambiguated.</li>
+<li>White space differences not shown in diffs.</li>
+<li>Add feed links for the site to all pages.</li>
+<li>Allow bots to specify whether an edit should be marked as a bot edit, via the parameter 'bot'.</li>
+<li>Allow HTML attributes on &lt;math&gt;.</li>
+<li>Improved file history presentation.</li>
+<li>Show edit count in user preferences.</li></ul></dd></dl>
+</td></tr></tbody></table></dd></dl>
+<dl><dd><dl><dd><table border="0" cellpadding="0" cellspacing="0" class="toccolours" style="float:none; padding: 5px 5px 5px 5px;">
+<tbody><tr>
+<td>
+<p>I've successfully upgraded a test server and will be doing a full backup early Saturday morning on the 14th. The wiki will be read-only during this period. This will give us several days to get the bulk of the content up for the new patch before then. After verifying the backup I hope to complete the upgrade of the site Sunday or Monday following. If you find any unexpected behavior or errors, contact me via email. Also the template revisions and swiss tool update will be done by then so once the upgrade is live I'll start aggressively updating existing articles with the new template formats using the new tools that will be available to us. --<a class="acw-nolink">Tlosk</a> 17:12, 9 March 2009 (CDT)
+</p>
+</td></tr></tbody></table></dd></dl></dd></dl>
+<dl><dd><dl><dd><dl><dd><table border="0" cellpadding="0" cellspacing="0" class="toccolours" style="float:none; padding: 5px 5px 5px 5px;">
+<tbody><tr>
+<td>
+<p>Further testing revealed a few issues that I'm tracking down now, so it may be a few more days.
+</p>
+</td></tr></tbody></table></dd></dl></dd></dl></dd></dl></div><div id="catlinks" class="catlinks" data-mw="interface"><div id="mw-normal-catlinks" class="mw-normal-catlinks"><a class="acw-nolink">Category</a>: <ul><li><a href="/wiki/Category~3AGeneral.html" title="Category:General">General</a></li></ul></div></div><div class="visualClear"></div></div></div>
+		<div class="visualClear"></div>
+	</div>
+	<div id="column-one" >
+		<h2>Navigation menu</h2>
+		<div class="portlet" id="p-logo" role="banner">
+			<a href="/wiki/Home.html" class="mw-wiki-logo"></a>
+		</div>
+		<div id="sidebar">
+		<div role="navigation" class="portlet" id="p-navigation"><h3>Navigation</h3><div class="pBody"><ul><li><a class="acw-nolink">Home</a></li><li><a class="acw-nolink">Quests</a></li><li><a class="acw-nolink">Creatures</a></li><li><a class="acw-nolink">Items</a></li><li><a class="acw-nolink">Locations</a></li><li><a class="acw-nolink">Tailoring</a></li><li><a class="acw-nolink">Patches</a></li><li><a class="acw-nolink">Live Events</a></li><li><a class="acw-nolink">Getting Started</a></li></ul></div></div><div role="search" class="portlet" id="p-search"><h3><label for="searchInput">Search</label></h3><div class="pBody" id="searchBody"><form action="/search.html" id="searchform"><input type="search" name="q" id="searchInput" placeholder="Search page titles" autocomplete="off"> <input type="submit" class="searchButton" value="Go"></form><div id="acw-suggest"></div></div></div>
+		</div>
+		<a href="#sidebar" title="Jump to navigation"
+			class="menu-toggle" id="sidebar-toggle"></a>
+		<a href="#p-personal" title="user tools"
+			class="menu-toggle" id="p-personal-toggle"></a>
+		<a href="#globalWrapper" title="back to top"
+			class="menu-toggle" id="globalWrapper-toggle"></a>
+	</div>
+	<!-- end of the left (by default at least) column -->
+	<div class="visualClear"></div>
+	<div id="footer" role="contentinfo"><ul id="f-list"><li>Archived copy of the Asheron's Call Community Wiki (ACCW, formerly acpedia.org). Text written by the ACCW community and contributors; Asheron's Call is a trademark of its owners. Read-only archive.</li></ul></div>
+</div>
+<script src="/static/search.js" defer></script></body>
+</html>

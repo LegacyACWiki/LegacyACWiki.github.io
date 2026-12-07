@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html class="client-nojs" lang="en" dir="ltr">
+<head>
+<meta charset="UTF-8">
+<title>Housing Item Template - Asheron&#x27;s Call Community Wiki</title>
+<meta name="ResourceLoaderDynamicStyles" content="">
+<meta name="format-detection" content="telephone=no">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes, minimum-scale=0.25, maximum-scale=5.0">
+<link rel="stylesheet" href="/static/wiki.css"><link rel="icon" href="/favicon.ico"></head>
+<body class="mediawiki ltr sitedir-ltr ns-0 ns-subject page-Housing_Item_Template skin-monobook action-view"><div id="globalWrapper">
+	<div id="column-content">
+		<div id="content" class="mw-body" role="main"><a id="top"></a><h1 id="firstHeading" class="firstHeading mw-first-heading"><span class="mw-page-title-main">Housing Item Template</span></h1><div id="bodyContent" class="mw-body-content"><div id="siteSub">From Asheron&#x27;s Call Community Wiki</div><div id="contentSub"></div><div class="mw-content-ltr mw-parser-output" lang="en" dir="ltr"><table border="0" cellpadding="8" align="right">
+<tbody><tr>
+<td><div id="toc" class="toc" role="navigation" aria-labelledby="mw-toc-heading"><input type="checkbox" role="button" id="toctogglecheckbox" class="toctogglecheckbox" style="display:none" /><div class="toctitle" lang="en" dir="ltr"><h2 id="mw-toc-heading">Contents</h2><span class="toctogglespan"><label class="toctogglelabel" for="toctogglecheckbox"></label></span></div>
+<ul>
+<li class="toclevel-1 tocsection-1"><a href="#Wiki_Code"><span class="tocnumber">1</span> <span class="toctext">Wiki Code</span></a></li>
+<li class="toclevel-1 tocsection-2"><a href="#Example"><span class="tocnumber">2</span> <span class="toctext">Example</span></a></li>
+</ul>
+</div>
+</td></tr>
+</tbody></table>
+<p><i><b>Related topics:</b> <a href="/wiki/Page_Templates.html" title="Page Templates">Page Templates</a>, <a href="/wiki/Wiki_Templates.html" title="Wiki Templates">Wiki Templates</a>, <a href="/wiki/Category~3AHousing_Item.html" title="Category:Housing Item">Category:Housing Item</a>, <a class="acw-nolink">Template:Housing Item</a>, <a class="acw-nolink">Template:Intro</a></i>
+</p><p>For use with house hookable items, that is items that are primarily for use/display using Mansion, Villa, Cottage, or Apartment hooks. Some items can only be hooked at mansions, for example portal devices. Items that have a different primary use, such as quest weapons or quest shields, don't need to be added to this category even though they can be hooked. 
+</p>
+<ul><li>You can leave blank or erase variables that aren't applicable.</li>
+<li>Special properties, patch introduced, related quests, and updated should be wiki linked (double brackets).</li>
+<li>If there is no live image indicated or if it is "Live.jpg" then that section will not be shown.</li>
+<li>For portal devices, set <b>Portal Device</b> to <b>True</b>.</li>
+<li>Set <b>Cannot be Sold</b> to <b>True</b> to display.</li>
+<li>The page will automatically be categorized as a <a href="/wiki/Category~3AHousing_Item.html" title="Category:Housing Item">Housing Item</a>.</li></ul>
+<h2><span class="mw-headline" id="Wiki_Code">Wiki Code</span></h2><p>
+&lt;section begin=HousingItem /&gt;</p><pre style="width:auto; overflow:auto">{{Intro
+ | Patch Introduced = 
+ |   Related Quests = 
+ |          Updated = 
+}}
+{{Housing Item
+ |               Name = 
+ |         Icon Image =  Icon.png
+ |         Live Image =  Live.jpg
+ | Live Image Caption = 
+ |              Value = 
+ |             Burden = 
+ |        Description = 
+ | Special Properties = 
+ |    Description Two = 
+ |             Spells = 
+ |      Portal Device = False
+ |     Cannot Be Sold = False
+}}
+== Notes ==
+{{Sold By|{{PAGENAME}}}}
+* Obtained by&#160;??.
+</pre><p>&lt;section end=HousingItem /&gt;
+</p><h2><span class="mw-headline" id="Example">Example</span></h2>
+<p>See <a href="/wiki/A_Carved_Mosswart_Statue.html" title="A Carved Mosswart Statue">A Carved Mosswart Statue</a> for the results of the example code below:
+</p>
+<pre style="width:auto; overflow:auto">{{Intro
+ | Patch Introduced = [[From the Darkness Born]]
+ |   Related Quests = [[King Toad Idol Quest]], [[Bleeargh's Gratitude]]
+ |          Updated = 
+}}
+{{Housing Item
+ |               Name = A Carved Mosswart Statue
+ |         Icon Image = A Carved Mosswart Statue Icon.png
+ |         Live Image = A Carved Mosswart Statue Live.jpg
+ | Live Image Caption = A Carved Mosswart Statue
+ |              Value = 100,000
+ |             Burden = 12,500
+ |        Description = This stone throbs with magical power. To the trained item mage, the magic within the stone appears to be attuned to the School of the Right Hand. Perhaps if one were attuned to Item Magic in some way, they could benefit from using this stone.
+ | Special Properties = 
+ |      Portal Device = False
+ |     Cannot Be Sold = False
+}}
+== Notes ==
+* Obtained from the [[Mosswart Enchantment Idol]] in the [[King Toad Idol (Dungeon)]]
+* This device can only be hooked on a mansion.
+* If you have not completed any of the six parts of [[Bleeargh's Gratitude]] or have already been rewarded the statue will be unresponsive:
+*:&lt;font color=green&gt;The stone appears to be unresponsive. Perhaps you are not attuned to ebb and flow of item enchantment. You will need mystic knowledge to access the magical teaching within this stone. Being that the statue is of a mosswart, perhaps you will need knowledge passed to you from a mosswart mystic.&lt;/font&gt;
+*:&lt;font color=forestgreen&gt;This stone throbs with magical power. To the trained item mage, the magic within the stone appears to be attuned to the School of the Right Hand. Perhaps if one were attuned to Item Magic in some way, they could benefit from using this stone.&lt;/font&gt;
+* Using the statue after completing a part of [[Bleeargh's Gratitude]] will teach you all the spells in Item magic for the level associated with that part of the quest. For example turning in the [[Necklace of Leeargh]] to [[Bleeargh]], then using the statue results in all level III Item Magic spells being automatically put into your spellbook (the spell panel will open if you have Item filter checked, it will not if it is unchecked, even though you learned all the spells).
+</pre></div><div id="catlinks" class="catlinks" data-mw="interface"><div id="mw-normal-catlinks" class="mw-normal-catlinks"><a class="acw-nolink">Category</a>: <ul><li><a href="/wiki/Category~3APage_Template.html" title="Category:Page Template">Page Template</a></li></ul></div></div><div class="visualClear"></div></div></div>
+		<div class="visualClear"></div>
+	</div>
+	<div id="column-one" >
+		<h2>Navigation menu</h2>
+		<div class="portlet" id="p-logo" role="banner">
+			<a href="/wiki/Home.html" class="mw-wiki-logo"></a>
+		</div>
+		<div id="sidebar">
+		<div role="navigation" class="portlet" id="p-navigation"><h3>Navigation</h3><div class="pBody"><ul><li><a class="acw-nolink">Home</a></li><li><a class="acw-nolink">Quests</a></li><li><a class="acw-nolink">Creatures</a></li><li><a class="acw-nolink">Items</a></li><li><a class="acw-nolink">Locations</a></li><li><a class="acw-nolink">Tailoring</a></li><li><a class="acw-nolink">Patches</a></li><li><a class="acw-nolink">Live Events</a></li><li><a class="acw-nolink">Getting Started</a></li></ul></div></div><div role="search" class="portlet" id="p-search"><h3><label for="searchInput">Search</label></h3><div class="pBody" id="searchBody"><form action="/search.html" id="searchform"><input type="search" name="q" id="searchInput" placeholder="Search page titles" autocomplete="off"> <input type="submit" class="searchButton" value="Go"></form><div id="acw-suggest"></div></div></div>
+		</div>
+		<a href="#sidebar" title="Jump to navigation"
+			class="menu-toggle" id="sidebar-toggle"></a>
+		<a href="#p-personal" title="user tools"
+			class="menu-toggle" id="p-personal-toggle"></a>
+		<a href="#globalWrapper" title="back to top"
+			class="menu-toggle" id="globalWrapper-toggle"></a>
+	</div>
+	<!-- end of the left (by default at least) column -->
+	<div class="visualClear"></div>
+	<div id="footer" role="contentinfo"><ul id="f-list"><li>Archived copy of the Asheron's Call Community Wiki (ACCW, formerly acpedia.org). Text written by the ACCW community and contributors; Asheron's Call is a trademark of its owners. Read-only archive.</li></ul></div>
+</div>
+<script src="/static/search.js" defer></script></body>
+</html>

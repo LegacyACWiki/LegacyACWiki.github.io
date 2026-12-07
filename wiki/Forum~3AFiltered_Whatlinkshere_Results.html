@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html class="client-nojs" lang="en" dir="ltr">
+<head>
+<meta charset="UTF-8">
+<title>Forum:Filtered Whatlinkshere Results - Asheron&#x27;s Call Community Wiki</title>
+<meta name="ResourceLoaderDynamicStyles" content="">
+<meta name="format-detection" content="telephone=no">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes, minimum-scale=0.25, maximum-scale=5.0">
+<link rel="stylesheet" href="/static/wiki.css"><link rel="icon" href="/favicon.ico"></head>
+<body class="mediawiki ltr sitedir-ltr ns-110 ns-subject page-Forum_Filtered_Whatlinkshere_Results skin-monobook action-view"><div id="globalWrapper">
+	<div id="column-content">
+		<div id="content" class="mw-body" role="main"><a id="top"></a><h1 id="firstHeading" class="firstHeading mw-first-heading"><span class="mw-page-title-namespace">Forum</span><span class="mw-page-title-separator">:</span><span class="mw-page-title-main">Filtered Whatlinkshere Results</span></h1><div id="bodyContent" class="mw-body-content"><div id="siteSub">From Asheron&#x27;s Call Community Wiki</div><div id="contentSub"></div><div class="mw-content-ltr mw-parser-output" lang="en" dir="ltr"><div class="forumheader" style="margin-bottom: .25em">
+<table style="background-color:inherit;">
+<tbody><tr>
+<td><b>Forums:</b> <a href="/wiki/Forum~3AIndex.html" title="Forum:Index">Index</a> <b>→</b>
+</td>
+<td>
+<table style="background-color:inherit;">
+<tbody><tr>
+<td><a href="/wiki/Forum~3AGeneral.html" title="Forum:General">General</a>
+</td></tr></tbody></table>
+</td>
+<td><b>→</b> Filtered Whatlinkshere Results
+</td></tr></tbody></table></div>
+<p><br />
+</p>
+<dl><dd><table border="0" cellpadding="0" cellspacing="0" class="toccolours" style="float:none; padding: 5px 5px 5px 5px;">
+<tbody><tr>
+<td>
+<p>For a while now I've been trying to figure out a way to get more specific Whatlinkshere results, ideally we could filter results by category however I've been unable to discover any way of doing that currently. I have however come up with a partial solution for at least some types of items that would be easy to implement and could be changed if needed without lots of cleanup edits.
+</p><p>I realized that it's possible to make invisible links on pages (a link that isn't actually displayed, but will cause the page to show up in the whatlinkshere list) and that you can also have a whatlinkshere link to a nonexistent page, which allows us to specify a page for a specific type of links we want to filter for (just Shopkeepers, just Creatures, just Locations, etc).
+</p><p>These special links can automatically be included in component templates. For example, to get a list of just shopkeepers that sell a particular item, we can place this: [[{{PAGENAME}}/Sold By|&lt;nowiki&gt;&lt;/nowiki&gt;]] inside the {{Inventory Item}} template since it is only used on <a href="/wiki/Category~3AShopkeeper.html" title="Category:Shopkeeper">Shopkeeper</a> pages. This would automatically create a link to each item for that shopkeeper of the format <a class="acw-nolink">Item/Sold By</a> which would then be used in the {{Sold By}} template which would be modified from a straight whatlinkshere link to [[:Special:Whatlinkshere/{{PAGENAME}}/Sold By]]. So instead of including all links (like recipes and patch pages etc, it would only list shopkeepers.
+</p><p>I was trying to think what else we could use this for and so far I've come up with:
+</p>
+<ul><li>Items included in recipes.</li>
+<li>Creature locations (I will need to make a component template for creature lists that will be closer to item lists). (I'm leaning towards being able to specify the type of location as well, so we could get separate lists for dungeons and landscape locations).</li>
+<li>Trophies (may not be possible without changing the template in a significant way).</li></ul>
+<p>Are there any other ones that would be good to include? Also input on whether to include this for just item types that generate big lists and skip smaller ones that could be ready through quickly, or to do this for them all.--<a class="acw-nolink">Tlosk</a> 11:17, 10 May 2009 (CDT)
+</p>
+</td></tr></tbody></table></dd></dl>
+<dl><dd><dl><dd><table border="0" cellpadding="0" cellspacing="0" class="toccolours" style="float:none; padding: 5px 5px 5px 5px;">
+<tbody><tr>
+<td>
+<p>That's a very clever solution.  I was going to suggest looking at the Semantic MediaWiki extension, but it appears that it doesn't support to-many relationships (like the shopkeeper selling multiple items).  --<a class="acw-nolink">Widgeon</a> 17:29, 11 May 2009 (CDT)
+</p>
+</td></tr></tbody></table></dd></dl></dd></dl>
+<dl><dd><dl><dd><table border="0" cellpadding="0" cellspacing="0" class="toccolours" style="float:none; padding: 5px 5px 5px 5px;">
+<tbody><tr>
+<td>
+<p>I'm not sure I understand exactly how this will work, but if you say we can just modify the templates and it will work, then it sounds good to me. I agree with the things you listed. I would divide creatures into 3 types instead of 2: Dungeons, POIs, and general landscape - the listings found in Geographic Area and Town pages.
+--<a class="acw-nolink">An Adventurer</a> 18:10, 11 May 2009 (CDT)
+</p>
+</td></tr></tbody></table></dd></dl></dd></dl>
+<dl><dd><dl><dd><dl><dd><table border="0" cellpadding="0" cellspacing="0" class="toccolours" style="float:none; padding: 5px 5px 5px 5px;">
+<tbody><tr>
+<td>
+<p>Yeah it's kind of convoluted, but thankfully the implementation is transparent and a poster doesn't have to do anything different. However once implemented it will break existing vendor/recipe links so I'm going to wait until we finish updating existing entries with the new templates to turn the key so to speak (in the meantime we'll just get the full list of links like normal).
+</p><p>But so you can see it in action, here's a hardcoded example:
+</p><p>Old style (all links) for <a href="/wiki/Stout.html" title="Stout">Stout</a>: This item is sold by <a class="acw-nolink">one or more shopkeepers</a>.
+</p><p>New style (just shopkeepers) for <a href="/wiki/Stout.html" title="Stout">Stout</a>: This item is sold by <a class="acw-nolink">one or more shopkeepers</a>.
+</p><p>This first one finds all pages that link to "Stout," but the second one just the pages that link to "Stout/Sold By" and that's only the pages using the new shopkeeper template.
+</p><p>--<a class="acw-nolink">Tlosk</a> 20:11, 11 May 2009 (CDT)
+</p>
+</td></tr></tbody></table></dd></dl></dd></dl></dd></dl></div><div id="catlinks" class="catlinks" data-mw="interface"><div id="mw-normal-catlinks" class="mw-normal-catlinks"><a class="acw-nolink">Category</a>: <ul><li><a href="/wiki/Category~3AGeneral.html" title="Category:General">General</a></li></ul></div></div><div class="visualClear"></div></div></div>
+		<div class="visualClear"></div>
+	</div>
+	<div id="column-one" >
+		<h2>Navigation menu</h2>
+		<div class="portlet" id="p-logo" role="banner">
+			<a href="/wiki/Home.html" class="mw-wiki-logo"></a>
+		</div>
+		<div id="sidebar">
+		<div role="navigation" class="portlet" id="p-navigation"><h3>Navigation</h3><div class="pBody"><ul><li><a class="acw-nolink">Home</a></li><li><a class="acw-nolink">Quests</a></li><li><a class="acw-nolink">Creatures</a></li><li><a class="acw-nolink">Items</a></li><li><a class="acw-nolink">Locations</a></li><li><a class="acw-nolink">Tailoring</a></li><li><a class="acw-nolink">Patches</a></li><li><a class="acw-nolink">Live Events</a></li><li><a class="acw-nolink">Getting Started</a></li></ul></div></div><div role="search" class="portlet" id="p-search"><h3><label for="searchInput">Search</label></h3><div class="pBody" id="searchBody"><form action="/search.html" id="searchform"><input type="search" name="q" id="searchInput" placeholder="Search page titles" autocomplete="off"> <input type="submit" class="searchButton" value="Go"></form><div id="acw-suggest"></div></div></div>
+		</div>
+		<a href="#sidebar" title="Jump to navigation"
+			class="menu-toggle" id="sidebar-toggle"></a>
+		<a href="#p-personal" title="user tools"
+			class="menu-toggle" id="p-personal-toggle"></a>
+		<a href="#globalWrapper" title="back to top"
+			class="menu-toggle" id="globalWrapper-toggle"></a>
+	</div>
+	<!-- end of the left (by default at least) column -->
+	<div class="visualClear"></div>
+	<div id="footer" role="contentinfo"><ul id="f-list"><li>Archived copy of the Asheron's Call Community Wiki (ACCW, formerly acpedia.org). Text written by the ACCW community and contributors; Asheron's Call is a trademark of its owners. Read-only archive.</li></ul></div>
+</div>
+<script src="/static/search.js" defer></script></body>
+</html>

@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html class="client-nojs" lang="en" dir="ltr">
+<head>
+<meta charset="UTF-8">
+<title>How To Create Maps - Asheron&#x27;s Call Community Wiki</title>
+<meta name="ResourceLoaderDynamicStyles" content="">
+<meta name="format-detection" content="telephone=no">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes, minimum-scale=0.25, maximum-scale=5.0">
+<link rel="stylesheet" href="/static/wiki.css"><link rel="icon" href="/favicon.ico"></head>
+<body class="mediawiki ltr sitedir-ltr ns-0 ns-subject page-How_To_Create_Maps skin-monobook action-view"><div id="globalWrapper">
+	<div id="column-content">
+		<div id="content" class="mw-body" role="main"><a id="top"></a><h1 id="firstHeading" class="firstHeading mw-first-heading"><span class="mw-page-title-main">How To Create Maps</span></h1><div id="bodyContent" class="mw-body-content"><div id="siteSub">From Asheron&#x27;s Call Community Wiki</div><div id="contentSub"></div><div class="mw-content-ltr mw-parser-output" lang="en" dir="ltr"><p><i><b>Related topics:</b> <a href="/wiki/Help~3AContents.html" class="mw-redirect" title="Help">Help</a>, <a href="/wiki/Maps.html" title="Maps">Maps</a>, <a href="/wiki/Category~3AMap.html" class="mw-redirect" title="Category:Maps">Category:Maps</a>, <a href="/wiki/Unmapped_Dungeons.html" title="Unmapped Dungeons"><b>Unmapped Dungeons</b></a></i>
+</p>
+<table border="0" cellpadding="8" align="right">
+<tbody><tr>
+<td><div id="toc" class="toc" role="navigation" aria-labelledby="mw-toc-heading"><input type="checkbox" role="button" id="toctogglecheckbox" class="toctogglecheckbox" style="display:none" /><div class="toctitle" lang="en" dir="ltr"><h2 id="mw-toc-heading">Contents</h2><span class="toctogglespan"><label class="toctogglelabel" for="toctogglecheckbox"></label></span></div>
+<ul>
+<li class="toclevel-1 tocsection-1"><a href="#How_to_Create_Dungeon_Maps"><span class="tocnumber">1</span> <span class="toctext">How to Create Dungeon Maps</span></a>
+<ul>
+<li class="toclevel-2 tocsection-2"><a href="#The_Secrets_of_Tiles"><span class="tocnumber">1.1</span> <span class="toctext">The Secrets of Tiles</span></a></li>
+<li class="toclevel-2 tocsection-3"><a href="#The_Secrets_of_Elements"><span class="tocnumber">1.2</span> <span class="toctext">The Secrets of Elements</span></a></li>
+<li class="toclevel-2 tocsection-4"><a href="#The_Secret_of_/LOC"><span class="tocnumber">1.3</span> <span class="toctext">The Secret of /LOC</span></a></li>
+<li class="toclevel-2 tocsection-5"><a href="#Drawing_on_Paper"><span class="tocnumber">1.4</span> <span class="toctext">Drawing on Paper</span></a></li>
+<li class="toclevel-2 tocsection-6"><a href="#Drawing_as_a_.gif_.png_Image"><span class="tocnumber">1.5</span> <span class="toctext">Drawing as a <strike>.gif</strike> .png Image</span></a>
+<ul>
+<li class="toclevel-3 tocsection-7"><a href="#1._A_Reference_File"><span class="tocnumber">1.5.1</span> <span class="toctext">1. A Reference File</span></a></li>
+<li class="toclevel-3 tocsection-8"><a href="#2._A_Template_File"><span class="tocnumber">1.5.2</span> <span class="toctext">2. A Template File</span></a></li>
+</ul>
+</li>
+<li class="toclevel-2 tocsection-9"><a href="#The_Cartographer&#x27;s_Rules_&amp;_Tips"><span class="tocnumber">1.6</span> <span class="toctext">The Cartographer's Rules &amp; Tips</span></a>
+<ul>
+<li class="toclevel-3 tocsection-10"><a href="#1._If_two_levels_dont_overide,_no_cut"><span class="tocnumber">1.6.1</span> <span class="toctext">1. If two levels dont overide, no cut</span></a></li>
+<li class="toclevel-3 tocsection-11"><a href="#2._Level_cuts_at_stairs_only"><span class="tocnumber">1.6.2</span> <span class="toctext">2. Level cuts at stairs only</span></a></li>
+<li class="toclevel-3 tocsection-12"><a href="#3._If_you_can_jump,_use_dots"><span class="tocnumber">1.6.3</span> <span class="toctext">3. If you can jump, use dots</span></a></li>
+<li class="toclevel-3 tocsection-13"><a href="#4._Monsters_spawns_where_you_meet_them"><span class="tocnumber">1.6.4</span> <span class="toctext">4. Monsters spawns where you meet them</span></a></li>
+<li class="toclevel-3 tocsection-14"><a href="#5._LVL_0_is_the_start_level,_not_z=0"><span class="tocnumber">1.6.5</span> <span class="toctext">5. LVL 0 is the start level, not z=0</span></a></li>
+<li class="toclevel-3 tocsection-15"><a href="#6._Cheat_is_allowed_as_a_signature"><span class="tocnumber">1.6.6</span> <span class="toctext">6. Cheat is allowed as a signature</span></a></li>
+<li class="toclevel-3 tocsection-16"><a href="#7._Separate_maps_for_differents_IDs"><span class="tocnumber">1.6.7</span> <span class="toctext">7. Separate maps for differents IDs</span></a></li>
+</ul>
+</li>
+</ul>
+</li>
+</ul>
+</div>
+</td></tr>
+</tbody></table>
+<p>Programs useful for mapping:
+</p>
+<ul><li>Tlosk's <a rel="nofollow" class="external text" href="http://tloskhg.googlepages.com/ACMapper1_9.zip">AC Mapper v1.9</a> is a tile based mapping utility for creating rough drafts of AC dungeon maps ready for the graphical elements to be added.</li></ul>
+<table>
+<tbody><tr>
+<td><figure class="mw-default-size" typeof="mw:File/Thumb"><a href="/images/9/90/AC_Mapper_1.9_Screen_Shot.gif" class="mw-file-description"><img src="/images/thumb/9/90/AC_Mapper_1.9_Screen_Shot.gif/300px-AC_Mapper_1.9_Screen_Shot.gif" width="300" height="201" class="mw-file-element" /></a><figcaption>AC Mapper v1.9</figcaption></figure>
+</td></tr></tbody></table>
+<ul><li>Image editing software such as <a rel="nofollow" class="external text" href="http://www.gimp.org/">GIMP</a> for editing the image with the color and other details.</li></ul>
+<h2><span class="mw-headline" id="How_to_Create_Dungeon_Maps">How to Create Dungeon Maps</span></h2>
+<p><i>This is Greeneye's "Exploring/Mapping Tutorial" once found at <a rel="nofollow" class="external free" href="http://acmaps.com/tutorial/">http://acmaps.com/tutorial/</a> (dead link).</i>
+</p>
+<h3><span class="mw-headline" id="The_Secrets_of_Tiles">The Secrets of Tiles</span></h3>
+<p>"Dungeons are all designed with square tiles. Tiles are the very basic structure of dungeons. Sometimes you can see them, but in general you will have to guess them. With experience, you will see them automatically. Experience will let you explore fast, and will avoid you to stay in a room too long. "Ok, here is a 9x9 room full of Tusker Devastator, no need to stay more longer..." :o) You may tell to monsters that u r just here to map the place, they usually dont understand...
+In some dungeons like below (Arwic Mines), its easy as the tiles are drawn on ground (Thx Turbine).
+</p><p>Like the following corridor here you can easily view the tiles. 
+</p>
+<figure class="mw-default-size mw-halign-center" typeof="mw:File"><a href="/images/2/29/Easy1.jpg" class="mw-file-description"><img src="/images/2/29/Easy1.jpg" width="700" height="305" class="mw-file-element" /></a><figcaption></figcaption></figure>
+<p>Below, the classic "3x3 tiles room". The tiles are same ones than the corridor one. (Camera view may alter perspective).
+</p>
+<figure class="mw-default-size mw-halign-center" typeof="mw:File"><a href="/images/c/c5/Easy2.jpg" class="mw-file-description"><img src="/images/c/c5/Easy2.jpg" width="700" height="303" class="mw-file-element" /></a><figcaption></figcaption></figure>
+<p>Below, a 4-tiles stair.
+</p>
+<figure class="mw-default-size mw-halign-center" typeof="mw:File"><a href="/images/d/d0/Easy3.jpg" class="mw-file-description"><img src="/images/d/d0/Easy3.jpg" width="700" height="345" class="mw-file-element" /></a><figcaption></figcaption></figure>
+<p>Sometimes the ground seems to have no tiles. In fact, there is some but the joints are well done and you dont see them. But, above, the roof comes handy to help you :o) Players dont look above their head enough, they should.
+</p>
+<figure class="mw-default-size mw-halign-center" typeof="mw:File"><a href="/images/6/6b/Easy4.jpg" class="mw-file-description"><img src="/images/6/6b/Easy4.jpg" width="700" height="301" class="mw-file-element" /></a><figcaption></figcaption></figure>
+<p>If both ground and roof show no tiles, you can "cheat" using light bugs. As you can see below, the torch light aura is cut by tile limit. As there is not torch on every walls, you can carry your own torch or an orb or any objects with light (like a simulacra shield).
+</p>
+<figure class="mw-default-size mw-halign-center" typeof="mw:File"><a href="/images/9/90/Easy5.jpg" class="mw-file-description"><img src="/images/9/90/Easy5.jpg" width="466" height="450" class="mw-file-element" /></a><figcaption></figcaption></figure>
+<p>Easy so far, right&#160;?
+</p>
+<h3><span class="mw-headline" id="The_Secrets_of_Elements">The Secrets of Elements</span></h3>
+<p>Elements are groups of tiles that will appear very often in every dungeons. Its a bit like molecules while tiles are atoms.
+</p><p>Look at this level of Arwic Mines. The dimensions seems quite random and complicated, but in fact its anything but random, and not complicated at all.
+</p>
+<figure class="mw-default-size mw-halign-center" typeof="mw:File"><a href="/images/5/53/Elements1.gif" class="mw-file-description"><img src="/images/5/53/Elements1.gif" width="475" height="212" class="mw-file-element" /></a><figcaption></figcaption></figure>
+<p>Every rooms, corridors, stairs, etc can be divided in tiles. You can see the classic 3x3 tiles rooms.
+</p>
+<figure class="mw-default-size mw-halign-center" typeof="mw:File"><a href="/images/1/19/Elements2.gif" class="mw-file-description"><img src="/images/1/19/Elements2.gif" width="475" height="212" class="mw-file-element" /></a><figcaption></figcaption></figure>
+<p>The whole level can also be divided in group of tiles (elements).
+</p>
+<figure class="mw-default-size mw-halign-center" typeof="mw:File"><a href="/images/d/d5/Elements3.gif" class="mw-file-description"><img src="/images/d/d5/Elements3.gif" width="475" height="226" class="mw-file-element" /></a><figcaption></figcaption></figure>
+<p>Here is a colored image to understand that only few type of elements are enough for this dungeon. Some element have to be rotated but its the same element.
+</p>
+<figure class="mw-default-size mw-halign-center" typeof="mw:File"><a href="/images/9/98/Elements4.gif" class="mw-file-description"><img src="/images/9/98/Elements4.gif" width="238" height="43" class="mw-file-element" /></a><figcaption></figcaption></figure>
+<p>And we can see that only 8 elements are needed to draw this dungeon level.
+</p>
+<figure class="mw-default-size mw-halign-center" typeof="mw:File"><a href="/images/e/e6/Elements5.gif" class="mw-file-description"><img src="/images/e/e6/Elements5.gif" width="475" height="233" class="mw-file-element" /></a><figcaption></figcaption></figure>
+<p>The number 3 is a key digit in dungeon cartography. Its our gold number&#160;! If you study the above images you will notice that every elements are included in a 3x3 grid. If an element is in a 3x3 tiles area, no other element will be allowed in this zone... This is very handy to check proportion.
+</p>
+<figure class="mw-default-size mw-halign-center" typeof="mw:File"><a href="/images/8/8b/Elements6.gif" class="mw-file-description"><img src="/images/8/8b/Elements6.gif" width="401" height="55" class="mw-file-element" /></a><figcaption></figcaption></figure>
+<p>There is more elements of course, the additional ones most often used are:
+</p>
+<figure class="mw-default-size mw-halign-center" typeof="mw:File"><a href="/images/f/fe/Elements7.gif" class="mw-file-description"><img src="/images/f/fe/Elements7.gif" width="411" height="58" class="mw-file-element" /></a><figcaption></figcaption></figure>
+<h3><span id="The_Secret_of_.2FLOC"></span><span class="mw-headline" id="The_Secret_of_/LOC">The Secret of /LOC</span></h3>
+<p>The /loc or @loc is a great feature that will help in many cases.
+</p><p>Here is an example from the Sub:
+</p>
+<figure class="mw-default-size mw-halign-center" typeof="mw:File"><a href="/images/e/e7/Loc1.gif" class="mw-file-description"><img src="/images/e/e7/Loc1.gif" width="408" height="61" class="mw-file-element" /></a><figcaption></figcaption></figure>
+<p>The first 4-digits is the unique dungeon ID, here the Sub (or Abandoned Mine) is 01C9.<br />
+The next 4-digits is the landblock number. Places (even outdoor) is divided in square zones but its not useful for cartography.<br />
+The X-axis and Y-axis is your position in 2D.<br />
+The Z-axis is the height of your position.<br />
+The H-axis is the direction where u r looking (from 0 to 360°).
+<br /><br />
+The XYZ axis may help you if u r not sure about the number of tiles in a long corridor or a big room. A tile is 3.3 coord units large. Below, you start at Y=-55 and if you move south for 3.3 until -58.3, you know you have walk one tile, etc... 3 tiles = 10 coord unit and as u know 3 is a gold digit here. So every 10*Y you walked 3 tiles.
+</p>
+<figure class="mw-default-size mw-halign-center" typeof="mw:File"><a href="/images/4/4b/Loc2.jpg" class="mw-file-description"><img src="/images/4/4b/Loc2.jpg" width="509" height="428" class="mw-file-element" /></a><figcaption></figcaption></figure>
+<p>If you have a very long corridor with no clues about the tiles, you watch the /loc at the beginning and at the end and u divide by 3.3. Example&#160;: at the start of corridor u have Y=30.0 and at the end Y=50.0, you divide 20.0 / 3.3 = 6 tiles.<br />
+This is just a help, dont calculate everything or you'll get bored...
+<br /><br />
+The Z-axis is far more helpful and used often to know at which level in the dungeon you are. It is critical when u go deep in a dungeon and then climb some stairs up, but as you have crossed so many stairs and slopes u dont really know at what level your char is. Usually, between two levels there is 3 tiles and u descend 6 Z-coord units. As you can see below, i am at Z=0.0 on top of stairs, and the pumpkin is at Z= - 6.0.
+</p>
+<figure class="mw-default-size mw-halign-center" typeof="mw:File"><a href="/images/6/64/Loc3.jpg" class="mw-file-description"><img src="/images/6/64/Loc3.jpg" width="340" height="351" class="mw-file-element" /></a><figcaption></figcaption></figure>
+<p>Again thats useful when u go down long stairs, and u dont see exactly the number of tiles. Just get the Z at start and the Z at the end and u will get an idea.<br />
+This said there is many exceptions, you may have 1, 2 or even 4-tiles stairs. Its not a problem as far as u know at which level you are.
+</p>
+<h3><span class="mw-headline" id="Drawing_on_Paper">Drawing on Paper</span></h3>
+<p>Once you have understood the principles of tiles and elements, its quite easy to draw a map on paper.
+</p><p>The very first map i did was on a blank sheet taken from my printer. Result was horrible (<a href="/images/3/38/Crapy.gif" class="internal" title="Crapy.gif">check the crapy map</a>)... I understood quickly that, instead, i should use paper with grid. The common paper with grid has a fine 5x5 millimeter grid. Each tiny square on paper may represent a dungeon tile. Lets take again the Arwic Mines example
+</p>
+<figure class="mw-default-size mw-halign-center" typeof="mw:File"><a href="/images/a/a5/Paper1.gif" class="mw-file-description"><img src="/images/a/a5/Paper1.gif" width="699" height="360" class="mw-file-element" /></a><figcaption></figcaption></figure>
+<p>And here is the digital map (the digital map is based on a 10x10 pixels for a tile).
+</p>
+<figure class="mw-default-size mw-halign-center" typeof="mw:File"><a href="/images/1/19/Elements2.gif" class="mw-file-description"><img src="/images/1/19/Elements2.gif" width="475" height="212" class="mw-file-element" /></a><figcaption></figcaption></figure>
+<h3><span class="mw-headline" id="Drawing_as_a_.gif_.png_Image">Drawing as a <strike>.gif</strike> .png Image</span></h3>
+<p>Now that your map is on paper, how to digitalized it as a .png image&#160;?
+There is no dedicated tool. We use any classic drawing software such as Photoshop, Paint Shop Pro or, like i do myself, with PhotoImpact (from Ulead). The most important feature that your software should have is the grid, to look like your paper map.
+<br /><br />
+When you have the software, you should use 2 files&#160;:
+</p>
+<h4><span class="mw-headline" id="1._A_Reference_File">1. A Reference File</span></h4>
+<p>(thx to Eskarina for this legend map)
+</p>
+<figure class="mw-default-size mw-halign-center" typeof="mw:File"><a href="/images/9/91/Legend.gif" class="mw-file-description"><img src="/images/9/91/Legend.gif" width="761" height="551" class="mw-file-element" /></a><figcaption></figcaption></figure>
+<p>When you have saved this Map Legend on your PC, you should convert all the elements of the Dungeon Tiles section into selections. Then, you will be able to copy / paste the elements easily when building the map.
+</p>
+<figure class="mw-halign-center" typeof="mw:File/Frame"><a href="/images/8/88/Elements_selected.gif" class="mw-file-description"><img src="/images/8/88/Elements_selected.gif" width="323" height="169" class="mw-file-element" /></a><figcaption>(These elements are zoomed to see the selections)</figcaption></figure>
+<h4><span class="mw-headline" id="2._A_Template_File">2. A Template File</span></h4>
+<p>This template is the basic ACMAPS structure for all maps.<br />
+All text should be selections for fast editing.<br />
+The footer may be modified according to each maps, but here is the most used legend for common dungeons.
+</p>
+<figure class="mw-default-size mw-halign-center" typeof="mw:File"><a href="/images/c/ce/Template.gif" class="mw-file-description"><img src="/images/c/ce/Template.gif" width="556" height="283" class="mw-file-element" /></a><figcaption></figcaption></figure>
+<p>The template image above is the one i use myself.<br />
+So when i have filled all the infos (dungeon name, coords, lvl restriction, town, LS and monsters), i extend the template size if needed (in fact i use an very larger template because maps are now quite big, but the example has to fit this page&#160;:) ).
+</p>
+<figure class="mw-default-size mw-halign-center" typeof="mw:File"><a href="/images/b/b5/Dry_well1.gif" class="mw-file-description"><img src="/images/b/b5/Dry_well1.gif" width="700" height="503" class="mw-file-element" /></a><figcaption></figcaption></figure>
+<p>Then i copy / paste all the elements needed, from the reference file to the template file, some elements will need some rotating.
+</p>
+<figure class="mw-default-size mw-halign-center" typeof="mw:File"><a href="/images/1/1f/Dry_well2.gif" class="mw-file-description"><img src="/images/1/1f/Dry_well2.gif" width="700" height="503" class="mw-file-element" /></a><figcaption></figcaption></figure>
+<p>Then i set the grid (a software feature) to help when i will connect all the elements.
+</p>
+<figure class="mw-default-size mw-halign-center" typeof="mw:File"><a href="/images/4/40/Dry_well3.gif" class="mw-file-description"><img src="/images/4/40/Dry_well3.gif" width="700" height="503" class="mw-file-element" /></a><figcaption></figcaption></figure>
+<p>So placing the elements is very easy. (the grid dont alter the elements, its a layer above the drawing). Its best seen zoomed.
+</p>
+<figure class="mw-default-size mw-halign-center" typeof="mw:File"><a href="/images/a/aa/Dry_well4.gif" class="mw-file-description"><img src="/images/a/aa/Dry_well4.gif" width="700" height="503" class="mw-file-element" /></a><figcaption></figcaption></figure>
+<p>When the placement is done, i can remove the grid.
+</p>
+<figure class="mw-default-size mw-halign-center" typeof="mw:File"><a href="/images/d/db/Dry_well5.gif" class="mw-file-description"><img src="/images/d/db/Dry_well5.gif" width="700" height="503" class="mw-file-element" /></a><figcaption></figcaption></figure>
+<p>All this process is very fast when you got some experience, a few minutes.
+</p><p>But its not finished, when you will have placed all the tile elements, you will need to:
+</p>
+<ul><li>Finish the connections (doors, etc),</li>
+<li>Fill the level colors,</li>
+<li>Place the objects (chests, pools, quest items, portals, traps, etc),</li>
+<li>Place the monster spawns,</li>
+<li>Label the levels (LVL 0, LVL -1, LVL -2, etc),</li></ul>
+<h3><span id="The_Cartographer.27s_Rules_.26_Tips"></span><span class="mw-headline" id="The_Cartographer's_Rules_&amp;_Tips">The Cartographer's Rules &amp; Tips</span></h3>
+<p>Here is some rules that should be considered by ACMaps cartographers in order to provide nice maps. This may seems a bit strict rules but its based on experience (after 400+ maps) and some players' feedback.
+</p>
+<h4><span id="1._If_two_levels_dont_overide.2C_no_cut"></span><span class="mw-headline" id="1._If_two_levels_dont_overide,_no_cut">1. If two levels dont overide, no cut</span></h4>
+<p>Dont try to make the map fill the space because its good-looking (square and small map). If possible, build it in the way the player will run it. The map is often used in-game and players dont have time to think at where this is linked with that.
+Of course this is in the case when its possible. Do it as much as u can. Else, cut.
+</p>
+<table align="center">
+<tbody><tr>
+<td align="center"><b>Good way to layout the map</b>
+</td>
+<td align="center"><b>Wrong way to layout the map</b>
+</td></tr>
+<tr valign="top">
+<td><span class="mw-default-size" typeof="mw:File"><a href="/images/b/bb/Rules1a.gif" class="mw-file-description"><img src="/images/b/bb/Rules1a.gif" width="263" height="543" class="mw-file-element" /></a></span>
+</td>
+<td><span class="mw-default-size" typeof="mw:File"><a href="/images/a/a3/Rules1b.gif" class="mw-file-description"><img src="/images/a/a3/Rules1b.gif" width="263" height="361" class="mw-file-element" /></a></span>
+</td></tr></tbody></table>
+<h4><span class="mw-headline" id="2._Level_cuts_at_stairs_only">2. Level cuts at stairs only</span></h4>
+<p>Maps are easier to read if the levels are cut at stairs rather than anywhere else randomly. There is no reason at not cutting at stairs because two levels cant overide. If it overides, then you probably draw something wrong&#160;:)
+</p>
+<table align="center">
+<tbody><tr>
+<td align="center"><b>Good way to cut parts</b>
+</td>
+<td align="center"><b>Wrong way to cut parts</b>
+</td></tr>
+<tr>
+<td><span class="mw-default-size" typeof="mw:File"><a href="/images/7/78/Rules2a.gif" class="mw-file-description"><img src="/images/7/78/Rules2a.gif" width="221" height="241" class="mw-file-element" /></a></span>
+</td>
+<td><span class="mw-default-size" typeof="mw:File"><a href="/images/2/2f/Rules2b.gif" class="mw-file-description"><img src="/images/2/2f/Rules2b.gif" width="282" height="241" class="mw-file-element" /></a></span>
+</td></tr></tbody></table>
+<h4><span id="3._If_you_can_jump.2C_use_dots"></span><span class="mw-headline" id="3._If_you_can_jump,_use_dots">3. If you can jump, use dots</span></h4>
+<p>To let players know that they can jump from a level to another use dots rather than black lines.
+</p>
+<figure class="mw-default-size mw-halign-center" typeof="mw:File"><a href="/images/5/5e/Rules3a.gif" class="mw-file-description"><img src="/images/5/5e/Rules3a.gif" width="290" height="170" class="mw-file-element" /></a><figcaption></figcaption></figure>
+<p>Also, if you need to partially draw a level under another one, use grey color.
+</p>
+<figure class="mw-default-size mw-halign-center" typeof="mw:File"><a href="/images/1/11/Rules3b.gif" class="mw-file-description"><img src="/images/1/11/Rules3b.gif" width="250" height="150" class="mw-file-element" /></a><figcaption></figcaption></figure>
+<h4><span class="mw-headline" id="4._Monsters_spawns_where_you_meet_them">4. Monsters spawns where you meet them</span></h4>
+<p>Don't take too much time at finding where monsters are spawning exactly. Just note on the map where you meet the monsters, as it will probably be at the same location that players will meet them too.
+</p>
+<h4><span id="5._LVL_0_is_the_start_level.2C_not_z.3D0"></span><span class="mw-headline" id="5._LVL_0_is_the_start_level,_not_z=0">5. LVL 0 is the start level, not z=0</span></h4>
+<p>The level where the dungeon portal brings you is the LVL 0, even if the /loc z axis is different than 0. Levels below are LVL -1, -2, -3 etc. Levels above are LVL +1, +2, +3, etc.
+</p>
+<h4><span class="mw-headline" id="6._Cheat_is_allowed_as_a_signature">6. Cheat is allowed as a signature</span></h4>
+<p>Sometimes, it appears it could be very useful for a corridor to be a bit longer than it is for real, because the map will be more clear&#160;: because it will prevent to separate two levels or prevent some ugly overriding. Then it is allowed to cheat a bit and draw the corridor 1 or 2 tiles longer. This should be an exceptionnal choice. As a side effect, this act as a signature because if someone steal your map and tries to publish it with different colors etc... then he will not be able to explain this bizarre part&#160;:)
+</p>
+<table align="center">
+<tbody><tr>
+<td align="left"><b>The curved orange <br />pathway is overrided = ugly</b>
+</td>
+<td align="center"><b>Cheat a bit and its more clear</b>
+</td></tr>
+<tr>
+<td><span class="mw-default-size" typeof="mw:File"><a href="/images/b/be/Rules6a.gif" class="mw-file-description"><img src="/images/b/be/Rules6a.gif" width="120" height="140" class="mw-file-element" /></a></span>
+</td>
+<td><span class="mw-default-size" typeof="mw:File"><a href="/images/c/c2/Rules6b.gif" class="mw-file-description"><img src="/images/c/c2/Rules6b.gif" width="120" height="140" class="mw-file-element" /></a></span>
+</td></tr></tbody></table>
+<h4><span class="mw-headline" id="7._Separate_maps_for_differents_IDs">7. Separate maps for differents IDs</span></h4>
+<p>Sometimes, some dungeons are multipart separated with portals. If the dungeon ID is the same then all parts should appear on the same map. If its another ID, it should be on another map."
+</p></div><div id="catlinks" class="catlinks" data-mw="interface"><div id="mw-normal-catlinks" class="mw-normal-catlinks"><a class="acw-nolink">Category</a>: <ul><li><a href="/wiki/Category~3AHelp.html" title="Category:Help">Help</a></li></ul></div></div><div class="visualClear"></div></div></div>
+		<div class="visualClear"></div>
+	</div>
+	<div id="column-one" >
+		<h2>Navigation menu</h2>
+		<div class="portlet" id="p-logo" role="banner">
+			<a href="/wiki/Home.html" class="mw-wiki-logo"></a>
+		</div>
+		<div id="sidebar">
+		<div role="navigation" class="portlet" id="p-navigation"><h3>Navigation</h3><div class="pBody"><ul><li><a class="acw-nolink">Home</a></li><li><a class="acw-nolink">Quests</a></li><li><a class="acw-nolink">Creatures</a></li><li><a class="acw-nolink">Items</a></li><li><a class="acw-nolink">Locations</a></li><li><a class="acw-nolink">Tailoring</a></li><li><a class="acw-nolink">Patches</a></li><li><a class="acw-nolink">Live Events</a></li><li><a class="acw-nolink">Getting Started</a></li></ul></div></div><div role="search" class="portlet" id="p-search"><h3><label for="searchInput">Search</label></h3><div class="pBody" id="searchBody"><form action="/search.html" id="searchform"><input type="search" name="q" id="searchInput" placeholder="Search page titles" autocomplete="off"> <input type="submit" class="searchButton" value="Go"></form><div id="acw-suggest"></div></div></div>
+		</div>
+		<a href="#sidebar" title="Jump to navigation"
+			class="menu-toggle" id="sidebar-toggle"></a>
+		<a href="#p-personal" title="user tools"
+			class="menu-toggle" id="p-personal-toggle"></a>
+		<a href="#globalWrapper" title="back to top"
+			class="menu-toggle" id="globalWrapper-toggle"></a>
+	</div>
+	<!-- end of the left (by default at least) column -->
+	<div class="visualClear"></div>
+	<div id="footer" role="contentinfo"><ul id="f-list"><li>Archived copy of the Asheron's Call Community Wiki (ACCW, formerly acpedia.org). Text written by the ACCW community and contributors; Asheron's Call is a trademark of its owners. Read-only archive.</li></ul></div>
+</div>
+<script src="/static/search.js" defer></script></body>
+</html>

@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html class="client-nojs" lang="en" dir="ltr">
+<head>
+<meta charset="UTF-8">
+<title>Armor Template - Asheron&#x27;s Call Community Wiki</title>
+<meta name="ResourceLoaderDynamicStyles" content="">
+<meta name="format-detection" content="telephone=no">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes, minimum-scale=0.25, maximum-scale=5.0">
+<link rel="stylesheet" href="/static/wiki.css"><link rel="icon" href="/favicon.ico"></head>
+<body class="mediawiki ltr sitedir-ltr ns-0 ns-subject page-Armor_Template skin-monobook action-view"><div id="globalWrapper">
+	<div id="column-content">
+		<div id="content" class="mw-body" role="main"><a id="top"></a><h1 id="firstHeading" class="firstHeading mw-first-heading"><span class="mw-page-title-main">Armor Template</span></h1><div id="bodyContent" class="mw-body-content"><div id="siteSub">From Asheron&#x27;s Call Community Wiki</div><div id="contentSub"></div><div class="mw-content-ltr mw-parser-output" lang="en" dir="ltr"><table border="0" cellpadding="8" align="right">
+<tbody><tr>
+<td><div id="toc" class="toc" role="navigation" aria-labelledby="mw-toc-heading"><input type="checkbox" role="button" id="toctogglecheckbox" class="toctogglecheckbox" style="display:none" /><div class="toctitle" lang="en" dir="ltr"><h2 id="mw-toc-heading">Contents</h2><span class="toctogglespan"><label class="toctogglelabel" for="toctogglecheckbox"></label></span></div>
+<ul>
+<li class="toclevel-1 tocsection-1"><a href="#Wiki_Code"><span class="tocnumber">1</span> <span class="toctext">Wiki Code</span></a>
+<ul>
+<li class="toclevel-2 tocsection-2"><a href="#Armor_With_Spells"><span class="tocnumber">1.1</span> <span class="toctext">Armor With Spells</span></a></li>
+<li class="toclevel-2 tocsection-3"><a href="#Armor_Without_Spells"><span class="tocnumber">1.2</span> <span class="toctext">Armor Without Spells</span></a></li>
+</ul>
+</li>
+<li class="toclevel-1 tocsection-4"><a href="#Examples"><span class="tocnumber">2</span> <span class="toctext">Examples</span></a></li>
+</ul>
+</div>
+</td></tr>
+</tbody></table>
+<p><i><b>Related topics:</b> <a href="/wiki/Page_Templates.html" title="Page Templates">Page Templates</a>, <a href="/wiki/Armor.html" title="Armor">Armor</a>, <a href="/wiki/Shields.html" title="Shields">Shields</a>, <a href="/wiki/Clothing.html" title="Clothing">Clothing</a>, <a class="acw-nolink">{{Armor}}</a>, <a class="acw-nolink">{{Intro}}</a></i>
+</p><p>This template is used for individual armor pages, including robes, clothing, shields, masks and guises. Delete or leave blank any items that do not apply.
+</p>
+<ul><li>Items in the Intro (patch, quests, and updated), Special Properties, and Spells should be enclosed in link brackets ( [[ ]] ).</li>
+<li>If the weapon is attuned to a player (only that player can wield), set <b>Player Attuned</b> to <b>True</b>.</li>
+<li>If an item is a <a href="/wiki/Rares.html" class="mw-redirect" title="Rare">Rare</a>, add <b>Rare Number =&#160;??</b> to the <a class="acw-nolink">{{Intro}}</a> template.</li>
+<li>When possible add a screen shot of the stats ID panel on the talk page for future reference.</li>
+<li>Add categories for any special properties, the page will automatically be categorized as <a href="/wiki/Category~3AArmor.html" title="Category:Armor">Armor</a> and armor type (body coverage). A few items span more than one category, add the second category using <b>Armor Type 2 =</b> such as with Long Gauntlets that are both Hand and Upper Body.</li>
+<li><b>Armor Type</b> values: <b>Clothing</b>, <b>Foot</b>, <b>Guise</b>, <b>Hand</b>, <b>Head</b>, <b>Lower Body</b>, <b>Mask</b>, <b>Robe</b>, <b>Shield</b>, <b>Upper Body</b>.</li>
+<li>For each damage type include the descriptor and the AL in parentheses, for example <b>Slashing = Average (220)</b>. For the buffed value simply give the number.</li>
+<li><b>Special Req</b> can be used to include the full text of unusual reqs, for example a weapon skill req on gauntlets or a base defensive skill req (type out the entire sentence).</li></ul>
+<h2><span class="mw-headline" id="Wiki_Code">Wiki Code</span></h2>
+<h3><span class="mw-headline" id="Armor_With_Spells">Armor With Spells</span></h3><p>
+&lt;section begin=Armor /&gt;</p><pre style="width:auto; overflow:auto">{{Intro
+ | Patch Introduced = 
+ |   Related Quests = 
+ |          Updated = 
+}}
+{{Armor
+ |         Armor Type = 
+ |       Armor Type 2 = 
+ |               Name = 
+ |         Icon Image =  Icon.png
+ |         Live Image =  Live.jpg
+ | Live Image Caption = 
+ | 
+ |              Value = 
+ |             Burden = 
+ |        Description = 
+ | Special Properties = 
+ |             Covers = Head, Chest, Abdomen, Upper Arms, Lower Arms, Hands, Upper Legs, Lower Legs, Feet
+ |        Armor Level = 
+ |           Slashing = 
+ |           Piercing = 
+ |        Bludgeoning = 
+ |               Fire = 
+ |               Cold = 
+ |               Acid = 
+ |           Electric = 
+ |
+ | Buffed Armor Level = 
+ | Buffed Slashing AL = 
+ | Buffed Piercing AL = 
+ | Buffed Bludgeon AL = 
+ |     Buffed Fire AL = 
+ |     Buffed Cold AL = 
+ |     Buffed Acid AL = 
+ | Buffed Electric AL = 
+ |
+ |     Player Attuned = 
+ |          Level Req = 
+ |        Special Req = 
+ |             Spells = 
+ |    Activation Reqs = 
+ |         Spellcraft = 
+ |               Mana = 
+ |          Mana Cost = 
+ |     Cannot Be Sold = False
+}}
+== Notes ==
+*&#160;??
+{{Dyed Variations|{{PAGENAME}}}} (Remove Dyed Variations if not dyeable)
+== Update History ==
+{{Update History|
+Patch Name
+*&#160;??
+}}
+[[Category:&lt;Special Property&gt;]]
+</pre><p>&lt;section end=Armor /&gt;
+</p><h3><span class="mw-headline" id="Armor_Without_Spells">Armor Without Spells</span></h3><p>
+&lt;section begin=ArmorNoSpells /&gt;</p><pre style="width:auto; overflow:auto">{{Intro
+ | Patch Introduced = 
+ |   Related Quests = 
+ |          Updated = 
+}}
+{{Armor
+ |         Armor Type = 
+ |       Armor Type 2 = 
+ |               Name = 
+ |         Icon Image =  Icon.png
+ |         Live Image =  Live.jpg
+ | Live Image Caption = 
+ | 
+ |              Value = 
+ |             Burden = 
+ |        Description = 
+ | Special Properties = 
+ |             Covers = Head, Chest, Abdomen, Upper Arms, Lower Arms, Hands, Upper Legs, Lower Legs, Feet
+ |        Armor Level = 
+ |           Slashing = 
+ |           Piercing = 
+ |        Bludgeoning = 
+ |               Fire = 
+ |               Cold = 
+ |               Acid = 
+ |           Electric = 
+ |
+ |     Player Attuned = 
+ |          Level Req = 
+ |     Player Attuned = 
+ |        Special Req = 
+ |     Cannot Be Sold = False
+}}
+== Notes ==
+*&#160;??
+{{Dyed Variations|{{PAGENAME}}}} (Remove Dyed Variations if not dyeable)
+== Update History ==
+{{Update History|
+Patch Name
+*&#160;??
+}}
+[[Category:&lt;Special Property&gt;]]
+</pre><p>&lt;section end=ArmorNoSpells /&gt;
+</p><h2><span class="mw-headline" id="Examples">Examples</span></h2>
+<p>See <a href="/wiki/Breastplate_of_Karlun.html" title="Breastplate of Karlun">Breastplate of Karlun</a> for an example of armor. See <a href="/wiki/Shield_of_Perfect_Light.html" title="Shield of Perfect Light">Shield of Perfect Light</a> for the results of the example code below:
+</p>
+<pre style="width:auto; overflow:auto">{{Intro
+ | Patch Introduced = [[Ancient Enemies]]
+ |   Related Quests = [[Asheron's Tower Guardian]]
+ |          Updated = 
+}}
+{{Armor
+ |         Armor Type = Shield
+ |               Name = Shield of Perfect Light
+ |         Icon Image = Shield of Perfect Light Icon.png
+ |         Live Image = Shield of Perfect Light Live.jpg
+ | Live Image Caption = Shield of Perfect Light
+ | 
+ |              Value = 23,000
+ |             Burden = 300
+ |        Description = A shield glowing with a brilliant light. Although the shield looks unsubstantial it strongly resists your efforts to penetrate the magical barrier it contains.
+ | Special Properties = [[Magic Absorbing]]
+ |             Covers = 
+ |        Armor Level = 190
+ |           Slashing = Excellent (342)
+ |           Piercing = Average (190)
+ |        Bludgeoning = Excellent (342)
+ |               Fire = Average (152)
+ |               Cold = Unparalleled (380)
+ |               Acid = Unparalleled (380)
+ |           Electric = Average (152)
+ |
+ | Buffed Armor Level = 430
+ | Buffed Slashing AL = 774
+ | Buffed Piercing AL = 430
+ | Buffed Bludgeon AL = 774
+ |     Buffed Fire AL = 344
+ |     Buffed Cold AL = 860
+ |     Buffed Acid AL = 860
+ | Buffed Electric AL = 344
+ |
+ |     Player Attuned = 
+ |          Level Req = 140
+ |             Spells = [[Aura of Deflection]], [[Aura of Defense]], [[Olthoi's Bane]], [[Minor Impenetrability]], [[Gelidite's Bane]], [[Brogard's Defiance]]
+ |    Activation Reqs = Melee Defense: 400
+ |         Spellcraft = 400
+ |               Mana = 2000
+ |          Mana Cost = 40
+ |     Cannot Be Sold = False
+}}
+== Notes ==
+* May only be obtained once per character.
+[[Category:Magic Absorbing]]
+</pre></div><div id="catlinks" class="catlinks" data-mw="interface"><div id="mw-normal-catlinks" class="mw-normal-catlinks"><a class="acw-nolink">Category</a>: <ul><li><a href="/wiki/Category~3APage_Template.html" title="Category:Page Template">Page Template</a></li></ul></div></div><div class="visualClear"></div></div></div>
+		<div class="visualClear"></div>
+	</div>
+	<div id="column-one" >
+		<h2>Navigation menu</h2>
+		<div class="portlet" id="p-logo" role="banner">
+			<a href="/wiki/Home.html" class="mw-wiki-logo"></a>
+		</div>
+		<div id="sidebar">
+		<div role="navigation" class="portlet" id="p-navigation"><h3>Navigation</h3><div class="pBody"><ul><li><a class="acw-nolink">Home</a></li><li><a class="acw-nolink">Quests</a></li><li><a class="acw-nolink">Creatures</a></li><li><a class="acw-nolink">Items</a></li><li><a class="acw-nolink">Locations</a></li><li><a class="acw-nolink">Tailoring</a></li><li><a class="acw-nolink">Patches</a></li><li><a class="acw-nolink">Live Events</a></li><li><a class="acw-nolink">Getting Started</a></li></ul></div></div><div role="search" class="portlet" id="p-search"><h3><label for="searchInput">Search</label></h3><div class="pBody" id="searchBody"><form action="/search.html" id="searchform"><input type="search" name="q" id="searchInput" placeholder="Search page titles" autocomplete="off"> <input type="submit" class="searchButton" value="Go"></form><div id="acw-suggest"></div></div></div>
+		</div>
+		<a href="#sidebar" title="Jump to navigation"
+			class="menu-toggle" id="sidebar-toggle"></a>
+		<a href="#p-personal" title="user tools"
+			class="menu-toggle" id="p-personal-toggle"></a>
+		<a href="#globalWrapper" title="back to top"
+			class="menu-toggle" id="globalWrapper-toggle"></a>
+	</div>
+	<!-- end of the left (by default at least) column -->
+	<div class="visualClear"></div>
+	<div id="footer" role="contentinfo"><ul id="f-list"><li>Archived copy of the Asheron's Call Community Wiki (ACCW, formerly acpedia.org). Text written by the ACCW community and contributors; Asheron's Call is a trademark of its owners. Read-only archive.</li></ul></div>
+</div>
+<script src="/static/search.js" defer></script></body>
+</html>

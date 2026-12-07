@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html class="client-nojs" lang="en" dir="ltr">
+<head>
+<meta charset="UTF-8">
+<title>Landblock Template - Asheron&#x27;s Call Community Wiki</title>
+<meta name="ResourceLoaderDynamicStyles" content="">
+<meta name="format-detection" content="telephone=no">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes, minimum-scale=0.25, maximum-scale=5.0">
+<link rel="stylesheet" href="/static/wiki.css"><link rel="icon" href="/favicon.ico"></head>
+<body class="mediawiki ltr sitedir-ltr ns-0 ns-subject page-Landblock_Template skin-monobook action-view"><div id="globalWrapper">
+	<div id="column-content">
+		<div id="content" class="mw-body" role="main"><a id="top"></a><h1 id="firstHeading" class="firstHeading mw-first-heading"><span class="mw-page-title-main">Landblock Template</span></h1><div id="bodyContent" class="mw-body-content"><div id="siteSub">From Asheron&#x27;s Call Community Wiki</div><div id="contentSub"></div><div class="mw-content-ltr mw-parser-output" lang="en" dir="ltr"><p>Dereth is divided into a grid of 256x256 areas of land called <a href="/wiki/Landblock.html" title="Landblock">Landblocks</a>. Dereth is two-dimensional in the sense that there are no landblocks above or below this grid. Dungeons are located on "empty" landblocks that are otherwise inaccessible to players. Most are in the <a href="/wiki/Inner_Sea.html" title="Inner Sea">Inner Sea</a>. 
+</p><p>By convention dungeon maps are named after the landblock where it is located. This has three primary benefits, the first is providing a non-arbitrary name for the map even when the dungeon has no identifiable name in game. The second is allowing 3rd party programs to look up available maps based on the player's current location. The last is avoiding wasted effort duplicating a map if players call the same location by different names.
+</p><p>You can determine your landblock location at anytime by typing the /loc <a href="/wiki/Commands.html" title="Commands">command</a>. Ignore the 0x, the next 4 alphanumeric characters are the <a href="/wiki/Hexadecimal.html" title="Hexadecimal">Hexadecimal</a> code for the landblock you are currently in (the next four indicate where you are within the landblock).
+</p><p>Each dungeon location should have a landblock entry. Make a redirect entry for landblocks with a unique destination. For landblocks with multiple destinations (more than one dungeon), instead of a redirect make links to all the dungeons in that landblock. Code for both are given below.
+</p>
+<h2><span class="mw-headline" id="Unique_Destination">Unique Destination</span></h2><p>
+&lt;section begin=Landblock /&gt;</p><pre>#Redirect [[Dungeon Name]] [[Category:Landblock]]
+</pre><p>&lt;section end=Landblock /&gt;
+</p><p>Note: The category has to be on the same line as the redirect (the parsing engine ignores anything after the first line on redirect pages).
+</p>
+<h2><span class="mw-headline" id="Multiple_Destinations">Multiple Destinations</span></h2>
+<p>&lt;section begin=Landblock /&gt;
+</p>
+<pre>* [[Dungeon 1]]
+* [[Dungeon 2]]
+* [[Dungeon 3]]
+[[Category:Landblock]]
+[[Category:Disambiguation]]
+</pre><p>&lt;section end=Landblock /&gt;</p></div><div id="catlinks" class="catlinks" data-mw="interface"><div id="mw-normal-catlinks" class="mw-normal-catlinks"><a class="acw-nolink">Category</a>: <ul><li><a href="/wiki/Category~3APage_Template.html" title="Category:Page Template">Page Template</a></li></ul></div></div><div class="visualClear"></div></div></div>
+		<div class="visualClear"></div>
+	</div>
+	<div id="column-one" >
+		<h2>Navigation menu</h2>
+		<div class="portlet" id="p-logo" role="banner">
+			<a href="/wiki/Home.html" class="mw-wiki-logo"></a>
+		</div>
+		<div id="sidebar">
+		<div role="navigation" class="portlet" id="p-navigation"><h3>Navigation</h3><div class="pBody"><ul><li><a class="acw-nolink">Home</a></li><li><a class="acw-nolink">Quests</a></li><li><a class="acw-nolink">Creatures</a></li><li><a class="acw-nolink">Items</a></li><li><a class="acw-nolink">Locations</a></li><li><a class="acw-nolink">Tailoring</a></li><li><a class="acw-nolink">Patches</a></li><li><a class="acw-nolink">Live Events</a></li><li><a class="acw-nolink">Getting Started</a></li></ul></div></div><div role="search" class="portlet" id="p-search"><h3><label for="searchInput">Search</label></h3><div class="pBody" id="searchBody"><form action="/search.html" id="searchform"><input type="search" name="q" id="searchInput" placeholder="Search page titles" autocomplete="off"> <input type="submit" class="searchButton" value="Go"></form><div id="acw-suggest"></div></div></div>
+		</div>
+		<a href="#sidebar" title="Jump to navigation"
+			class="menu-toggle" id="sidebar-toggle"></a>
+		<a href="#p-personal" title="user tools"
+			class="menu-toggle" id="p-personal-toggle"></a>
+		<a href="#globalWrapper" title="back to top"
+			class="menu-toggle" id="globalWrapper-toggle"></a>
+	</div>
+	<!-- end of the left (by default at least) column -->
+	<div class="visualClear"></div>
+	<div id="footer" role="contentinfo"><ul id="f-list"><li>Archived copy of the Asheron's Call Community Wiki (ACCW, formerly acpedia.org). Text written by the ACCW community and contributors; Asheron's Call is a trademark of its owners. Read-only archive.</li></ul></div>
+</div>
+<script src="/static/search.js" defer></script></body>
+</html>

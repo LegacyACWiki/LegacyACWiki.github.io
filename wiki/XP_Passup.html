@@ -1,0 +1,358 @@
+<!DOCTYPE html>
+<html class="client-nojs" lang="en" dir="ltr">
+<head>
+<meta charset="UTF-8">
+<title>XP Passup - Asheron&#x27;s Call Community Wiki</title>
+<meta name="ResourceLoaderDynamicStyles" content="">
+<meta name="format-detection" content="telephone=no">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes, minimum-scale=0.25, maximum-scale=5.0">
+<link rel="stylesheet" href="/static/wiki.css"><link rel="icon" href="/favicon.ico"></head>
+<body class="mediawiki ltr sitedir-ltr ns-0 ns-subject page-XP_Passup skin-monobook action-view"><div id="globalWrapper">
+	<div id="column-content">
+		<div id="content" class="mw-body" role="main"><a id="top"></a><h1 id="firstHeading" class="firstHeading mw-first-heading"><span class="mw-page-title-main">XP Passup</span></h1><div id="bodyContent" class="mw-body-content"><div id="siteSub">From Asheron&#x27;s Call Community Wiki</div><div id="contentSub"></div><div class="mw-content-ltr mw-parser-output" lang="en" dir="ltr"><p><i><b>Related topics:</b> <a href="/wiki/Allegiances.html" title="Allegiances">Allegiances</a>, <a href="/wiki/Experience_Points.html#Level_Costs" class="mw-redirect" title="Level Costs">Level Costs</a>, <a href="/wiki/Skills.html#Skill_Costs" class="mw-redirect" title="Skill Costs">Skill Costs</a>, <a href="/wiki/Attributes.html#Attribute_Costs" class="mw-redirect" title="Attribute Costs">Attribute Costs</a></i>
+</p>
+<div id="toc" class="toc" role="navigation" aria-labelledby="mw-toc-heading"><input type="checkbox" role="button" id="toctogglecheckbox" class="toctogglecheckbox" style="display:none" /><div class="toctitle" lang="en" dir="ltr"><h2 id="mw-toc-heading">Contents</h2><span class="toctogglespan"><label class="toctogglelabel" for="toctogglecheckbox"></label></span></div>
+<ul>
+<li class="toclevel-1 tocsection-1"><a href="#History"><span class="tocnumber">1</span> <span class="toctext">History</span></a></li>
+<li class="toclevel-1 tocsection-2"><a href="#Formula"><span class="tocnumber">2</span> <span class="toctext">Formula</span></a>
+<ul>
+<li class="toclevel-2 tocsection-3"><a href="#Grand-Vassal_Passup"><span class="tocnumber">2.1</span> <span class="toctext">Grand-Vassal Passup</span></a></li>
+</ul>
+</li>
+<li class="toclevel-1 tocsection-4"><a href="#Examples"><span class="tocnumber">3</span> <span class="toctext">Examples</span></a></li>
+<li class="toclevel-1 tocsection-5"><a href="#Maximum_Passup_Per_Login"><span class="tocnumber">4</span> <span class="toctext">Maximum Passup Per Login</span></a></li>
+</ul>
+</div>
+<h2><span class="mw-headline" id="History">History</span></h2>
+<p>One of the unique game dynamics introduced by Asheron's Call on release was a patron/vassal relationship where a player can swear allegiance to another player in game who then becomes his or her patron. Originally experience earned from hunting (killing creatures) would passup as a percentage (based on the vassal's <a href="/wiki/Loyalty.html" title="Loyalty">Loyalty</a> and the patron's <a href="/wiki/Leadership.html" title="Leadership">Leadership</a>). A significant portion would also pass on to the grand patron or patron of the vassal's patron. Because of this dynamic it was popular during the early years to form so called <a href="/wiki/Allegiances.html#Experience_Chains" class="mw-redirect" title="Experience Chain">experience chains</a>. These XP chains allowed people to form long chains of vassal/patron links which helped people earn far more xp than they could hope to earn on their own. An unfortunate side effect was a diminished sense of responsibility between patrons and their vassals. Rather the relationship became more one of coequals. It became more common for experienced players to be lower in the chain as they "pushed more xp" rather than at the top nearer to the monarch of the allegiance.
+</p><p>In early 2004 Turbine radically revamped the xp passup system in order to increase the value of the direct patron-vassal relationship, reduce the sheer amount of experience produced by XP chains, and make experience spent on Leadership and Loyalty more valuable. Turbine released two letters to the players that gave their rationale for the changes as well as the specific details of the new implementation.
+</p>
+<ul><li><a href="/wiki/Announcements_-_2004/01_-_Mirror,_Mirror.html#Allegiance_Experience" title="Announcements - 2004/01 - Mirror, Mirror">Announcements - 2004/01 - Mirror, Mirror#Allegiance Experience</a></li>
+<li><a href="/wiki/Announcements_-_2004/01_-_Mirror,_Mirror.html#Allegiance_Experience_Follow-Up" title="Announcements - 2004/01 - Mirror, Mirror">Announcements - 2004/01 - Mirror, Mirror#Allegiance Experience Follow-Up</a></li></ul>
+<p>In late 2009 a made a further change to the passup system. Previously only xp earned from killing monsters would pass up. Large experience rewards from completing quests didn't pass up at all. Now most quest experience is passed up the same as hunting xp. There are some exceptions though, including the bonuses associated with the <a href="/wiki/Facility_Hub_Quests.html" title="Facility Hub Quests">Facility Hub Quests</a>.
+</p>
+<ul><li><a href="/wiki/Announcements_-_2009/10_-_Gears_of_Change.html#Release_Notes" title="Announcements - 2009/10 - Gears of Change">Announcements - 2009/10 - Gears of Change#Release Notes</a></li></ul>
+<h2><span class="mw-headline" id="Formula">Formula</span></h2>
+<p>The XP passup formula was discovered by Xerxes of Thistledown who verified its accuracy over four months of testing.
+</p>
+<ul><li><b>Generated%</b> - Percentage of XP passed to the patron through the vassal's earned XP (hunting and most quests).</li>
+<li><b>Received%</b> - Percentage of XP that patron will receive from his vassal's Generated XP.</li>
+<li><b>Passup%</b> - Percentage of XP actually received by patron from vassal's earned XP (hunting and most quests).</li></ul>
+<pre>Generated%= 50.0 + 22.5 * (BLoy / 291) * (1.0 + (RT/730) * (IG/720))
+Received% = 50.0 + 22.5 * (BLdr / 291) * (1.0 + V * (RT2/730) * (IG2/720))
+Passup%= Gererated% * Received% / 100.0
+</pre>
+<p>where:
+</p>
+<pre>BLoy = Buffed Loyalty (291 max)
+BLdr = Buffed Leadership (291 max)
+RT = actual real time sworn to patron in days (730 max)
+IG = actual in-game time sworn to patron in hours (720 max)
+RT2 = average real time sworn to patron for all vassals in days (730 max)
+IG2 = average in-game time sworn to patron for all vassals in hours (720 max)
+V = vassal factor (1 = 0.25, 2 = 0.50, 3 = 0.75, 4+ = 1.00) (1.0 max)
+</pre>
+<p>Note that the generated amount is what is reported on the allegiance panel, not what you actually get (which will be less, by how much depends on the patron's stats).
+</p>
+<h3><span class="mw-headline" id="Grand-Vassal_Passup">Grand-Vassal Passup</span></h3>
+<p>Note: The equations for grand-vassal passup are speculative and have not been rigorously verified.
+</p>
+<pre>Generated2% - %XP to patron of vassal's Passup (grand vassal) XP
+Received2% - %XP that patron will receive from his vassal's Generated XP.
+Passup2% - %XP actually received by patron from vassal's Passup (grand vassal) XP.
+Generated2%= 16.0 + 8.0 * (BLoy / 291) * (1.0 + (RT/730) * (IG/720))
+Received2% = 16.0 + 8.0 * (BLdr / 291) * (1.0 + V * (RT2/730) * (IG2/720))
+Passup2%= Gererated2% * Received2% / 100.0
+where,
+BLoy = Buffed Loyalty (291 max)
+BLdr = Buffed Leadership (291 max)
+RT = actual real time sworn to patron in days (730 max)
+IG = actual in-game time sworn to patron in hours (720 max)
+RT2 = average real time sworn to patron for all vassals in days (730 max)
+IG2 = average in-game time sworn to patron for all vassals in hours (720 max)
+V = vassal factor (1 = 0.25, 2 = 0.50, 3 = 0.75, 4+ = 1.00) (1.0 max)
+Passup% * Passup2% / 100.0.
+</pre>
+<h2><span class="mw-headline" id="Examples">Examples</span></h2>
+<p>While the formula is pretty easy to plug in the values and determine specific cases, some examples have been worked out below to show you the ranges for manipulating some of the variables to save you the time for some of the more common scenarios.
+</p>
+<table class="wikitable">
+<tbody><tr>
+<th>Description
+</th>
+<th>Loyalty
+</th>
+<th>Leadership
+</th>
+<th>Real Days Sworn
+</th>
+<th>Game Hours Sworn
+</th>
+<th>Average of All Vassals (Real Days)
+</th>
+<th>Average of All Vassals (Game Hours)
+</th>
+<th>Vassals
+</th>
+<th>Generated
+</th>
+<th>Received
+</th>
+<th>Passup
+</th></tr>
+<tr align="center">
+<td>Everything Maxed
+</td>
+<td>291
+</td>
+<td>291
+</td>
+<td>730
+</td>
+<td>720
+</td>
+<td>730
+</td>
+<td>720
+</td>
+<td>4
+</td>
+<td>95%
+</td>
+<td>95%
+</td>
+<td>90.3%
+</td></tr>
+<tr align="center">
+<td>Nothing Maxed
+</td>
+<td>0
+</td>
+<td>0
+</td>
+<td>0
+</td>
+<td>0
+</td>
+<td>0
+</td>
+<td>0
+</td>
+<td>1
+</td>
+<td>50%
+</td>
+<td>50%
+</td>
+<td>25%
+</td></tr>
+<tr align="center">
+<td>Maxed with 1 Vassal
+</td>
+<td>291
+</td>
+<td>291
+</td>
+<td>730
+</td>
+<td>720
+</td>
+<td>730
+</td>
+<td>720
+</td>
+<td>1
+</td>
+<td>95%
+</td>
+<td>78.1%
+</td>
+<td>74.2%
+</td></tr>
+<tr align="center">
+<td>Maxed with 2 Vassals
+</td>
+<td>291
+</td>
+<td>291
+</td>
+<td>730
+</td>
+<td>720
+</td>
+<td>730
+</td>
+<td>720
+</td>
+<td>2
+</td>
+<td>95%
+</td>
+<td>83.4%
+</td>
+<td>79.6%
+</td></tr>
+<tr align="center">
+<td>Maxed with Untrained Leadership
+</td>
+<td>291
+</td>
+<td>60
+</td>
+<td>730
+</td>
+<td>720
+</td>
+<td>730
+</td>
+<td>720
+</td>
+<td>2
+</td>
+<td>95%
+</td>
+<td>59.3%
+</td>
+<td>56.3%
+</td></tr>
+<tr align="center">
+<td>Moderate values
+</td>
+<td>200
+</td>
+<td>200
+</td>
+<td>360
+</td>
+<td>360
+</td>
+<td>360
+</td>
+<td>360
+</td>
+<td>2
+</td>
+<td>69.3%
+</td>
+<td>61.5%
+</td>
+<td>42.6%
+</td></tr>
+<tr align="center">
+<td>Maxed Skills and Vassals with No Time Sworn
+</td>
+<td>291
+</td>
+<td>291
+</td>
+<td>0
+</td>
+<td>0
+</td>
+<td>0
+</td>
+<td>0
+</td>
+<td>4
+</td>
+<td>72.5%
+</td>
+<td>72.5%
+</td>
+<td>52.6%
+</td></tr>
+<tr align="center">
+<td>Maxed Skills and 1 Vassal with No Time Sworn
+</td>
+<td>291
+</td>
+<td>291
+</td>
+<td>0
+</td>
+<td>0
+</td>
+<td>0
+</td>
+<td>0
+</td>
+<td>4
+</td>
+<td>72.5%
+</td>
+<td>55.6%
+</td>
+<td>40%
+</td></tr>
+<tr align="center">
+<td>Maxed Loyalty and 1 Vassal with No Time Sworn
+</td>
+<td>291
+</td>
+<td>60
+</td>
+<td>0
+</td>
+<td>0
+</td>
+<td>0
+</td>
+<td>0
+</td>
+<td>1
+</td>
+<td>72.5%
+</td>
+<td>51.2%
+</td>
+<td>37.1%
+</td></tr>
+<tr align="center">
+<td>Maxed Leadership and 1 Vassal with No Time Sworn
+</td>
+<td>60
+</td>
+<td>291
+</td>
+<td>0
+</td>
+<td>0
+</td>
+<td>0
+</td>
+<td>0
+</td>
+<td>1
+</td>
+<td>54.6%
+</td>
+<td>55.6%
+</td>
+<td>30.4%
+</td></tr></tbody></table>
+<h2><span class="mw-headline" id="Maximum_Passup_Per_Login">Maximum Passup Per Login</span></h2>
+<p>There is a limit to the amount of passup xp that can be earned while logged out of 4,294,967,295xp. Once you have earned that much, you won't earn any more passup until you log in to restart the counter (any xp passed up after you hit the limit is lost as long as you remain logged out). Think of it as a cup, that fills up when you are logged out, and each time you log in it empties the cup. If the cup fills up while logged out, any excess spills over and is lost.
+</p></div><div id="catlinks" class="catlinks" data-mw="interface"><div id="mw-normal-catlinks" class="mw-normal-catlinks"><a class="acw-nolink">Categories</a>: <ul><li><a href="/wiki/Category~3AAllegiances.html" title="Category:Allegiances">Allegiances</a></li><li><a href="/wiki/Category~3AGame_Mechanic.html" title="Category:Game Mechanic">Game Mechanic</a></li></ul></div></div><div class="visualClear"></div></div></div>
+		<div class="visualClear"></div>
+	</div>
+	<div id="column-one" >
+		<h2>Navigation menu</h2>
+		<div class="portlet" id="p-logo" role="banner">
+			<a href="/wiki/Home.html" class="mw-wiki-logo"></a>
+		</div>
+		<div id="sidebar">
+		<div role="navigation" class="portlet" id="p-navigation"><h3>Navigation</h3><div class="pBody"><ul><li><a class="acw-nolink">Home</a></li><li><a class="acw-nolink">Quests</a></li><li><a class="acw-nolink">Creatures</a></li><li><a class="acw-nolink">Items</a></li><li><a class="acw-nolink">Locations</a></li><li><a class="acw-nolink">Tailoring</a></li><li><a class="acw-nolink">Patches</a></li><li><a class="acw-nolink">Live Events</a></li><li><a class="acw-nolink">Getting Started</a></li></ul></div></div><div role="search" class="portlet" id="p-search"><h3><label for="searchInput">Search</label></h3><div class="pBody" id="searchBody"><form action="/search.html" id="searchform"><input type="search" name="q" id="searchInput" placeholder="Search page titles" autocomplete="off"> <input type="submit" class="searchButton" value="Go"></form><div id="acw-suggest"></div></div></div>
+		</div>
+		<a href="#sidebar" title="Jump to navigation"
+			class="menu-toggle" id="sidebar-toggle"></a>
+		<a href="#p-personal" title="user tools"
+			class="menu-toggle" id="p-personal-toggle"></a>
+		<a href="#globalWrapper" title="back to top"
+			class="menu-toggle" id="globalWrapper-toggle"></a>
+	</div>
+	<!-- end of the left (by default at least) column -->
+	<div class="visualClear"></div>
+	<div id="footer" role="contentinfo"><ul id="f-list"><li>Archived copy of the Asheron's Call Community Wiki (ACCW, formerly acpedia.org). Text written by the ACCW community and contributors; Asheron's Call is a trademark of its owners. Read-only archive.</li></ul></div>
+</div>
+<script src="/static/search.js" defer></script></body>
+</html>

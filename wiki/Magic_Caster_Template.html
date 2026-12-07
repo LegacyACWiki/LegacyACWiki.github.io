@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html class="client-nojs" lang="en" dir="ltr">
+<head>
+<meta charset="UTF-8">
+<title>Magic Caster Template - Asheron&#x27;s Call Community Wiki</title>
+<meta name="ResourceLoaderDynamicStyles" content="">
+<meta name="format-detection" content="telephone=no">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes, minimum-scale=0.25, maximum-scale=5.0">
+<link rel="stylesheet" href="/static/wiki.css"><link rel="icon" href="/favicon.ico"></head>
+<body class="mediawiki ltr sitedir-ltr ns-0 ns-subject page-Magic_Caster_Template skin-monobook action-view"><div id="globalWrapper">
+	<div id="column-content">
+		<div id="content" class="mw-body" role="main"><a id="top"></a><h1 id="firstHeading" class="firstHeading mw-first-heading"><span class="mw-page-title-main">Magic Caster Template</span></h1><div id="bodyContent" class="mw-body-content"><div id="siteSub">From Asheron&#x27;s Call Community Wiki</div><div id="contentSub"></div><div class="mw-content-ltr mw-parser-output" lang="en" dir="ltr"><table border="0" cellpadding="8" align="right">
+<tbody><tr>
+<td><div id="toc" class="toc" role="navigation" aria-labelledby="mw-toc-heading"><input type="checkbox" role="button" id="toctogglecheckbox" class="toctogglecheckbox" style="display:none" /><div class="toctitle" lang="en" dir="ltr"><h2 id="mw-toc-heading">Contents</h2><span class="toctogglespan"><label class="toctogglelabel" for="toctogglecheckbox"></label></span></div>
+<ul>
+<li class="toclevel-1 tocsection-1"><a href="#Wiki_Code"><span class="tocnumber">1</span> <span class="toctext">Wiki Code</span></a>
+<ul>
+<li class="toclevel-2 tocsection-2"><a href="#Caster_With_Spells"><span class="tocnumber">1.1</span> <span class="toctext">Caster With Spells</span></a></li>
+<li class="toclevel-2 tocsection-3"><a href="#Caster_Without_Spells"><span class="tocnumber">1.2</span> <span class="toctext">Caster Without Spells</span></a></li>
+</ul>
+</li>
+<li class="toclevel-1 tocsection-4"><a href="#Example"><span class="tocnumber">2</span> <span class="toctext">Example</span></a></li>
+</ul>
+</div>
+</td></tr>
+</tbody></table>
+<p><i><b>Related topics:</b> <a href="/wiki/Page_Templates.html" title="Page Templates">Page Templates</a>, <a href="/wiki/Weapons.html" title="Weapons">Weapons</a>, <a href="/wiki/Melee_Weapon_Template.html" title="Melee Weapon Template">Melee Weapon Template</a>, <a href="/wiki/Missile_Weapon_Template.html" title="Missile Weapon Template">Missile Weapon Template</a>, <a class="acw-nolink">{{Magic Caster}}</a>, <a class="acw-nolink">{{Intro}}</a></i>
+</p><p>This template is used for individual magic caster pages. Leave blank or delete any items that do not apply.
+</p>
+<ul><li>Items in the Intro (patch, quests, and updated), Special Properties, and Spells should be enclosed in link brackets ( [[ ]] ).</li>
+<li>If the weapon is attuned to a player (only that player can wield), set <b>Player Attuned</b> to <b>True</b>.</li>
+<li>If a weapon has an unusual requirement, enter the full text of the req under <b>Special Req</b>.</li>
+<li>If an item is a <a href="/wiki/Rares.html" class="mw-redirect" title="Rare">Rare</a>, add <b>Rare Number =&#160;??</b> to the <tt><a class="acw-nolink">{{Intro}}</a></tt> template.</li>
+<li>Add categories for any special properties, the page will automatically be categorized as a <a href="/wiki/Category~3AWeapon.html" title="Category:Weapon">Weapon</a> and <a href="/wiki/Category~3ACaster.html" title="Category:Caster">Caster</a>.</li>
+<li>A small number of quest magic casters have a trained or specialized requirement, for these, add <b>Trained Req = &lt;School&gt;</b> or <b>Specialized Req = &lt;School&gt;</b>. For example see <a href="/wiki/Attenuated_Awakener.html" title="Attenuated Awakener">Attenuated Awakener</a>.</li>
+<li>When possible add a screen shot of the stats ID panel on the talk page for future reference.</li></ul>
+<h2><span class="mw-headline" id="Wiki_Code">Wiki Code</span></h2>
+<h3><span class="mw-headline" id="Caster_With_Spells">Caster With Spells</span></h3><p>
+&lt;section begin=MagicCaster /&gt;</p><pre style="width:auto; overflow:auto">{{Intro
+ | Patch Introduced = 
+ |   Related Quests = 
+ |          Updated = 
+}}
+{{Magic Caster
+ |                       Name = 
+ |                 Icon Image =  Icon.png
+ |                 Live Image =  Live.jpg
+ |         Live Image Caption = 
+ | 
+ |                      Value = 
+ |                     Burden = 
+ |                Description = 
+ |         Special Properties = 
+ | 
+ |           Bonus to Defense = 
+ |             Buffed Defense = 
+ |           Bonus to Missile = 
+ |             Bonus to Magic = 
+ |   Bonus to Mana Conversion = 
+ |     Buffed Mana Conversion = 
+ |                    Element = 
+ |        Damage vs. Monsters = 
+ | Buffed Damage vs. Monsters = 
+ |         Damage vs. Players = 
+ |  Buffed Damage vs. Players = 
+ | 
+ |             Player Attuned = 
+ |                  Level Req = 
+ |               Magic School = 
+ |                   Base Req = 
+ |                 Buffed Req = 
+ |                Special Req = 
+ | 
+ |                     Spells = 
+ |            Activation Reqs = 
+ |                 Spellcraft = 
+ |                       Mana = 
+ |                  Mana Cost = 
+ |             Cannot Be Sold = False
+}}
+== Notes ==
+*&#160;??
+== Update History ==
+{{Update History|
+Patch Name
+*&#160;??
+}}
+[[Category:&lt;Special Property&gt;]]
+</pre><p>&lt;section end=MagicCaster /&gt;
+</p><h3><span class="mw-headline" id="Caster_Without_Spells">Caster Without Spells</span></h3><p>
+&lt;section begin=MagicCasterNoSpells /&gt;</p><pre style="width:auto; overflow:auto">{{Intro
+ | Patch Introduced = 
+ |   Related Quests = 
+ |          Updated = 
+}}
+{{Magic Caster
+ |                       Name = 
+ |                 Icon Image =  Icon.png
+ |                 Live Image =  Live.jpg
+ |         Live Image Caption = 
+ | 
+ |                      Value = 
+ |                     Burden = 
+ |                Description = 
+ |         Special Properties = 
+ | 
+ |           Bonus to Defense = 
+ |           Bonus to Missile = 
+ |             Bonus to Magic = 
+ |   Bonus to Mana Conversion = 
+ |                    Element = 
+ |        Damage vs. Monsters = 
+ | Buffed Damage vs. Monsters = 
+ |         Damage vs. Players = 
+ |  Buffed Damage vs. Players = 
+ | 
+ |             Player Attuned = 
+ |                  Level Req = 
+ |               Magic School = 
+ |                   Base Req = 
+ |                 Buffed Req = 
+ |                Special Req = 
+ |             Cannot Be Sold = False
+}}
+== Notes ==
+*&#160;??
+== Update History ==
+{{Update History|
+Patch Name
+*&#160;??
+}}
+[[Category:&lt;Special Property&gt;]]
+</pre><p>&lt;section end=MagicCasterNoSpells /&gt;
+</p><h2><span class="mw-headline" id="Example">Example</span></h2>
+<p>See <a href="/wiki/Red_Rune_Slashing_Silveran_Wand.html" title="Red Rune Slashing Silveran Wand">Red Rune Slashing Silveran Wand</a> for the results of the example code below:
+</p>
+<pre style="width:auto; overflow:auto">{{Intro
+ | Patch Introduced = [[From the Darkest Depths]]
+ |   Related Quests = [[Tracking Grael]], [[Grael's Summoning Chamber]]
+ |          Updated = 
+}}
+{{Magic Caster
+ |                       Name = Red Rune Slashing Silveran Wand
+ |                 Icon Image = Red Rune Slashing Silveran Wand Icon.png
+ |                 Live Image = Red Rune Slashing Silveran Wand Live.jpg
+ |         Live Image Caption = Red Rune Slashing Silveran Wand
+ | 
+ |                      Value = 20,000
+ |                     Burden = 200
+ |                Description = A spellcasting wand crafted by Silveran smiths, once commissioned by Varicci on Ispar for the Royal Armory.
+ |         Special Properties = [[Biting Strike]], [[Resistance Cleaving: Slashing]]
+ | 
+ |           Bonus to Defense = 0
+ |             Buffed Defense = 17
+ |           Bonus to Missile = 
+ |             Bonus to Magic = 2.5
+ |   Bonus to Mana Conversion = 20
+ |     Buffed Mana Conversion = 34
+ |                    Element = Slashing
+ |        Damage vs. Monsters = 10
+ | Buffed Damage vs. Monsters = 17
+ |         Damage vs. Players = 2.5
+ |  Buffed Damage vs. Players = 4.25
+ | 
+ |             Player Attuned = 
+ |                  Level Req = 140
+ |               Magic School = 
+ |                   Base Req = 
+ |                 Buffed Req = 
+ | 
+ |                     Spells = [[Evisceration]], [[Mystic's Blessing]], [[Cragstone's Will]], [[Infected Spirit Caress]], [[Moderate War Magic Aptitude]]
+ |            Activation Reqs = Arcane Lore: 180, War Magic: 350
+ |                 Spellcraft = 450
+ |                       Mana = 8000
+ |                  Mana Cost = 20
+ |             Cannot Be Sold = False
+}}
+==Notes==
+* One of the [[Red Rune Silveran Weapons]].
+* May be traded, quest is once per character. 
+[[Category:Biting Strike]]
+[[Category:Resistance Cleaving]]
+</pre></div><div id="catlinks" class="catlinks" data-mw="interface"><div id="mw-normal-catlinks" class="mw-normal-catlinks"><a class="acw-nolink">Category</a>: <ul><li><a href="/wiki/Category~3APage_Template.html" title="Category:Page Template">Page Template</a></li></ul></div></div><div class="visualClear"></div></div></div>
+		<div class="visualClear"></div>
+	</div>
+	<div id="column-one" >
+		<h2>Navigation menu</h2>
+		<div class="portlet" id="p-logo" role="banner">
+			<a href="/wiki/Home.html" class="mw-wiki-logo"></a>
+		</div>
+		<div id="sidebar">
+		<div role="navigation" class="portlet" id="p-navigation"><h3>Navigation</h3><div class="pBody"><ul><li><a class="acw-nolink">Home</a></li><li><a class="acw-nolink">Quests</a></li><li><a class="acw-nolink">Creatures</a></li><li><a class="acw-nolink">Items</a></li><li><a class="acw-nolink">Locations</a></li><li><a class="acw-nolink">Tailoring</a></li><li><a class="acw-nolink">Patches</a></li><li><a class="acw-nolink">Live Events</a></li><li><a class="acw-nolink">Getting Started</a></li></ul></div></div><div role="search" class="portlet" id="p-search"><h3><label for="searchInput">Search</label></h3><div class="pBody" id="searchBody"><form action="/search.html" id="searchform"><input type="search" name="q" id="searchInput" placeholder="Search page titles" autocomplete="off"> <input type="submit" class="searchButton" value="Go"></form><div id="acw-suggest"></div></div></div>
+		</div>
+		<a href="#sidebar" title="Jump to navigation"
+			class="menu-toggle" id="sidebar-toggle"></a>
+		<a href="#p-personal" title="user tools"
+			class="menu-toggle" id="p-personal-toggle"></a>
+		<a href="#globalWrapper" title="back to top"
+			class="menu-toggle" id="globalWrapper-toggle"></a>
+	</div>
+	<!-- end of the left (by default at least) column -->
+	<div class="visualClear"></div>
+	<div id="footer" role="contentinfo"><ul id="f-list"><li>Archived copy of the Asheron's Call Community Wiki (ACCW, formerly acpedia.org). Text written by the ACCW community and contributors; Asheron's Call is a trademark of its owners. Read-only archive.</li></ul></div>
+</div>
+<script src="/static/search.js" defer></script></body>
+</html>

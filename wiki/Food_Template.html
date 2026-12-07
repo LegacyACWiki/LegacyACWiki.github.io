@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html class="client-nojs" lang="en" dir="ltr">
+<head>
+<meta charset="UTF-8">
+<title>Food Template - Asheron&#x27;s Call Community Wiki</title>
+<meta name="ResourceLoaderDynamicStyles" content="">
+<meta name="format-detection" content="telephone=no">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes, minimum-scale=0.25, maximum-scale=5.0">
+<link rel="stylesheet" href="/static/wiki.css"><link rel="icon" href="/favicon.ico"></head>
+<body class="mediawiki ltr sitedir-ltr ns-0 ns-subject page-Food_Template skin-monobook action-view"><div id="globalWrapper">
+	<div id="column-content">
+		<div id="content" class="mw-body" role="main"><a id="top"></a><h1 id="firstHeading" class="firstHeading mw-first-heading"><span class="mw-page-title-main">Food Template</span></h1><div id="bodyContent" class="mw-body-content"><div id="siteSub">From Asheron&#x27;s Call Community Wiki</div><div id="contentSub"></div><div class="mw-content-ltr mw-parser-output" lang="en" dir="ltr"><table border="0" cellpadding="8" align="right">
+<tbody><tr>
+<td><div id="toc" class="toc" role="navigation" aria-labelledby="mw-toc-heading"><input type="checkbox" role="button" id="toctogglecheckbox" class="toctogglecheckbox" style="display:none" /><div class="toctitle" lang="en" dir="ltr"><h2 id="mw-toc-heading">Contents</h2><span class="toctogglespan"><label class="toctogglelabel" for="toctogglecheckbox"></label></span></div>
+<ul>
+<li class="toclevel-1 tocsection-1"><a href="#Wiki_Code"><span class="tocnumber">1</span> <span class="toctext">Wiki Code</span></a></li>
+<li class="toclevel-1 tocsection-2"><a href="#Examples"><span class="tocnumber">2</span> <span class="toctext">Examples</span></a>
+<ul>
+<li class="toclevel-2 tocsection-3"><a href="#Looted_Food_with_Spells"><span class="tocnumber">2.1</span> <span class="toctext">Looted Food with Spells</span></a></li>
+<li class="toclevel-2 tocsection-4"><a href="#Cooked_Food"><span class="tocnumber">2.2</span> <span class="toctext">Cooked Food</span></a></li>
+<li class="toclevel-2 tocsection-5"><a href="#Food_Sold_by_Shopkeepers"><span class="tocnumber">2.3</span> <span class="toctext">Food Sold by Shopkeepers</span></a></li>
+</ul>
+</li>
+</ul>
+</div>
+</td></tr>
+</tbody></table>
+<p><i><b>Related topics:</b> <a href="/wiki/Page_Templates.html" title="Page Templates">Page Templates</a>, <a href="/wiki/Crafting_Template.html" title="Crafting Template">Crafting Template</a>, <a class="acw-nolink">{{Food}}</a>, <a class="acw-nolink">{{Crafting Recipe}}</a>, <a class="acw-nolink">{{Recipe Table}}</a>, <a class="acw-nolink">{{Intro}}</a></i>
+</p><p>This template can be used for Food, Drinks and other consumables including those that require the Cooking Skill. For Cooking Ingredients which are <i>not</i> consumables, use the <a href="/wiki/Crafting_Template.html" title="Crafting Template">Crafting Template</a>.
+</p>
+<ul><li>Remove the line "Restore" and/or "Description Two" if the food casts spells or otherwise not appropriate</li>
+<li>Remove the notes, sections or category tags which are not appropriate (i.e. if not a creature drop, not sold by vendors, does not require a recipe or is not an ingredient for other recipes)</li></ul>
+<h2><span class="mw-headline" id="Wiki_Code">Wiki Code</span></h2><p>
+&lt;section begin=Food /&gt;</p><pre>{{Intro
+ | Patch Introduced = 
+ |   Related Quests = 
+ |          Updated = 
+}}
+{{Food
+ |               Name = 
+ |         Icon Image =  Icon.png
+ |         Live Image =  Live.jpg
+ | Live Image Caption = 
+ |              Value = 
+ |             Burden = 
+ |        Description = 
+ |    Description Two = Use this item to eat/drink it.
+ | Special Properties = 
+ |           Restores = Restores&#160;?? Health/Stamina/Mana when consumed/eaten/used.
+ |             Spells = 
+ |         Spellcraft = 
+ |               Mana = 
+ |     Cannot Be Sold = True
+}}
+== Notes ==
+{{Sold By|{{PAGENAME}}}}
+{{Related Recipes}}
+{{Item Drops}}
+* Does not stack. / Stack Size:&#160;??
+== Recipe ==
+{{Crafting Recipe
+ |        Cooking Recipe = True
+ |                 Tools = [[Tool]], [[Tool]]
+ |           Ingredients = (Number) [[Ingredient]], (Number) [[Ingredient]]
+ |                Result = (Number) {{PAGENAME}}
+}}
+* '''Steps:'''
+{{Recipe Table
+ | Ingredient 1 = 
+ | Ingredient 2 = 
+ |       Result = 
+}}
+{{Recipe Table
+ | Ingredient 1 = 
+ | Ingredient 2 = 
+ |       Result = {{PAGENAME}}
+}}
+:&lt;font color=green&gt;(Optional:Crafting Message)&lt;br&gt;&lt;/font&gt;
+If appropriate:
+[[Category:Cooking Ingredient]]
+</pre><p>&lt;section end=Food /&gt;
+</p><h2><span class="mw-headline" id="Examples">Examples</span></h2>
+<h3><span class="mw-headline" id="Looted_Food_with_Spells">Looted Food with Spells</span></h3>
+<p>See <a href="/wiki/Pepper_Jack_Cheese.html" title="Pepper Jack Cheese">Pepper Jack Cheese</a> to see the results of the example code below.
+</p>
+<pre>{{Intro
+ | Patch Introduced = [[Dark Majesty]]
+ |   Related Quests = [[Hea Totem Quest]]
+ |          Updated = 
+}}
+{{Food
+ |               Name = Pepper Jack Cheese
+ |         Icon Image = Pepper Jack Cheese Icon.png
+ |         Live Image = Pepper Jack Cheese Live.jpg 
+ | Live Image Caption = Pepper Jack Cheese
+ |              Value = 800
+ |             Burden = 50
+ |        Description = A wheel of spicy cheese, guaranteed to make your lips numb. This wondrous dairy product was a favorite of the Empyrean Talespinner Mistral Tersicor, who was fond of saying, "Cheese makes a gathering."
+ |    Description Two = 
+ | Special Properties = 
+ |           Restores = 
+ |             Spells = [[Cold Protection Self VI]]
+ |         Spellcraft = 50
+ |               Mana = 50
+ |     Cannot Be Sold = False
+}}
+== Notes ==
+* Does not stack.
+* Cannot be made using Cooking skill.
+* Obtained from the [[Hea Raider's Cache]] on [[Marae Lassel]]. 4 are found in the Cache each pull.
+</pre>
+<h3><span class="mw-headline" id="Cooked_Food">Cooked Food</span></h3>
+<p>See <a href="/wiki/Elaborate_Field_Health_Rations.html" title="Elaborate Field Health Rations">Elaborate Field Health Rations</a> to see the results of the example code below.
+</p>
+<pre>{{Intro
+ | Patch Introduced = [[On Bended Knee]]
+ |   Related Quests = 
+ |          Updated = 
+}}
+{{Food
+ |               Name = Elaborate Field Health Rations
+ |         Icon Image = Elaborate Field Health Rations Icon.png
+ |         Live Image =  Live.jpg
+ | Live Image Caption = 
+ |              Value = 0
+ |             Burden = 90
+ |        Description = An elaborate mix of reconstituted meats, nuts, and fruit. It is very filling, and a bit spicy
+ |    Description Two = Use this item to eat it.
+ | Special Properties = 
+ |           Restores = Restores 70 Health when used.
+ |             Spells = 
+ |     Cannot Be Sold = True
+}}
+==Notes==
+{{Sold By|{{PAGENAME}}}}
+* Stack Size: 100
+==Recipe==
+{{Crafting Recipe
+ |        Cooking Recipe = True
+ |                 Tools = [[Cooking Pot]]
+ |           Ingredients = 1 [[Elaborate Dried Rations]], 1 [[Hot Sauce]]
+ |                Result = 25 {{PAGENAME}}
+}}
+:* '''Steps''':
+{{Recipe Table
+ | Ingredient 1 = Hot Sauce
+ | Ingredient 2 = Elaborate Dried Rations
+ |       Result = Elaborate Dried Health Rations
+}}
+{{Recipe Table
+ | Ingredient 1 = Cooking Pot
+ | Ingredient 2 = Elaborate Dried Health Rations
+ |       Result = {{PAGENAME}}
+}}
+</pre>
+<h3><span class="mw-headline" id="Food_Sold_by_Shopkeepers">Food Sold by Shopkeepers</span></h3>
+<p>See <a href="/wiki/Ale.html" title="Ale">Ale</a> to see the results of the example code below.
+</p>
+<pre>{{Intro
+ | Patch Introduced = [[Release]]
+ |   Related Quests = 
+ |          Updated = 
+}}
+{{Food
+ |               Name = Ale
+ |         Icon Image = Ale Icon.png
+ |         Live Image =  Live.jpg
+ | Live Image Caption = 
+ |              Value = 10
+ |             Burden = 50
+ |        Description = 
+ |    Description Two = Use this item to drink it.
+ | Special Properties = 
+ |           Restores = Restores 6 Stamina when consumed.
+ |             Spells = 
+ |         Spellcraft = 
+ |               Mana = 
+ |     Cannot Be Sold = False
+}}
+== Notes ==
+{{Sold By|{{PAGENAME}}}}
+* Stack Size: 100
+</pre></div><div id="catlinks" class="catlinks" data-mw="interface"><div id="mw-normal-catlinks" class="mw-normal-catlinks"><a class="acw-nolink">Category</a>: <ul><li><a href="/wiki/Category~3APage_Template.html" title="Category:Page Template">Page Template</a></li></ul></div></div><div class="visualClear"></div></div></div>
+		<div class="visualClear"></div>
+	</div>
+	<div id="column-one" >
+		<h2>Navigation menu</h2>
+		<div class="portlet" id="p-logo" role="banner">
+			<a href="/wiki/Home.html" class="mw-wiki-logo"></a>
+		</div>
+		<div id="sidebar">
+		<div role="navigation" class="portlet" id="p-navigation"><h3>Navigation</h3><div class="pBody"><ul><li><a class="acw-nolink">Home</a></li><li><a class="acw-nolink">Quests</a></li><li><a class="acw-nolink">Creatures</a></li><li><a class="acw-nolink">Items</a></li><li><a class="acw-nolink">Locations</a></li><li><a class="acw-nolink">Tailoring</a></li><li><a class="acw-nolink">Patches</a></li><li><a class="acw-nolink">Live Events</a></li><li><a class="acw-nolink">Getting Started</a></li></ul></div></div><div role="search" class="portlet" id="p-search"><h3><label for="searchInput">Search</label></h3><div class="pBody" id="searchBody"><form action="/search.html" id="searchform"><input type="search" name="q" id="searchInput" placeholder="Search page titles" autocomplete="off"> <input type="submit" class="searchButton" value="Go"></form><div id="acw-suggest"></div></div></div>
+		</div>
+		<a href="#sidebar" title="Jump to navigation"
+			class="menu-toggle" id="sidebar-toggle"></a>
+		<a href="#p-personal" title="user tools"
+			class="menu-toggle" id="p-personal-toggle"></a>
+		<a href="#globalWrapper" title="back to top"
+			class="menu-toggle" id="globalWrapper-toggle"></a>
+	</div>
+	<!-- end of the left (by default at least) column -->
+	<div class="visualClear"></div>
+	<div id="footer" role="contentinfo"><ul id="f-list"><li>Archived copy of the Asheron's Call Community Wiki (ACCW, formerly acpedia.org). Text written by the ACCW community and contributors; Asheron's Call is a trademark of its owners. Read-only archive.</li></ul></div>
+</div>
+<script src="/static/search.js" defer></script></body>
+</html>

@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html class="client-nojs" lang="en" dir="ltr">
+<head>
+<meta charset="UTF-8">
+<title>Creating Animated GIFs - Asheron&#x27;s Call Community Wiki</title>
+<meta name="ResourceLoaderDynamicStyles" content="">
+<meta name="format-detection" content="telephone=no">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes, minimum-scale=0.25, maximum-scale=5.0">
+<link rel="stylesheet" href="/static/wiki.css"><link rel="icon" href="/favicon.ico"></head>
+<body class="mediawiki ltr sitedir-ltr ns-0 ns-subject page-Creating_Animated_GIFs skin-monobook action-view"><div id="globalWrapper">
+	<div id="column-content">
+		<div id="content" class="mw-body" role="main"><a id="top"></a><h1 id="firstHeading" class="firstHeading mw-first-heading"><span class="mw-page-title-main">Creating Animated GIFs</span></h1><div id="bodyContent" class="mw-body-content"><div id="siteSub">From Asheron&#x27;s Call Community Wiki</div><div id="contentSub"></div><div class="mw-content-ltr mw-parser-output" lang="en" dir="ltr"><p>In general animated gifs should be avoided, however in some special circumstances they can help convey information much more concisely than a static image. Many commercial graphics programs will create animated gifs, however here are step by step directions for creating an animated gif using <a rel="nofollow" class="external text" href="http://www.gimp.org/">GIMP</a>, a freely available open source graphics program.
+</p>
+<ol><li>Create a series of images that will compose your animation, preferably in bmp or png format (jpg images have small artifacts that cause each image to be slightly different from frame to frame, making it much larger than it needs to be when optimizing the gif frames - information that is the same is removed from later frames instead of being duplicated with lossless formats like bmp and png).</li>
+<li>Open the first image with GIMP. If you don't have a Layers panel open, press CTL + L.</li>
+<li>Drag and drop the rest of the images onto the opened image. You should now see a layer for each image in the Layers panel. Drag the layers one by one to order them from last image in the animation at the top, to the first image in the animation at the bottom (all in the Layers panel). (To do this click on a layer, then while holding the left mouse button drag it up or down, and release the mouse click when it's in the desired order.)</li>
+<li>Go back to the panel with the main image and under the menu select Filters, then Animation, then Optimize (for GIF). This examines each layer and removes any pixels that are the same as in the previous image and makes that area transparent (becomes checkered in the Layers Panel).</li>
+<li>Under the menu, select File, then Save As, enter a name for the file.</li>
+<li>Change where it will be saved if desired.</li>
+<li>Click the + button by Select File Type and select GIF and then click Save.</li>
+<li>A dialog will open with details specific to Gifs. Select Save as Animation then click Export.</li>
+<li>Check Loop forever if you want the animation to display over and over, uncheck if you want it to animate once, then stop.</li>
+<li>You can change how fast or slow the animation occurs by altering the Delay between frames (in milliseconds, 1000 = 1 second). Be sure to also check Use delay entered above for all frames.</li>
+<li>Click Save.</li>
+<li>Double check the size of your gif. If it's too large, make the images you start with smaller, use fewer frames, or try to minimize frame differences. For example breathing in game can result in slight differences from frame to frame that appear as speckling of individual pixels in areas that don't look like they should be changing. Clean them up by using the select tool to go around those areas and delete them. (To work on a specific layer, click the eye icons next to all the other layers until just the desired layer has an eye icon next to it. Zooming in can help for detail work (use the drop down menu at the bottom of the image panel).</li>
+<li>Note that some browsers allow users to turn off animations if they find them annoying so be sure that the first image is one that would at least make sense (not blank, etc).</li></ol></div><div id="catlinks" class="catlinks" data-mw="interface"><div id="mw-normal-catlinks" class="mw-normal-catlinks"><a class="acw-nolink">Category</a>: <ul><li><a href="/wiki/Category~3AHelp.html" title="Category:Help">Help</a></li></ul></div></div><div class="visualClear"></div></div></div>
+		<div class="visualClear"></div>
+	</div>
+	<div id="column-one" >
+		<h2>Navigation menu</h2>
+		<div class="portlet" id="p-logo" role="banner">
+			<a href="/wiki/Home.html" class="mw-wiki-logo"></a>
+		</div>
+		<div id="sidebar">
+		<div role="navigation" class="portlet" id="p-navigation"><h3>Navigation</h3><div class="pBody"><ul><li><a class="acw-nolink">Home</a></li><li><a class="acw-nolink">Quests</a></li><li><a class="acw-nolink">Creatures</a></li><li><a class="acw-nolink">Items</a></li><li><a class="acw-nolink">Locations</a></li><li><a class="acw-nolink">Tailoring</a></li><li><a class="acw-nolink">Patches</a></li><li><a class="acw-nolink">Live Events</a></li><li><a class="acw-nolink">Getting Started</a></li></ul></div></div><div role="search" class="portlet" id="p-search"><h3><label for="searchInput">Search</label></h3><div class="pBody" id="searchBody"><form action="/search.html" id="searchform"><input type="search" name="q" id="searchInput" placeholder="Search page titles" autocomplete="off"> <input type="submit" class="searchButton" value="Go"></form><div id="acw-suggest"></div></div></div>
+		</div>
+		<a href="#sidebar" title="Jump to navigation"
+			class="menu-toggle" id="sidebar-toggle"></a>
+		<a href="#p-personal" title="user tools"
+			class="menu-toggle" id="p-personal-toggle"></a>
+		<a href="#globalWrapper" title="back to top"
+			class="menu-toggle" id="globalWrapper-toggle"></a>
+	</div>
+	<!-- end of the left (by default at least) column -->
+	<div class="visualClear"></div>
+	<div id="footer" role="contentinfo"><ul id="f-list"><li>Archived copy of the Asheron's Call Community Wiki (ACCW, formerly acpedia.org). Text written by the ACCW community and contributors; Asheron's Call is a trademark of its owners. Read-only archive.</li></ul></div>
+</div>
+<script src="/static/search.js" defer></script></body>
+</html>

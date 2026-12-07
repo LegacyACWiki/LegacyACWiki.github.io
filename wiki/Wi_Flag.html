@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html class="client-nojs" lang="en" dir="ltr">
+<head>
+<meta charset="UTF-8">
+<title>Wi Flag - Asheron&#x27;s Call Community Wiki</title>
+<meta name="ResourceLoaderDynamicStyles" content="">
+<meta name="format-detection" content="telephone=no">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes, minimum-scale=0.25, maximum-scale=5.0">
+<link rel="stylesheet" href="/static/wiki.css"><link rel="icon" href="/favicon.ico"></head>
+<body class="mediawiki ltr sitedir-ltr ns-0 ns-subject page-Wi_Flag skin-monobook action-view"><div id="globalWrapper">
+	<div id="column-content">
+		<div id="content" class="mw-body" role="main"><a id="top"></a><h1 id="firstHeading" class="firstHeading mw-first-heading"><span class="mw-page-title-main">Wi Flag</span></h1><div id="bodyContent" class="mw-body-content"><div id="siteSub">From Asheron&#x27;s Call Community Wiki</div><div id="contentSub"></div><div class="mw-content-ltr mw-parser-output" lang="en" dir="ltr"><p><b>Taken from a <a href="/wiki/Announcements_-_2002/07_-_Repercussions.html#Letter_to_the_Players" title="Announcements - 2002/07 - Repercussions">Letter to the Players</a>:</b>
+</p><p><i>See <a href="/wiki/Wi_Flag_(Item).html" title="Wi Flag (Item)">Wi Flag (Item)</a> for the stamped <a href="/wiki/Flag.html" title="Flag">Flag</a> item.</i>
+</p><p><i>Original Link (now dead) -</i> <i>No Link Available</i>
+</p>
+<div style="background-color:#000033; border:2px solid #cc9900; width:80%; padding:30px; margin-bottom:20px; margin-left:5%; margin-right:10%">
+<div align="left"><span class="mw-default-size" typeof="mw:File"><a href="/wiki/Microsoft_Zone_Archive.html" title="Click to return to Microsoft Zone Archive"><img alt="Click to return to Microsoft Zone Archive" src="/images/d/d6/Archive_Microsoft_Zone_gamingzone.gif" width="200" height="32" class="mw-file-element" /></a></span></div><br />
+<p><font color="#ffffff"><big><b>Wi Flag</b></big></font><font color="#cc9900">
+</font></p><font color="#cc9900">
+<hr />
+<p><br />
+For those of you who don't know what the Wi Flag means, a little history. From the beginning of AC, some players have complained about unbelievably bad luck. When the swarm of Lugians spawn in the citadel, they will go after certain players--every time. The player's level doesn't seem to matter, nor does the number of other players in the room. What does seem to matter is that this player is cursed with that most unfortunate of distinctions: the Wi Flag.
+</p><p><br />
+For some players, the flag came and went. For others, it was a perpetual nightmare, present in nearly every monster experience. To live a Wi-Flagged life meant to be hunted at every turn. Perhaps other adventurers could know peace in a BSD or a Citadel, but there was no rest nor respite for one under Wi.
+</p><p><br />
+Our developers at Turbine initially answered these complaints by saying that they could find no such bug. Occasionally, a senior Turbine engineer could be found who would admit that perhaps there was something “not quite right” with the system, but they still could not identify a cause, if one even existed. Easy culprits, such as a malfunctioning random-number generator, were eventually dismissed.
+</p><p><br />
+But our search went on. For there were people even at Turbine convinced that the Wi Flag existed, and that they had it in spades.
+</p><p><br />
+And then one day, long after most people had learned to either forget or ignore the Wi Flag, the answer was found. Here in the report from Sandra Powers, AC Live's Lead Engineer, on the nature of the Wi Flag. We warn you in advance that it is a very technical explanation, but we hope it is of some interest to those of you who have long been afflicted with this terrible burden.
+</p><p><br />
+“Many of our players have complained for a long time that their character are `Wi-Flagged'--that is, that creatures attack them a much greater proportion of the time than random chance or distance should dictate. After looking at the code in depth, I believe I have found out why this might happen.
+</p><p><br />
+Generally, a creature chooses whom to attack based on who it was last attacking, who attacked it last, or who caused it damage last. When players first enter the creature's detection radius, however, none of these things are useful yet, so the creature chooses a target randomly, weighted by distance. Players within the creature's detection sphere are weighted by how close they are to the creature -- the closer you are, the more chance you have to be selected to be attacked.
+</p><p><br />
+The actual algorithm for selection looks like this: We roll a random number within a certain range--say between 0 and 1. Each player is given a portion of the range based on how close they are to the creature. The closer you are, the larger a portion you get. The player who owns the portion into which the random number falls is selected to be attacked.
+</p><p><br />
+This algorithm is sound. The problem comes up when we are assigning portions of the range to various players. If we wanted distance from the creature to be proportional to your chance to be selected--that is, if the closer you are the *less* chance you have of being attacked--then we would assign this range by taking your distance from the creature over the total distance--the distances of everybody under consideration added together. But we really want the inverse of this ratio--so that the closer you are, the *more* chance you have of being selected. So we invert this ratio by subtracting it from 1 to assign you the size of your portion.
+</p><p><br />
+An example:
+</p>
+<dl><dd>A is 5 meters from the creature.</dd></dl>
+<dl><dd>B is 2 meters from the creature.</dd></dl>
+<dl><dd>C is 3 meters from the creature.</dd></dl>
+<dl><dd>D is 10 meters from the creature.</dd></dl>
+<dl><dd>Total distance is 20.</dd></dl>
+<dl><dd>The size of A's portion is 1 - 5/20, or 0.75.</dd></dl>
+<dl><dd>The size of B's portion is 1 - 2/20, or 0.90.</dd></dl>
+<dl><dd>The size of C's portion is 1 - 3/20, or 0.85.</dd></dl>
+<dl><dd>The size of D's portion is 1 - 10/20, or 0.50.</dd></dl>
+<dl><dd>So we assign these people these portions of the total range:</dd></dl>
+<dl><dd>A has between 0.00 and 0.75.</dd></dl>
+<dl><dd>B has between 0.75 and 1.65.</dd></dl>
+<dl><dd>C has between 1.65 and 2.50.</dd></dl>
+<dl><dd>D has between 2.50 and 3.00.</dd></dl>
+<p><br />
+Notice, however, that while the original ratios added to 1 (.25 + .1 + .15 + .5 = 1.0) that the inverted ratios -- and thus the total range from which we should have rolled the random number -- no longer add to 1. Instead, they add to 3. (Some algebra will convince you that the assigned portions always add to n-1, where n is the number of people under consideration.) So in order to randomly select some portion of this total range, we should roll a number between 0 and 3.
+</p><p><br />
+But in the existing AC code, we always roll a number between 0 and 1.
+</p><p><br />
+You can easily see in this example that if the random number is always been 0 and 1, only A and B have any chance at all of being selected, and A has the majority of the chance. And the reason that these two have all the chance is simply because they are first in the list, and so were assigned the low parts of the range. Normally--if we had rolled between 0 and 3 in the example--your order in the list should have no effect on how likely you are to be chosen. But because we only rolled between 0 and 1, the earlier you appear in the list, the more skewed your chance of selection is. And as it happens, in AC code, your position in this list is determined by the InstanceID of your character, which is assigned when you create the character and never changed. (Note that the InstanceID is hashed--mutated by the system into another number--to determine position. So it's not a simple relationship like the older the character, the earlier in the list they will be. It is, however, a static relationship--an ID that hashes to an early position will always hash to an early position, although it's exact position will depend on what other ID's are also under consideration.)
+</p><p><br />
+So what does this mean? The way this random targeting algorithm is implemented right now, if you happen to have an InstanceID that hashes to an early position, you will tend to be attacked more than your fair share when the creature is using random targeting, regardless of your distance from the creature. In other words, you are Wi-Flagged.”
+</p><p><br />
+</p>
+We're glad we were finally able to fix this bug. With the July 2002 Event, may you know peace in the fast-spawning dungeon of your choice!</font></div></div><div id="catlinks" class="catlinks" data-mw="interface"><div id="mw-normal-catlinks" class="mw-normal-catlinks"><a class="acw-nolink">Categories</a>: <ul><li><a href="/wiki/Category~3AMicrosoft_Zone_Archive.html" title="Category:Microsoft Zone Archive">Microsoft Zone Archive</a></li><li><a href="/wiki/Category~3ATrivia.html" title="Category:Trivia">Trivia</a></li></ul></div></div><div class="visualClear"></div></div></div>
+		<div class="visualClear"></div>
+	</div>
+	<div id="column-one" >
+		<h2>Navigation menu</h2>
+		<div class="portlet" id="p-logo" role="banner">
+			<a href="/wiki/Home.html" class="mw-wiki-logo"></a>
+		</div>
+		<div id="sidebar">
+		<div role="navigation" class="portlet" id="p-navigation"><h3>Navigation</h3><div class="pBody"><ul><li><a class="acw-nolink">Home</a></li><li><a class="acw-nolink">Quests</a></li><li><a class="acw-nolink">Creatures</a></li><li><a class="acw-nolink">Items</a></li><li><a class="acw-nolink">Locations</a></li><li><a class="acw-nolink">Tailoring</a></li><li><a class="acw-nolink">Patches</a></li><li><a class="acw-nolink">Live Events</a></li><li><a class="acw-nolink">Getting Started</a></li></ul></div></div><div role="search" class="portlet" id="p-search"><h3><label for="searchInput">Search</label></h3><div class="pBody" id="searchBody"><form action="/search.html" id="searchform"><input type="search" name="q" id="searchInput" placeholder="Search page titles" autocomplete="off"> <input type="submit" class="searchButton" value="Go"></form><div id="acw-suggest"></div></div></div>
+		</div>
+		<a href="#sidebar" title="Jump to navigation"
+			class="menu-toggle" id="sidebar-toggle"></a>
+		<a href="#p-personal" title="user tools"
+			class="menu-toggle" id="p-personal-toggle"></a>
+		<a href="#globalWrapper" title="back to top"
+			class="menu-toggle" id="globalWrapper-toggle"></a>
+	</div>
+	<!-- end of the left (by default at least) column -->
+	<div class="visualClear"></div>
+	<div id="footer" role="contentinfo"><ul id="f-list"><li>Archived copy of the Asheron's Call Community Wiki (ACCW, formerly acpedia.org). Text written by the ACCW community and contributors; Asheron's Call is a trademark of its owners. Read-only archive.</li></ul></div>
+</div>
+<script src="/static/search.js" defer></script></body>
+</html>

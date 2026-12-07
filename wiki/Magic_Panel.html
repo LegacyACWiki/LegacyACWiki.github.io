@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html class="client-nojs" lang="en" dir="ltr">
+<head>
+<meta charset="UTF-8">
+<title>Magic Panel - Asheron&#x27;s Call Community Wiki</title>
+<meta name="ResourceLoaderDynamicStyles" content="">
+<meta name="format-detection" content="telephone=no">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes, minimum-scale=0.25, maximum-scale=5.0">
+<link rel="stylesheet" href="/static/wiki.css"><link rel="icon" href="/favicon.ico"></head>
+<body class="mediawiki ltr sitedir-ltr ns-0 ns-subject page-Magic_Panel skin-monobook action-view"><div id="globalWrapper">
+	<div id="column-content">
+		<div id="content" class="mw-body" role="main"><a id="top"></a><h1 id="firstHeading" class="firstHeading mw-first-heading"><span class="mw-page-title-main">Magic Panel</span></h1><div id="bodyContent" class="mw-body-content"><div id="siteSub">From Asheron&#x27;s Call Community Wiki</div><div id="contentSub"></div><div class="mw-content-ltr mw-parser-output" lang="en" dir="ltr"><p><i><b>Related topics:</b> <a href="/wiki/Magic.html" title="Magic">Magic</a>, <a href="/wiki/User_Interface.html" title="User Interface">User Interface</a></i>
+</p>
+<div id="toc" class="toc" role="navigation" aria-labelledby="mw-toc-heading"><input type="checkbox" role="button" id="toctogglecheckbox" class="toctogglecheckbox" style="display:none" /><div class="toctitle" lang="en" dir="ltr"><h2 id="mw-toc-heading">Contents</h2><span class="toctogglespan"><label class="toctogglelabel" for="toctogglecheckbox"></label></span></div>
+<ul>
+<li class="toclevel-1 tocsection-1"><a href="#Spellbook"><span class="tocnumber">1</span> <span class="toctext">Spellbook</span></a></li>
+<li class="toclevel-1 tocsection-2"><a href="#Components"><span class="tocnumber">2</span> <span class="toctext">Components</span></a>
+<ul>
+<li class="toclevel-2 tocsection-3"><a href="#Component_Buyer"><span class="tocnumber">2.1</span> <span class="toctext">Component Buyer</span></a>
+<ul>
+<li class="toclevel-3 tocsection-4"><a href="#Setting_the_Component_Buyer"><span class="tocnumber">2.1.1</span> <span class="toctext">Setting the Component Buyer</span></a></li>
+<li class="toclevel-3 tocsection-5"><a href="#Filling_the_Component_Buyer"><span class="tocnumber">2.1.2</span> <span class="toctext">Filling the Component Buyer</span></a></li>
+<li class="toclevel-3 tocsection-6"><a href="#A_Word_of_Caution"><span class="tocnumber">2.1.3</span> <span class="toctext">A Word of Caution</span></a></li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="toclevel-1 tocsection-7"><a href="#See_also"><span class="tocnumber">3</span> <span class="toctext">See also</span></a></li>
+<li class="toclevel-1 tocsection-8"><a href="#Update_History"><span class="tocnumber">4</span> <span class="toctext">Update History</span></a></li>
+</ul>
+</div>
+<h2><span class="mw-headline" id="Spellbook">Spellbook</span></h2>
+<p>The spellbook panel (F5) list all spells currently known by your character. You can filter the list by magic school and spell level by using the check bubbles at the bottom of the panel.
+</p><p>Right clicking any spell in the list displays more information on it. This includes: magic school, mana requirement, duration, a brief description of the spell, the components required and also the spell formula.
+</p><p>You can add a spell from the book to your currently open spellbar by dragging it or double clicking it. You can also add a spell to your other closed spellbars by dragging it to one of the numbered tabs.
+</p><p>Any spell that you no longer use can be removed from the list by selecting it and pressing delete.
+</p>
+<table>
+<tbody><tr>
+<td><figure class="mw-default-size" typeof="mw:File/Thumb"><a href="/images/4/48/Spellbook_Panel_Live.jpg" class="mw-file-description"><img src="/images/4/48/Spellbook_Panel_Live.jpg" width="300" height="530" class="mw-file-element" /></a><figcaption>Spellbook Panel</figcaption></figure>
+</td></tr></tbody></table>
+<h2><span class="mw-headline" id="Components">Components</span></h2>
+<p>Lists all the components that your character currently has in his/her packs.
+</p>
+<h3><span class="mw-headline" id="Component_Buyer">Component Buyer</span></h3>
+<h4><span class="mw-headline" id="Setting_the_Component_Buyer">Setting the Component Buyer</span></h4>
+<p>On the screen listing a player's spell components, alongside the current number of components the player has, a number will denote the amount of that component the player wishes to purchase. This number can be set from 0 to 999.
+</p>
+<h4><span class="mw-headline" id="Filling_the_Component_Buyer">Filling the Component Buyer</span></h4>
+<p>To utilize their component buyer, players simply need to begin a transaction with an appropriate vendor and use any of the new @fillcomps commands:
+</p>
+<ul><li>@fillcomps -- fills the buy list with all of the desired components.</li>
+<li>@fillcomps &lt;component type&gt; -- fills the buy list with all of the components of the given type.</li>
+<li>@fillcomps &lt;pyreal value&gt; -- fills the buy list with all of the components until the total price of the components exceeds the given value.</li>
+<li>@fillcomps &lt;component type&gt; &lt;pyreal value&gt; -- fills the buy list with all of the components of the given type until the total price of components exceeds the given value.</li></ul>
+<table>
+<tbody><tr>
+<td><figure class="mw-default-size" typeof="mw:File/Thumb"><a href="/images/1/10/Components_Panel_Live.jpg" class="mw-file-description"><img src="/images/1/10/Components_Panel_Live.jpg" width="300" height="440" class="mw-file-element" /></a><figcaption>Components Panel</figcaption></figure>
+</td></tr></tbody></table>
+<h4><span class="mw-headline" id="A_Word_of_Caution">A Word of Caution</span></h4>
+<p>Please note: error messages will be received if the @fillcomps commands are used in the following incorrect ways:
+</p>
+<ul><li>@fillcomps used while a vendor is not open will result in the message: "You need an open vendor."</li>
+<li>The specified amount being reached will result in the message: "Buying aborted; max price reached."</li>
+<li>The vendor not having enough of the given components will result in the message: "There was not enough: &lt;comp name1&gt;, &lt;comp name2&gt; . . ."<i></i></li></ul>
+<h2><span class="mw-headline" id="See_also">See also</span></h2>
+<ul><li><a href="/wiki/Microsoft_Zone_Archive/Asheron&#x27;s_Call_Handbook/Details_of_Component_Buying.html" title="Microsoft Zone Archive/Asheron&#39;s Call Handbook/Details of Component Buying">Microsoft Zone Archive/Asheron's Call Handbook/Details of Component Buying</a></li></ul>
+<h2><span class="mw-headline" id="Update_History">Update History</span></h2>
+<div style="max-height:280px; overflow-y:scroll; overflow-x: auto; border:1px solid #DDD; border-style:solid none; margin-top: none; background-color:#FEFEFE;"><a href="/wiki/Chains_of_Command.html" title="Chains of Command">Chains of Command</a>
+<ul><li>Component buyer feature added.</li></ul>
+<table>
+<tbody><tr>
+<td><figure class="mw-default-size" typeof="mw:File/Thumb"><a href="/images/8/8d/Components_Panel_(Old)_Live.jpg" class="mw-file-description"><img src="/images/thumb/8/8d/Components_Panel_(Old)_Live.jpg/300px-Components_Panel_(Old)_Live.jpg" width="300" height="357" class="mw-file-element" /></a><figcaption>Old components panel</figcaption></figure>
+</td>
+<td><figure class="mw-default-size" typeof="mw:File/Thumb"><a href="/images/1/10/Components_Panel_Live.jpg" class="mw-file-description"><img src="/images/1/10/Components_Panel_Live.jpg" width="300" height="440" class="mw-file-element" /></a><figcaption>New components panel</figcaption></figure>
+</td></tr></tbody></table>
+<p><a href="/wiki/Castling.html" title="Castling">Castling</a>
+</p>
+<ul><li>Panel for creating spells removed along with <a href="/wiki/Magic.html#Historical_Spell_Research" title="Magic">spell research</a>.</li></ul>
+<table>
+<tbody><tr>
+<td><figure class="mw-default-size" typeof="mw:File/Thumb"><a href="/images/8/88/Create_Spell_Panel_Live.jpg" class="mw-file-description"><img src="/images/thumb/8/88/Create_Spell_Panel_Live.jpg/300px-Create_Spell_Panel_Live.jpg" width="300" height="356" class="mw-file-element" /></a><figcaption>The create spell panel</figcaption></figure>
+</td></tr></tbody></table>
+<p><a href="/wiki/Repercussions.html" title="Repercussions">Repercussions</a>
+</p>
+<ul><li>You can now sort spells by magic school and level using the spellbook panel.</li></ul>
+<table>
+<tbody><tr>
+<td><figure class="mw-default-size" typeof="mw:File/Thumb"><a href="/images/3/36/Spellbook_Panel_(Old)_Live.jpg" class="mw-file-description"><img src="/images/thumb/3/36/Spellbook_Panel_(Old)_Live.jpg/300px-Spellbook_Panel_(Old)_Live.jpg" width="300" height="415" class="mw-file-element" /></a><figcaption>Old spellbook panel</figcaption></figure>
+</td>
+<td><figure class="mw-default-size" typeof="mw:File/Thumb"><a href="/images/4/48/Spellbook_Panel_Live.jpg" class="mw-file-description"><img src="/images/4/48/Spellbook_Panel_Live.jpg" width="300" height="530" class="mw-file-element" /></a><figcaption>New spellbook panel</figcaption></figure>
+</td></tr></tbody></table>
+<p><a href="/wiki/Foolish_Ambition.html" title="Foolish Ambition">Foolish Ambition</a>
+</p>
+<ul><li>Button added to spellbook for filtering level VIII spells.</li></ul></div></div><div id="catlinks" class="catlinks" data-mw="interface"><div id="mw-normal-catlinks" class="mw-normal-catlinks"><a class="acw-nolink">Categories</a>: <ul><li><a href="/wiki/Category~3AUser_Interface.html" title="Category:User Interface">User Interface</a></li><li><a href="/wiki/Category~3AMagic.html" title="Category:Magic">Magic</a></li></ul></div></div><div class="visualClear"></div></div></div>
+		<div class="visualClear"></div>
+	</div>
+	<div id="column-one" >
+		<h2>Navigation menu</h2>
+		<div class="portlet" id="p-logo" role="banner">
+			<a href="/wiki/Home.html" class="mw-wiki-logo"></a>
+		</div>
+		<div id="sidebar">
+		<div role="navigation" class="portlet" id="p-navigation"><h3>Navigation</h3><div class="pBody"><ul><li><a class="acw-nolink">Home</a></li><li><a class="acw-nolink">Quests</a></li><li><a class="acw-nolink">Creatures</a></li><li><a class="acw-nolink">Items</a></li><li><a class="acw-nolink">Locations</a></li><li><a class="acw-nolink">Tailoring</a></li><li><a class="acw-nolink">Patches</a></li><li><a class="acw-nolink">Live Events</a></li><li><a class="acw-nolink">Getting Started</a></li></ul></div></div><div role="search" class="portlet" id="p-search"><h3><label for="searchInput">Search</label></h3><div class="pBody" id="searchBody"><form action="/search.html" id="searchform"><input type="search" name="q" id="searchInput" placeholder="Search page titles" autocomplete="off"> <input type="submit" class="searchButton" value="Go"></form><div id="acw-suggest"></div></div></div>
+		</div>
+		<a href="#sidebar" title="Jump to navigation"
+			class="menu-toggle" id="sidebar-toggle"></a>
+		<a href="#p-personal" title="user tools"
+			class="menu-toggle" id="p-personal-toggle"></a>
+		<a href="#globalWrapper" title="back to top"
+			class="menu-toggle" id="globalWrapper-toggle"></a>
+	</div>
+	<!-- end of the left (by default at least) column -->
+	<div class="visualClear"></div>
+	<div id="footer" role="contentinfo"><ul id="f-list"><li>Archived copy of the Asheron's Call Community Wiki (ACCW, formerly acpedia.org). Text written by the ACCW community and contributors; Asheron's Call is a trademark of its owners. Read-only archive.</li></ul></div>
+</div>
+<script src="/static/search.js" defer></script></body>
+</html>

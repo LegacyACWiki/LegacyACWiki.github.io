@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html class="client-nojs" lang="en" dir="ltr">
+<head>
+<meta charset="UTF-8">
+<title>Skill Check - Asheron&#x27;s Call Community Wiki</title>
+<meta name="ResourceLoaderDynamicStyles" content="">
+<meta name="format-detection" content="telephone=no">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes, minimum-scale=0.25, maximum-scale=5.0">
+<link rel="stylesheet" href="/static/wiki.css"><link rel="icon" href="/favicon.ico"></head>
+<body class="mediawiki ltr sitedir-ltr ns-0 ns-subject page-Skill_Check skin-monobook action-view"><div id="globalWrapper">
+	<div id="column-content">
+		<div id="content" class="mw-body" role="main"><a id="top"></a><h1 id="firstHeading" class="firstHeading mw-first-heading"><span class="mw-page-title-main">Skill Check</span></h1><div id="bodyContent" class="mw-body-content"><div id="siteSub">From Asheron&#x27;s Call Community Wiki</div><div id="contentSub"></div><div class="mw-content-ltr mw-parser-output" lang="en" dir="ltr"><p>Success = 1 - 1 / (1 + exp(0.03 * (Attack - Defense))
+</p><p>where "exp" returns e raised to the power of the number that follows, the constant e equals 2.71828182845904, the base of the natural logarithm. EXP is a standard function for both Microsoft Excel and LibreOffice.
+</p><p>From <a rel="nofollow" class="external free" href="http://www.calloffate.com/forum/forum_posts.asp?TID=191&amp;PID=29738">http://www.calloffate.com/forum/forum_posts.asp?TID=191&amp;PID=29738</a>&#160;:
+</p><p>Answer: srand - Casting spells uses a slightly different skill check curve than that used for all other skill checks. It has the same midpoint, but is steeper through the middle. So once you are over the 50/50 point, your casting gets reliable much faster than with a normal skill check curve. But conversely, under the 50/50 point your casting is much less reliable than with the normal skill check curve. I just found this out tonight, myself.
+</p>
+<h2><span class="mw-headline" id="Example">Example</span></h2>
+<p>Using this formula for a skill check of 500 generates the following chances of success:
+</p>
+<table>
+<tbody><tr>
+<td>
+<table class="wikitable">
+<tbody><tr>
+<th>Skill</th>
+<th>Success
+</th></tr>
+<tr>
+<td>300</td>
+<td>0.2%
+</td></tr>
+<tr>
+<td>310</td>
+<td>0.3%
+</td></tr>
+<tr>
+<td>320</td>
+<td>0.4%
+</td></tr>
+<tr>
+<td>330</td>
+<td>0.6%
+</td></tr>
+<tr>
+<td>340</td>
+<td>0.8%
+</td></tr>
+<tr>
+<td>350</td>
+<td>1.1%
+</td></tr>
+<tr>
+<td>360</td>
+<td>1.5%
+</td></tr>
+<tr>
+<td>370</td>
+<td>2.0%
+</td></tr>
+<tr>
+<td>380</td>
+<td>2.7%
+</td></tr>
+<tr>
+<td>390</td>
+<td>3.6%
+</td></tr>
+</tbody></table>
+</td>
+<td>
+<table class="wikitable">
+<tbody><tr>
+<th>Skill</th>
+<th>Success
+</th></tr>
+<tr>
+<td>400</td>
+<td>4.7%
+</td></tr>
+<tr>
+<td>410</td>
+<td>6.3%
+</td></tr>
+<tr>
+<td>420</td>
+<td>8.3%
+</td></tr>
+<tr>
+<td>430</td>
+<td>10.9%
+</td></tr>
+<tr>
+<td>440</td>
+<td>14.2%
+</td></tr>
+<tr>
+<td>450</td>
+<td>18.2%
+</td></tr>
+<tr>
+<td>460</td>
+<td>23.1%
+</td></tr>
+<tr>
+<td>470</td>
+<td>28.9%
+</td></tr>
+<tr>
+<td>480</td>
+<td>35.4%
+</td></tr>
+<tr>
+<td>490</td>
+<td>42.6%
+</td></tr>
+</tbody></table>
+</td>
+<td>
+<table class="wikitable">
+<tbody><tr>
+<th>Skill</th>
+<th>Success
+</th></tr>
+<tr>
+<td>500</td>
+<td>50.0%
+</td>
+</tr></tbody><caption>
+</caption>
+<tbody><tr><td>510</td>
+<td>57.4%
+</td>
+</tr></tbody><caption>
+</caption>
+<tbody><tr><td>520</td>
+<td>64.6%
+</td>
+</tr></tbody><caption>
+</caption>
+<tbody><tr><td>530</td>
+<td>71.1%
+</td>
+</tr></tbody><caption>
+</caption>
+<tbody><tr><td>540</td>
+<td>76.9%
+</td>
+</tr></tbody><caption>
+</caption>
+<tbody><tr><td>550</td>
+<td>81.8%
+</td>
+</tr></tbody><caption>
+</caption>
+<tbody><tr><td>560</td>
+<td>85.8%
+</td>
+</tr></tbody><caption>
+</caption>
+<tbody><tr><td>570</td>
+<td>89.1%
+</td>
+</tr></tbody><caption>
+</caption>
+<tbody><tr><td>580</td>
+<td>91.7%
+</td>
+</tr></tbody><caption>
+</caption>
+<tbody><tr><td>590</td>
+<td>93.7%
+</td>
+</tr></tbody><caption>
+</caption></table>
+</td>
+<td>
+<table class="wikitable">
+<caption>
+</caption>
+<tbody><tr>
+<th>Skill</th>
+<th>Success
+</th>
+</tr></tbody><caption>
+</caption>
+<tbody><tr><td>600</td>
+<td>95.3%
+</td>
+</tr></tbody><caption>
+</caption>
+<tbody><tr><td>610</td>
+<td>96.4%
+</td>
+</tr></tbody><caption>
+</caption>
+<tbody><tr><td>620</td>
+<td>97.3%
+</td>
+</tr></tbody><caption>
+</caption>
+<tbody><tr><td>630</td>
+<td>98.0%
+</td>
+</tr></tbody><caption>
+</caption>
+<tbody><tr><td>640</td>
+<td>98.5%
+</td>
+</tr></tbody><caption>
+</caption>
+<tbody><tr><td>650</td>
+<td>98.9%
+</td>
+</tr></tbody><caption>
+</caption>
+<tbody><tr><td>660</td>
+<td>99.2%
+</td>
+</tr></tbody><caption>
+</caption>
+<tbody><tr><td>670</td>
+<td>99.4%
+</td>
+</tr></tbody><caption>
+</caption>
+<tbody><tr><td>680</td>
+<td>99.6%
+</td>
+</tr></tbody><caption>
+</caption>
+<tbody><tr><td>690</td>
+<td>99.7%
+</td></tr>
+</tbody></table>
+</td></tr></tbody></table>
+<p><br />
+You can easily generate success %s for any specific skill level using a spreadsheet by putting the skill level into cell A1, the difficulty in cell A2, and inserting the following formula into cell A3:
+</p>
+<pre>=1 - 1 / (1 + EXP(0.03 * (A1 - A2)))
+</pre></div><div id="catlinks" class="catlinks" data-mw="interface"><div id="mw-normal-catlinks" class="mw-normal-catlinks"><a class="acw-nolink">Category</a>: <ul><li><a href="/wiki/Category~3AGame_Mechanic.html" title="Category:Game Mechanic">Game Mechanic</a></li></ul></div></div><div class="visualClear"></div></div></div>
+		<div class="visualClear"></div>
+	</div>
+	<div id="column-one" >
+		<h2>Navigation menu</h2>
+		<div class="portlet" id="p-logo" role="banner">
+			<a href="/wiki/Home.html" class="mw-wiki-logo"></a>
+		</div>
+		<div id="sidebar">
+		<div role="navigation" class="portlet" id="p-navigation"><h3>Navigation</h3><div class="pBody"><ul><li><a class="acw-nolink">Home</a></li><li><a class="acw-nolink">Quests</a></li><li><a class="acw-nolink">Creatures</a></li><li><a class="acw-nolink">Items</a></li><li><a class="acw-nolink">Locations</a></li><li><a class="acw-nolink">Tailoring</a></li><li><a class="acw-nolink">Patches</a></li><li><a class="acw-nolink">Live Events</a></li><li><a class="acw-nolink">Getting Started</a></li></ul></div></div><div role="search" class="portlet" id="p-search"><h3><label for="searchInput">Search</label></h3><div class="pBody" id="searchBody"><form action="/search.html" id="searchform"><input type="search" name="q" id="searchInput" placeholder="Search page titles" autocomplete="off"> <input type="submit" class="searchButton" value="Go"></form><div id="acw-suggest"></div></div></div>
+		</div>
+		<a href="#sidebar" title="Jump to navigation"
+			class="menu-toggle" id="sidebar-toggle"></a>
+		<a href="#p-personal" title="user tools"
+			class="menu-toggle" id="p-personal-toggle"></a>
+		<a href="#globalWrapper" title="back to top"
+			class="menu-toggle" id="globalWrapper-toggle"></a>
+	</div>
+	<!-- end of the left (by default at least) column -->
+	<div class="visualClear"></div>
+	<div id="footer" role="contentinfo"><ul id="f-list"><li>Archived copy of the Asheron's Call Community Wiki (ACCW, formerly acpedia.org). Text written by the ACCW community and contributors; Asheron's Call is a trademark of its owners. Read-only archive.</li></ul></div>
+</div>
+<script src="/static/search.js" defer></script></body>
+</html>

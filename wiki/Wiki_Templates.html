@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html class="client-nojs" lang="en" dir="ltr">
+<head>
+<meta charset="UTF-8">
+<title>Wiki Templates - Asheron&#x27;s Call Community Wiki</title>
+<meta name="ResourceLoaderDynamicStyles" content="">
+<meta name="format-detection" content="telephone=no">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes, minimum-scale=0.25, maximum-scale=5.0">
+<link rel="stylesheet" href="/static/wiki.css"><link rel="icon" href="/favicon.ico"></head>
+<body class="mediawiki ltr sitedir-ltr ns-0 ns-subject page-Wiki_Templates skin-monobook action-view"><div id="globalWrapper">
+	<div id="column-content">
+		<div id="content" class="mw-body" role="main"><a id="top"></a><h1 id="firstHeading" class="firstHeading mw-first-heading"><span class="mw-page-title-main">Wiki Templates</span></h1><div id="bodyContent" class="mw-body-content"><div id="siteSub">From Asheron&#x27;s Call Community Wiki</div><div id="contentSub"></div><div class="mw-content-ltr mw-parser-output" lang="en" dir="ltr"><table border="0" cellpadding="8" align="right">
+<tbody><tr>
+<td><div id="toc" class="toc" role="navigation" aria-labelledby="mw-toc-heading"><input type="checkbox" role="button" id="toctogglecheckbox" class="toctogglecheckbox" style="display:none" /><div class="toctitle" lang="en" dir="ltr"><h2 id="mw-toc-heading">Contents</h2><span class="toctogglespan"><label class="toctogglelabel" for="toctogglecheckbox"></label></span></div>
+<ul>
+<li class="toclevel-1 tocsection-1"><a href="#List_of_Templates"><span class="tocnumber">1</span> <span class="toctext">List of Templates</span></a>
+<ul>
+<li class="toclevel-2 tocsection-2"><a href="#Maps"><span class="tocnumber">1.1</span> <span class="toctext">Maps</span></a></li>
+<li class="toclevel-2 tocsection-3"><a href="#Table_of_Contents"><span class="tocnumber">1.2</span> <span class="toctext">Table of Contents</span></a></li>
+<li class="toclevel-2 tocsection-4"><a href="#Navigation"><span class="tocnumber">1.3</span> <span class="toctext">Navigation</span></a></li>
+<li class="toclevel-2 tocsection-5"><a href="#Quotations"><span class="tocnumber">1.4</span> <span class="toctext">Quotations</span></a></li>
+<li class="toclevel-2 tocsection-6"><a href="#Archive_of_Internet_Article"><span class="tocnumber">1.5</span> <span class="toctext">Archive of Internet Article</span></a></li>
+<li class="toclevel-2 tocsection-7"><a href="#Elements"><span class="tocnumber">1.6</span> <span class="toctext">Elements</span></a></li>
+<li class="toclevel-2 tocsection-8"><a href="#Page_Template_Related"><span class="tocnumber">1.7</span> <span class="toctext">Page Template Related</span></a></li>
+<li class="toclevel-2 tocsection-9"><a href="#Lore_Templates"><span class="tocnumber">1.8</span> <span class="toctext">Lore Templates</span></a></li>
+<li class="toclevel-2 tocsection-10"><a href="#Functions"><span class="tocnumber">1.9</span> <span class="toctext">Functions</span></a></li>
+<li class="toclevel-2 tocsection-11"><a href="#Image_License"><span class="tocnumber">1.10</span> <span class="toctext">Image License</span></a></li>
+</ul>
+</li>
+<li class="toclevel-1 tocsection-12"><a href="#Parameters"><span class="tocnumber">2</span> <span class="toctext">Parameters</span></a>
+<ul>
+<li class="toclevel-2 tocsection-13"><a href="#Named_Variables"><span class="tocnumber">2.1</span> <span class="toctext">Named Variables</span></a></li>
+<li class="toclevel-2 tocsection-14"><a href="#Whitespace"><span class="tocnumber">2.2</span> <span class="toctext">Whitespace</span></a>
+<ul>
+<li class="toclevel-3 tocsection-15"><a href="#Strip/Trim"><span class="tocnumber">2.2.1</span> <span class="toctext">Strip/Trim</span></a></li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="toclevel-1 tocsection-16"><a href="#Advanced_Template_Syntax"><span class="tocnumber">3</span> <span class="toctext">Advanced Template Syntax</span></a>
+<ul>
+<li class="toclevel-2 tocsection-17"><a href="#Syntax"><span class="tocnumber">3.1</span> <span class="toctext">Syntax</span></a></li>
+<li class="toclevel-2 tocsection-18"><a href="#Parser_and_Variable_Functions"><span class="tocnumber">3.2</span> <span class="toctext">Parser and Variable Functions</span></a></li>
+</ul>
+</li>
+<li class="toclevel-1 tocsection-19"><a href="#Request_a_Template"><span class="tocnumber">4</span> <span class="toctext">Request a Template</span></a></li>
+</ul>
+</div>
+</td></tr>
+</tbody></table>
+<p><i><b>Related topics:</b> <a href="/wiki/Page_Templates.html" title="Page Templates">Page Templates</a>, <a href="/wiki/Wiki_Markup_Reference.html" title="Wiki Markup Reference">Wiki Markup Reference</a></i>
+</p><p>List of wiki templates that are used in formatting areas/items that recur frequently across different pages. Their purpose is two-fold, to make using advanced formatting simpler and to allow formatting changes in the future with a single edit (so you don't have to go back and reedit all the pages that use the template). Templates are not only convenient, but they can also "force" a useful uniformity. Some templates are simple and do not require any parameters but most do. If you're new to the term parameter or argument passing in general, a more <a class="mw-selflink-fragment" href="#Parameters">complete description</a> is given below.
+</p><p><br />
+Unlike the templates listed here, <a href="/wiki/Page_Templates.html" title="Page Templates">Page Templates</a> are copies of the basic wiki markup code for an entire page and include large areas where unique information is inserted (for example the walkthough on a quest guide). The templates listed here are self-contained, small, and only the specified parameters can be used. Page templates usually contain one or more wiki templates within them, but it is rare for a wiki template to be sufficient to cover the content of an entire page. An analogy would be page templates are like the blue prints of a house, wiki templates are like the lumber and materials, and unique content is like the furniture and people. Also an important technical difference is content using a wiki template looks up the template each time the page is accessed and will reflect the most current version of the template. This is not true for page templates, the content pages do not change if the page template is changed and must be updated manually.
+</p><p><br />
+Note: Wikipedia and many other wikis use lower case or first letter upper case (e.g., "Wiki templates" or "wiki templates") in naming articles, templates, images, etc. However due to the specialized nature of ACC Wiki wherein it holds only content related to Asheron's Call, <a rel="nofollow" class="external text" href="http://en.wikipedia.org/wiki/Title_case#Headings_and_publication_titles">title case</a> is the default for naming because that is what is used in game.
+</p>
+<h2><span class="mw-headline" id="List_of_Templates">List of Templates</span></h2>
+<p><i>More information for each template can be found by clicking on the template name.</i>
+</p>
+<h3><span class="mw-headline" id="Maps">Maps</span></h3>
+<ul><li><tt><a class="acw-nolink">{{Spawn Map}}</a></tt> - Formats preexisting map of spawn locations. See <a href="/wiki/Spawn_Map.html" title="Spawn Map">Spawn Map</a> for additional information.</li>
+<li><tt><a class="acw-nolink">{{Map Point}}</a></tt> - Displays a location on a small map of Dereth given specific coordinates, up to 4 points can be displayed on the same map.</li>
+<li><tt><a class="acw-nolink">{{Map Point Plus}}</a></tt> - Displays locations on a large map of Dereth given specific coordinates. The markers on the map can be individually customized for each point, including a popup description which will link to the article of the same name.</li>
+<li><tt><a class="acw-nolink">{{Scrolling Map}}</a></tt> - Adds horizontal and vertical scroll bars to an oversize image and displays it within a box that scales to the page to the size specified.</li></ul>
+<h3><span class="mw-headline" id="Table_of_Contents">Table of Contents</span></h3>
+<ul><li><tt><a class="acw-nolink">{{LeftToC}}</a></tt> - Table of contents appears on left side with text wrapping along the right.</li>
+<li><tt><a class="acw-nolink">{{RightToC}}</a></tt> - Table of contents appears on right side with text wrapping along the left.</li>
+<li><tt><a class="acw-nolink">{{Quest Links}}</a></tt> - Placed in quest summary header provides ToC like links to the major sections of a quest writeup.</li>
+<li><tt><a class="acw-nolink">{{Exemplar ToC}}</a></tt> - Floats an exemplar image and Table of Contents on the right (text will wrap on the left).</li></ul>
+<h3><span class="mw-headline" id="Navigation">Navigation</span></h3>
+<ul><li><tt><a class="acw-nolink">{{Aerbax's Prodigal Quest Links}}</a></tt> - Links for the Aerbax prodigal quest line.</li>
+<li><tt><a class="acw-nolink">{{Announcements Navigation Links}}</a></tt> - Group of links that navigate to next, previous, and all announcements.</li>
+<li><tt><a class="acw-nolink">{{Archive Box}}</a></tt> - Compact box of links to pages of archived material.</li>
+<li><tt><a class="acw-nolink">{{Armor Links}}</a></tt> - Navigation bar of links to each type of armor.</li>
+<li><tt><a class="acw-nolink">{{Currency Links}}</a></tt> - Navigation bar of links to each type of currency.</li>
+<li><tt><a class="acw-nolink">{{Consumable Links}}</a></tt> - Navigation bar of links to each type of consumable.</li>
+<li><tt><a class="acw-nolink">{{Contract Links}}</a></tt> - Links for viewing contracts by their recommended level categories.</li>
+<li><tt><a class="acw-nolink">{{Dungeon Map Links}}</a></tt> - Formats links to the dungeon page, a wiki map, an acmaps.com map, and another website's map for a dungeon.</li>
+<li><tt><a class="acw-nolink">{{Elemental Links}}</a></tt> - Link table to the various elemental pages.</li>
+<li><tt><a class="acw-nolink">{{Exploration Society Links}}</a></tt> - Navigation bar for Exploration Society quests.</li>
+<li><tt><a class="acw-nolink">{{Gameplay Links}}</a></tt> - Links to articles relating to gameplay.</li>
+<li><tt><a class="acw-nolink">{{Getting Started Links}}</a></tt> - Links to articles relating to Asheron's Call basics such as character creation and the user interface.</li>
+<li><tt><a class="acw-nolink">{{Live Event Navigation Links}}</a></tt> - Table of links for navigating between live events.</li>
+<li><tt><a class="acw-nolink">{{Patch Announcements Links}}</a></tt> - Formats links to current, original, and archived pages.</li>
+<li><tt><a class="acw-nolink">{{Patch Navigation Links}}</a></tt> - Group of links that navigates to next, previous, and all patches.</li>
+<li><tt><a class="acw-nolink">{{Player Character Links}}</a></tt> - Links to articles relating to character advancement.</li>
+<li><tt><a class="acw-nolink">{{Quest Pages Links}}</a></tt> - Navigation bar of links to quest directory pages.</li>
+<li><tt><a class="acw-nolink">{{Rares Links}}</a></tt> - Navigation bar of links to Rares pages.</li>
+<li><tt><a class="acw-nolink">{{Related}}</a></tt> - List of related topics. For one to twenty links.</li>
+<li><tt><a class="acw-nolink">{{Skills}}</a></tt> - Table listing of skills by category.</li>
+<li><tt><a class="acw-nolink">{{Trophies Creature Links}}</a></tt> - Navigation bar of links to the individual creature type pages.</li>
+<li><tt><a class="acw-nolink">{{Weapon Links}}</a></tt> - Navigation bar of links to each type of weapon.</li>
+<li><tt><a class="acw-nolink">{{World Links}}</a></tt> - Links to articles relating to elements of the game world.</li></ul>
+<h3><span class="mw-headline" id="Quotations">Quotations</span></h3>
+<ul><li><tt><a class="acw-nolink">{{Turbine Developer}}</a></tt> - Quote block for a Turbine Developer comment.</li></ul>
+<h3><span class="mw-headline" id="Archive_of_Internet_Article">Archive of Internet Article</span></h3>
+<p>See <a href="/wiki/Archive_of_Internet_Article_Template.html" title="Archive of Internet Article Template">Archive of Internet Article Template</a> for an examples.
+</p>
+<ul><li><tt><a class="acw-nolink">{{Turbine 2013}}</a></tt> - Archived internet articles from Turbine's website following the redesign in February 2013 (asheronscall.com)</li>
+<li><tt><a class="acw-nolink">{{Turbine 2008}}</a></tt> - Archived internet articles from Turbine's website between the redesigns in August 2008 and February 2013 (ac.turbine.com)</li>
+<li><tt><a class="acw-nolink">{{Turbine 2005}}</a></tt> - Archived internet articles from Turbine's website between the redesigns in July 2005 and August 2008 (ac.turbine.com).</li>
+<li><tt><a class="acw-nolink">{{Turbine Games}}</a></tt> - Archived internet articles from Turbine's new website between 2003 and the redesign in July 2005  (ac.turbinegames.com).</li>
+<li><tt><a class="acw-nolink">{{Microsoft Games Insider}}</a></tt> - Archived internet articles from Microsoft Games (microsoftgamesinsider.com).</li>
+<li><tt><a class="acw-nolink">{{Microsoft Games}}</a></tt> - Archived internet articles from Microsoft Games (microsoft.com/games/zone/asheronscall/).</li>
+<li><tt><a class="acw-nolink">{{Microsoft Zone}}</a></tt> - Archived internet articles from the Microsoft Zone (zone.com/asheronscall/).</li>
+<li><tt><a class="acw-nolink">{{Zogblaster}}</a></tt> - Archived internet articles from Turbine's pre-release pages before Nov 1999 (zogblaster.com/tweb/asherons-call/).</li></ul>
+<h3><span class="mw-headline" id="Elements">Elements</span></h3>
+<p>Rudimentary components used within many other templates/types of pages.
+</p>
+<ul><li><tt><a class="acw-nolink">{{!}}</a></tt> - Alias for a pipe ( | ) when used within a parameter list for a wiki template.</li>
+<li><tt><a class="acw-nolink">{{!-}}</a></tt> - Alias for a pipedash ( |- ) when used within a parameter list for a wiki template.</li>
+<li><tt><a class="acw-nolink">{{=}}</a></tt> - Alias for an equals sign ( = ).</li>
+<li><tt><a class="acw-nolink">{{Icon}}</a></tt> - Displays Icon, enforces <a href="/wiki/Naming_Conventions.html" title="Naming Conventions">Naming Conventions</a>, sets the Icon popup caption to the item name rather than the full image file name, and links the icon itself to the item rather than the icon's image page.</li>
+<li><tt><a class="acw-nolink">{{Icon Bullet}}</a></tt> - A bulleted list item showing an icon and a text link to the item. Enforces <a href="/wiki/Naming_Conventions.html" title="Naming Conventions">Naming Conventions</a>, sets the Icon popup caption to the item name rather than the full image file name, and links the icon itself to the item rather than the icon's image page..</li>
+<li><tt><a class="acw-nolink">{{Locations}}</a></tt> - Creates a whatlinkshere link for creatures and items, for use in the Notes section.</li>
+<li><tt><a class="acw-nolink">{{nobr}}</a></tt> - Format a block of text/images so that they will not line break, useful in tables also.</li>
+<li><tt><a class="acw-nolink">{{Notes}}</a></tt> - Superscript links for up to 10 other pages or web addresses. Used at the end of a sentence to refer to supporting materials. <a href="/wiki/How_To_Make_Footnotes.html" title="How To Make Footnotes">Footnotes</a> are a more robust solution.</li>
+<li><tt><a class="acw-nolink">{{Post}}</a></tt> - Formatting for an individual post with indenting, can be used on talk pages or the <a href="/wiki/Forum.html" title="Forum">Forum</a>.</li>
+<li><tt><a class="acw-nolink">{{Sold By}}</a></tt> - Creates a whatlinkshere link for items that are sold by one or more vendors, for use in the Notes section (use even when a single vendor since it will automatically update if more vendors are added in the future).</li>
+<li><tt><a class="acw-nolink">{{Strip}}</a></tt> - Remove (trim) leading and trailing white space from a variable.</li>
+<li><tt><a class="acw-nolink">{{tl}}</a></tt> - Links to a wiki template showing the name surrounded by curly braces, for use on instructional/help pages.</li>
+<li><tt><a class="acw-nolink">{{mtl}}</a></tt> - Nonlink for a wiki template showing the name surrounded by curly braces (used as a parameter that will be turned into a link, such as for <tt><a class="acw-nolink">{{Related}}</a></tt>.</li></ul>
+<h3><span class="mw-headline" id="Page_Template_Related">Page Template Related</span></h3>
+<p>Templates that are designed for use on specific <a href="/wiki/Page_Templates.html" title="Page Templates">Page Templates</a>.
+</p>
+<ul><li><tt><a class="acw-nolink">{{Ammunition}}</a></tt> - Recipe &amp; Stats panel for arrows, quarrels, darts and other thrown weapons.</li>
+<li><tt><a class="acw-nolink">{{Armor}}</a></tt> - Stats panel and live shot for armor (includes clothing, robes, and shields) as part of the <a href="/wiki/Armor_Template.html" title="Armor Template">Armor Template</a>.</li>
+<li><tt><a class="acw-nolink">{{Calculate PXP}}</a></tt> - Widget to calculate xp&#160;% of a given level.</li>
+<li><tt><a class="acw-nolink">{{Crafter Item}}</a></tt> - Row within a Crafter Table, part of the <a href="/wiki/Shopkeeper_NPC_Template.html" title="Shopkeeper NPC Template">Shopkeeper NPC Template</a>.</li>
+<li><tt><a class="acw-nolink">{{Crafter Table}}</a></tt> - Table of items accepted for xp or items by a Crafter, part of the <a href="/wiki/Shopkeeper_NPC_Template.html" title="Shopkeeper NPC Template">Shopkeeper NPC Template</a>.</li>
+<li><tt><a class="acw-nolink">{{Crafting Recipe}}</a></tt> - Creates a recipe for crafting. Part of the <a href="/wiki/Crafting_Template.html" title="Crafting Template">Crafting Template</a></li>
+<li><tt><a class="acw-nolink">{{Creature}}</a></tt> - Table for individual creature stats. This is a component template and requires additional material for a complete page (<a href="/wiki/Creature_Template.html" title="Creature Template">Creature Template</a>).</li>
+<li><tt><a class="acw-nolink">{{Creature Class}}</a></tt> - Icon image and link to a creature class.</li>
+<li><tt><a class="acw-nolink">{{Dungeon Maps}}</a></tt> - Row within a Dungeon Table, part of the <a href="/wiki/Quest_Guide_Template.html" title="Quest Guide Template">Quest Guide Template</a>.</li>
+<li><tt><a class="acw-nolink">{{Dungeon Summary}}</a></tt> - Summary table and live shot as part of the <a href="/wiki/Dungeon_Template.html" class="mw-redirect" title="Individual Dungeon Template">Individual Dungeon Template</a>.</li>
+<li><tt><a class="acw-nolink">{{Dungeon Table}}</a></tt> - Table of quest related dungeons and any available maps, part of the <a href="/wiki/Quest_Guide_Template.html" title="Quest Guide Template">Quest Guide Template</a>.</li>
+<li><tt><a class="acw-nolink">{{Dyed Variations}}</a></tt> - Template to construct a table to present different dyed variations of armor and clothing.</li>
+<li><tt><a class="acw-nolink">{{Food}}</a></tt> - Stats panel, with optional recipe option, for Food &amp; Drinks.</li>
+<li><tt><a class="acw-nolink">{{Gem}}</a></tt> - Stats panel and live image as part of the <a href="/wiki/Gem_Template.html" title="Gem Template">Gem Template</a>.</li>
+<li><tt><a class="acw-nolink">{{Healing Kit}}</a></tt> - Stats panel and live shot as part of the <a href="/wiki/Healing_Kit_Template.html" title="Healing Kit Template">Healing Kit Template</a>.</li>
+<li><tt><a class="acw-nolink">{{Housing Item}}</a></tt> - Stats panel and live shot as part of the <a href="/wiki/Housing_Item_Template.html" title="Housing Item Template">Housing Item Template</a>.</li>
+<li><tt><a class="acw-nolink">{{Intro}}</a></tt> - List of patch introduced, related quests, and patches updated.</li>
+<li><tt><a class="acw-nolink">{{Item Drops}}</a></tt> - Displays a bulleted list item linking to creatures that drop a particular item, used in the Notes section of of various item sub-category <a href="/wiki/Page_Templates.html#Items" class="mw-redirect" title="Page Template">Templates</a>.</li>
+<li><tt><a class="acw-nolink">{{Item Table}}</a></tt> - Displays a bulleted list of items in a borderless table four across with their icons.</li>
+<li><tt><a class="acw-nolink">{{Item Table Three}}</a></tt> - Displays a bulleted list of items in a borderless table three across with their icons.</li>
+<li><tt><a class="acw-nolink">{{Item Table Two}}</a></tt> - Displays a bulleted list of items in a borderless table two across with their icons.</li>
+<li><tt><a class="acw-nolink">{{Inventory Item}}</a></tt> - An item within an Inventory Table (icon, name and price).</li>
+<li><tt><a class="acw-nolink">{{Inventory Table}}</a></tt> - Used on Shopkeeper NPC pages to list the items sold by the shopkeeper (icon, name, and price).</li>
+<li><tt><a class="acw-nolink">{{Jewelry}}</a></tt> - Stats panel and live image as part of the <a href="/wiki/Jewelry_Template.html" title="Jewelry Template">Jewelry Template</a>.</li>
+<li><tt><a class="acw-nolink">{{Key}}</a></tt> - Stats panel and live image as part of the <a href="/wiki/Key_Template.html" title="Key Template">Key Template</a>.</li>
+<li><tt><a class="acw-nolink">{{Magic Caster}}</a></tt> - Stats panel and live image as part of the <a href="/wiki/Magic_Caster_Template.html" title="Magic Caster Template">Magic Caster Template</a>.</li>
+<li><tt><a class="acw-nolink">{{Melee Weapon}}</a></tt> - Stats panel and live image as part of the <a href="/wiki/Melee_Weapon_Template.html" title="Melee Weapon Template">Melee Weapon Template</a>.</li>
+<li><tt><a class="acw-nolink">{{Missile Weapon}}</a></tt> - Stats panel and live image as part of the <a href="/wiki/Missile_Weapon_Template.html" title="Missile Weapon Template">Missile Weapon Template</a>.</li>
+<li><tt><a class="acw-nolink">{{MPP Loc}}</a></tt> - A subtemplate that is part of the <tt><a class="acw-nolink">{{Map Point Plus}}</a></tt> template, calculates the location of coordinates for a point to display.</li>
+<li><tt><a class="acw-nolink">{{NPC}}</a></tt> - Stats table and image for a non-player character. This is a component template and requires additional material for a complete page (<a href="/wiki/Quest_NPC_Template.html" title="Quest NPC Template">Quest NPC Template</a>, <a href="/wiki/Crafter_NPC_Template.html" title="Crafter NPC Template">Crafter NPC Template</a>, <a href="/wiki/Shopkeeper_NPC_Template.html" title="Shopkeeper NPC Template">Shopkeeper NPC Template</a>, <a href="/wiki/NPC_Template.html" title="NPC Template">NPC Template</a>).</li>
+<li><tt><a class="acw-nolink">{{NPC Row}}</a></tt> - A single row within an <tt><a class="acw-nolink">{{NPC Table}}</a></tt> that includes the name, location, type and details for that NPC.</li>
+<li><tt><a class="acw-nolink">{{NPC Table}}</a></tt> - NPC Table that includes the name, location, type and details for each NPC. Used in the <a href="/wiki/Town_Template.html" title="Town Template">Town Template</a> and anywhere a general list of NPCs is desired.</li>
+<li><tt><a class="acw-nolink">{{Pet}}</a></tt> - Stats table and image for a player-controlled "pet" creature. This is a component template and requires additional material for a complete page.</li>
+<li><tt><a class="acw-nolink">{{Portal Row}}</a></tt> - A single row within a <tt><a class="acw-nolink">{{Portal Table}}</a></tt> that includes the location, destination, coordinates, and restrictions for that portal.</li>
+<li><tt><a class="acw-nolink">{{Portal Table}}</a></tt> - Portal Table that includes the location, destination, coordinates, and restrictions for each Poratl. Used in the <a href="/wiki/Town_Template.html" title="Town Template">Town Template</a> and anywhere a general list of portals is desired.</li>
+<li><tt><a class="acw-nolink">{{Portal Gem}}</a></tt> - Stats panel and live image as part of the <a href="/wiki/Portal_Gem_Template.html" title="Portal Gem Template">Portal Gem Template</a>.</li>
+<li><tt><a class="acw-nolink">{{Potion}}</a></tt> - Stats panel and live image as part of the <a href="/wiki/Potion_Template.html" title="Potion Template">Potion Template</a>.</li>
+<li><tt><a class="acw-nolink">{{Recipe Table}}</a></tt> - Creates single steps for recipes. Part of the <a class="acw-nolink">Template:Food</a>, <a class="acw-nolink">Template:Crafting</a> and <a class="acw-nolink">Template:Crafting Recipe</a> templates</li>
+<li><tt><a class="acw-nolink">{{Quest Experience Table}}</a></tt> - Summary table for the <a href="/wiki/Quest_Guide_Template.html" title="Quest Guide Template">Quest Guide Template</a>.</li>
+<li><tt><a class="acw-nolink">{{Quest Summary}}</a></tt> - Summary table and live shot as part of the <a href="/wiki/Quest_Guide_Template.html" title="Quest Guide Template">Quest Guide Template</a>.</li>
+<li><tt><a class="acw-nolink">{{Quest Task}}</a></tt> - Single row within the Quest Experience Table, part of the <a href="/wiki/Quest_Guide_Template.html" title="Quest Guide Template">Quest Guide Template</a>.</li>
+<li><tt><a class="acw-nolink">{{Sandbox}}</a></tt> - Practice and testing area for new templates.</li>
+<li><tt><a class="acw-nolink">{{Settlement}}</a></tt> - Summary table and live shot as part of the <a href="/wiki/Housing_Settlement_Template.html" title="Housing Settlement Template">Housing Settlement Template</a>.</li>
+<li><tt><a class="acw-nolink">{{Shopkeeper Inventory}}</a></tt> - Displays a list of items in a borderless table four across with their icons and prices.</li>
+<li><tt><a class="acw-nolink">{{Standard Text}}</a></tt> - Formats a standard text as part of the <a href="/wiki/Standard_Text_Template.html" title="Standard Text Template">Standard Text Template</a>.</li>
+<li><tt><a class="acw-nolink">{{Title}}</a></tt> - Row within a title rewards table as part of the <a href="/wiki/Quest_Guide_Template.html" title="Quest Guide Template">Quest Guide Template</a>.</li>
+<li><tt><a class="acw-nolink">{{Title Rewards Table}}</a></tt> - Title rewards table as part of the <a href="/wiki/Quest_Guide_Template.html" title="Quest Guide Template">Quest Guide Template</a>.</li>
+<li><tt><a class="acw-nolink">{{Translated Text}}</a></tt> - Formats a translated text as part of the <a href="/wiki/Translated_Text_Template.html" title="Translated Text Template">Translated Text Template</a>.</li>
+<li><tt><a class="acw-nolink">{{Vendors}}</a></tt> - (Deprecated, please use <tt><a class="acw-nolink">{{Sold By}}</a></tt> instead.) <font color="darkgray">Displays a bulleted list item linking to vendors which sell a particular item, used in the Notes section of other Templates.</font></li></ul>
+<h3><span class="mw-headline" id="Lore_Templates">Lore Templates</span></h3>
+<p>Templates used in various lore pages:
+</p>
+<ul><li><tt><a class="acw-nolink">{{Character Summary}}</a></tt> - Displays a summary of a lore character.</li>
+<li><tt><a class="acw-nolink">{{Auberean Index}}</a></tt> - Displays a table of links to topics related to Auberean.</li>
+<li><tt><a class="acw-nolink">{{Ispar Index}}</a></tt> - Displays a table of links to topics related to Ispar.</li>
+<li><tt><a class="acw-nolink">{{Lore Citation Needed}}</a></tt> - Placed at the top of a page, flags a page for needing references for much or all of its content.</li>
+<li><tt><a class="acw-nolink">{{Specific Citation Needed}}</a></tt> - Place after a specific statement to flag that as needing reference.</li></ul>
+<h3><span class="mw-headline" id="Functions">Functions</span></h3>
+<p>Technically these are not templates, but they are similar in appearance. These modify a string value or perform some operation. A few that are used often in templates are listed below, for a more complete list, see <a href="/wiki/Wiki_Markup_Reference.html#Magic_Words" title="Wiki Markup Reference">Wiki Markup Reference#Magic Words</a> and <a class="external text" href="http://www.mediawiki.org/wiki/Help:Magic_words">Help:Magic words</a>.
+</p>
+<ul><li>{{lc:words}} - Converts the words to all lower case. Useful for allowing case insensitivity in your parameters.</li>
+<li>{{uc:words}} - Converts the words to all upper case.</li>
+<li>{{PAGENAME}} - Returns the name of the page where used. For example if used on this page, would give "Wiki Templates".</li></ul>
+<h3><span class="mw-headline" id="Image_License">Image License</span></h3>
+<ul><li><tt><a class="acw-nolink">{{Promotional image}}</a></tt></li>
+<li><tt><a class="acw-nolink">{{Screenshot}}</a></tt></li>
+<li><tt><a class="acw-nolink">{{Self}}</a></tt></li></ul>
+<h2><span class="mw-headline" id="Parameters">Parameters</span></h2>
+<p>A parameter, or argument, is information that the template needs to complete its job. If a parameter is required, you must include it, if it is optional you can omit it if it doesn't apply. For example if someone gives you a to do list, the purpose of the list is clear, you are supposed to do the items on the list. But for any given list, the items will differ. A template that requires parameters is the same idea. Parameters are separated with single pipes ( | ). If you need to include a pipe as part of a parameter use <tt><a class="acw-nolink">{{!}}</a></tt>. Here's an example of formatting a to do list with three items using the fictional ToDoList template:
+</p>
+<pre>{{ToDoList|Buy milk.|Return videos.|Wash car.}}
+</pre>
+<p>How the list is formatted will depend on exactly how the actual template is setup, but here is one possibility:
+</p>
+<div style="background-color:#E0E0E0; border:2px solid #C0C0C0;width:50%;padding:30px;margin-bottom:20px;margin-left:10%;margin-right:40%;">
+<p><font color="#000000"><big><b>To Do List</b></big>
+</font></p><font color="#000000">
+<hr />
+<ol><li>Buy milk.</li>
+<li>Return videos.</li>
+<li>Wash car.</li></ol>
+</font></div>
+<h3><span class="mw-headline" id="Named_Variables">Named Variables</span></h3>
+<p>Unlike the ToDo list above where all the parameters are things to do, most templates that use parameters give each one an explicit name. This is needed when the parameters are formatted differently or put in particular locations.
+</p><p>An example would be a business card template. The phone number, address, name, etc all go in particular locations and so the template needs to know which parameter is the name, which is the address, etc.
+</p><p>For example:
+</p>
+<pre>{{Business Card
+| Name = Martine Strathelar
+| Address = 100 Planar Drive, Dereth
+| Business = Temporal Translocations
+| Phone Number = 555-555-1212
+}}
+</pre>
+<p>which using the hypothetical Business Card template might be displayed as:
+</p>
+<blockquote class="toccolours" style="float:none; padding: 10px 15px 10px 15px; display:table;"><p><br /></p><big><center><i><b>Martine Strathelar</b></i></center></big><p><br /></p><center><b>Temporal Translocations</b></center><p><br />100 Planar Drive, Dereth - (555)555-1212</p></blockquote>
+<h3><span class="mw-headline" id="Whitespace">Whitespace</span></h3>
+<p>Whitespace (including newlines, tabs and spaces) is stripped from the beginning and end of all parameters. If this is not desirable, adding any non-whitespace characters (including the HTML <i>encoding</i> for a whitespace character, or invisible Unicode characters such as the zero-width space or direction marks) will prevent further stripping:
+</p>
+<dl><dd><pre>{{#ifeq: foo            |            foo | equal | not equal }}</pre></dd>
+<dd>&#8594; <b>equal</b></dd>
+<dd><pre>{{#ifeq: &amp;#32;foo           &amp;#32;|&amp;#32;           foo&amp;#32; | equal | not equal }}</pre></dd>
+<dd>&#8594; <b>not equal</b></dd></dl>
+<p>Judicious use of whitespace can make templates more readable, quicker to fill out, and easier to debug when unexpected behavior occurs. Compare the two uses below that would have identical results.
+</p>
+<pre style="width:auto; overflow:auto">{{Template
+ |   Parameter One = One
+ |   Parameter Two = Two
+ | Parameter Three = Three
+ |  Parameter Four = Four
+}}
+{{Template|Parameter One=One|Parameter Two=Two|Parameter Three=Three|Parameter Four=Four}}
+</pre>
+<h4><span id="Strip.2FTrim"></span><span class="mw-headline" id="Strip/Trim">Strip/Trim</span></h4>
+<p>Some complicated templates can experience problems with how white space is used when invoking the template (where you would get different results using {{template | variable }} vs. {{template|variable}} even though technically they should be the same. Use the <tt><a class="acw-nolink">{{Strip}}</a></tt> function around the variable in the template for consistent results.
+</p>
+<h2><span class="mw-headline" id="Advanced_Template_Syntax">Advanced Template Syntax</span></h2>
+<p>To use templates you won't need to know any of the following, however in order to edit an existing template or to create a new template you may find this information useful. Additional info can be found at <a rel="nofollow" class="external text" href="http://meta.wikimedia.org/wiki/Help:Template">Help:Template</a> and <a rel="nofollow" class="external text" href="http://meta.wikimedia.org/wiki/Help:Advanced_templates">Help:Advanced templates</a> (Wikipedia, so the information may not always apply exactly to this installation of Wikimedia software). You cannot preview changes to a template, so to avoid having broken templates for other users, test changes or new templates in the <a class="acw-nolink">Template:Sandbox</a>. (Don't forget to change your template's name to {{Sandbox}} to see the effects in the Sandbox.) Once it is working how you expect it to, transfer the code to the actual template page and revert the Sandbox.
+</p>
+<h3><span class="mw-headline" id="Syntax">Syntax</span></h3>
+<ul><li><b>&lt;includeonly&gt;&lt;/includeonly&gt;</b> - Optional tags you can place around the workhorse code that defines what the template does. It will cause the code to not display on the template page, improving the appearance of the page since most variables will be undefined. Also it will not compete with an example in situations where only one of an item can be displayed, such as a table of contents.</li>
+<li><b>&lt;noinclude&gt;&lt;/noinclude&gt;</b> - Anything between these tags will be processed and displayed only when the page is being viewed directly; it will not be included or substituted in normal usage when the template is being referenced.</li>
+<li><b>{{{1}}}</b> - The first unnamed variable (parameter) from the template invocation. That is, on another page where {{Related|Weapons|Armor|Loot}} is used, Weapons would be the first unnamed variable. Increment the number for successive variables, for example {{{3}}} would reference the third unnamed variable (Loot). Where this term ({{{1}}}) is used in your template, the variable's value will be inserted. So if [[{{{1}}}]] is in your template, it will be show up as <a href="/wiki/Loot.html" title="Loot">Loot</a> on the page where you used the template.</li>
+<li><b>{{{1|}}}</b> - You can declare a default value for any variable by inserting a pipe and a default value. If the variable is undefined the default value will be given instead. For example, if the template uses {{{1|''No Link''}}} then if no value was passed, it will be assigned "No Link."</li>
+<li><b>{{{Variable}}}</b> - A named variable has an explicit name assigned with the equals sign when using the template. For example, on the page using the template you could have {{Business Card|Name=John Doe}}. This would mean that for the template "Business Card" the named variable "Name" has a value of "John Doe" and when using this on the actual template page you would use {{{Name}}} to reference this variable's value (John Doe).</li>
+<li><b>{{{Variable|}}}</b> - As described above for {{{1|}}} you can also set a default value for named variables.  This can be useful for templates where you will usually use a standard value but want to retain the option of specifying a value. When using the default, just leave out the variable. For example, {{{align|center}}}. This would still let you set align=right or align=left when using the template, but if you don't use align at all, it will be center. Keep in mind if align is left blank (align = ) then the default will not be used because the value is an empty string. In other words there are three possibilities, in the example below align has a value of "top," margin has an empty value, and style is absent and would use the default value if one is given for the style variable:</li></ul>
+<pre>{{Template
+ | align = top
+ | margin = 
+}}
+</pre>
+<dl><dd>One way around this that would handle both situations (completely absent and just a blank value) would be to use <code>{{#ifeq:{{{align|}}}||&lt;value if absent or blank&gt;|&lt;value if present and nonblank&gt;}}</code>. This comparison sets an empty string as the default, so if it is either not present or blank it will lead give the same result.</dd></dl>
+<ul><li><b></b> -</li></ul>
+<h3><span class="mw-headline" id="Parser_and_Variable_Functions">Parser and Variable Functions</span></h3>
+<ul><li><b>{{AUTOINRCEMENT}}</b> - A variable that increments by 1 each time used, see <a href="/wiki/How_To_Use_Autoincrement.html" title="How To Use Autoincrement">How To Use Autoincrement</a>.</li></ul>
+<ul><li><b>#if:</b> - {{#if: test string | value if true | value if false}}</li></ul>
+<ul><li><b>#ifeq:</b> - {{#ifeq: string 1 | string 2 | value if true | value if false}} - Compares string 1 with string 2 to see if they are equal.</li></ul>
+<ul><li><b>#ifexist:</b> - {{#ifexist: page title | value if exists | value if doesn't exist }}, can be used for articles or files (images).</li></ul>
+<ul><li><b>#expr:</b> - {{#expr: expression }} - Mathematical operations. <a class="external text" href="http://www.mediawiki.org/wiki/Help:Extension:ParserFunctions#.23expr:">Details</a></li></ul>
+<ul><li><b>{{PAGESINCATEGORY}}</b> - {{PAGESINCATEGORY:Page Name}} - Returns the number of pages in a category. Use {{PAGESINCATEGORY:Page Name|R}} for a number without commas.</li></ul>
+<ul><li><b>#switch:</b> - {{#switch:comparison string | case=result | case=result | default result }} - This function compares one input value against several test cases, returning an associated string if a match is found. <a class="external text" href="http://www.mediawiki.org/wiki/Help:Extension:ParserFunctions#.23switch:">Details</a></li></ul>
+<ul><li><b>#titleparts:</b> - {{#titleparts: pagename | number of segments to return | first segment to return }} - This function separates a pagetitle into segments based on slashes, then returns one or more of those segments as output. <a class="external text" href="http://www.mediawiki.org/wiki/Help:Extension:ParserFunctions#.23titleparts:">Details</a></li></ul>
+<ul><li><b>#vardefine</b> - {{#vardefine: variablename | value }} - assigns variable, see <a href="/wiki/How_To_Use_Variables.html" title="How To Use Variables">How To Use Variables</a>.</li></ul>
+<ul><li><b>#vardefineecho</b> - {{#vardefineecho: variablename | value }} - assigns and prints variable, see <a href="/wiki/How_To_Use_Variables.html" title="How To Use Variables">How To Use Variables</a>.</li></ul>
+<ul><li><b>#var</b> - {{#var: variablename }} - prints current value, see <a href="/wiki/How_To_Use_Variables.html" title="How To Use Variables">How To Use Variables</a>.</li></ul>
+<h2><span class="mw-headline" id="Request_a_Template">Request a Template</span></h2>
+<p>If you would like a template made but aren't sure how to go about adding one, <a class="acw-nolink">Tlosk</a> or <a class="acw-nolink">Widgeon</a> can probably help you.
+</p></div><div id="catlinks" class="catlinks" data-mw="interface"><div id="mw-normal-catlinks" class="mw-normal-catlinks"><a class="acw-nolink">Categories</a>: <ul><li><a href="/wiki/Category~3AHelp.html" title="Category:Help">Help</a></li><li><a href="/wiki/Category~3AWiki_Template.html" title="Category:Wiki Template">Wiki Template</a></li></ul></div></div><div class="visualClear"></div></div></div>
+		<div class="visualClear"></div>
+	</div>
+	<div id="column-one" >
+		<h2>Navigation menu</h2>
+		<div class="portlet" id="p-logo" role="banner">
+			<a href="/wiki/Home.html" class="mw-wiki-logo"></a>
+		</div>
+		<div id="sidebar">
+		<div role="navigation" class="portlet" id="p-navigation"><h3>Navigation</h3><div class="pBody"><ul><li><a class="acw-nolink">Home</a></li><li><a class="acw-nolink">Quests</a></li><li><a class="acw-nolink">Creatures</a></li><li><a class="acw-nolink">Items</a></li><li><a class="acw-nolink">Locations</a></li><li><a class="acw-nolink">Tailoring</a></li><li><a class="acw-nolink">Patches</a></li><li><a class="acw-nolink">Live Events</a></li><li><a class="acw-nolink">Getting Started</a></li></ul></div></div><div role="search" class="portlet" id="p-search"><h3><label for="searchInput">Search</label></h3><div class="pBody" id="searchBody"><form action="/search.html" id="searchform"><input type="search" name="q" id="searchInput" placeholder="Search page titles" autocomplete="off"> <input type="submit" class="searchButton" value="Go"></form><div id="acw-suggest"></div></div></div>
+		</div>
+		<a href="#sidebar" title="Jump to navigation"
+			class="menu-toggle" id="sidebar-toggle"></a>
+		<a href="#p-personal" title="user tools"
+			class="menu-toggle" id="p-personal-toggle"></a>
+		<a href="#globalWrapper" title="back to top"
+			class="menu-toggle" id="globalWrapper-toggle"></a>
+	</div>
+	<!-- end of the left (by default at least) column -->
+	<div class="visualClear"></div>
+	<div id="footer" role="contentinfo"><ul id="f-list"><li>Archived copy of the Asheron's Call Community Wiki (ACCW, formerly acpedia.org). Text written by the ACCW community and contributors; Asheron's Call is a trademark of its owners. Read-only archive.</li></ul></div>
+</div>
+<script src="/static/search.js" defer></script></body>
+</html>

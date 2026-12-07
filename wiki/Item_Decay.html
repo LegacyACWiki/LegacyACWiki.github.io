@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html class="client-nojs" lang="en" dir="ltr">
+<head>
+<meta charset="UTF-8">
+<title>Item Decay - Asheron&#x27;s Call Community Wiki</title>
+<meta name="ResourceLoaderDynamicStyles" content="">
+<meta name="format-detection" content="telephone=no">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes, minimum-scale=0.25, maximum-scale=5.0">
+<link rel="stylesheet" href="/static/wiki.css"><link rel="icon" href="/favicon.ico"></head>
+<body class="mediawiki ltr sitedir-ltr ns-0 ns-subject page-Item_Decay skin-monobook action-view"><div id="globalWrapper">
+	<div id="column-content">
+		<div id="content" class="mw-body" role="main"><a id="top"></a><h1 id="firstHeading" class="firstHeading mw-first-heading"><span class="mw-page-title-main">Item Decay</span></h1><div id="bodyContent" class="mw-body-content"><div id="siteSub">From Asheron&#x27;s Call Community Wiki</div><div id="contentSub"></div><div class="mw-content-ltr mw-parser-output" lang="en" dir="ltr"><p><i><b>Related topics:</b> <a href="/wiki/Game_Mechanics.html" title="Game Mechanics">Game Mechanics</a></i>
+</p><p>Item decay or "Housekeeping" means the server code that causes items to disappear or decay after they've been left on the ground for some time.
+</p><p>Many changes to housekeeping have been made over the years in attempts to improve server performance.
+</p>
+<div id="toc" class="toc" role="navigation" aria-labelledby="mw-toc-heading"><input type="checkbox" role="button" id="toctogglecheckbox" class="toctogglecheckbox" style="display:none" /><div class="toctitle" lang="en" dir="ltr"><h2 id="mw-toc-heading">Contents</h2><span class="toctogglespan"><label class="toctogglelabel" for="toctogglecheckbox"></label></span></div>
+<ul>
+<li class="toclevel-1 tocsection-1"><a href="#1999"><span class="tocnumber">1</span> <span class="toctext">1999</span></a></li>
+<li class="toclevel-1 tocsection-2"><a href="#2001"><span class="tocnumber">2</span> <span class="toctext">2001</span></a></li>
+<li class="toclevel-1 tocsection-3"><a href="#2002"><span class="tocnumber">3</span> <span class="toctext">2002</span></a></li>
+<li class="toclevel-1 tocsection-4"><a href="#2004"><span class="tocnumber">4</span> <span class="toctext">2004</span></a></li>
+<li class="toclevel-1 tocsection-5"><a href="#2005"><span class="tocnumber">5</span> <span class="toctext">2005</span></a></li>
+<li class="toclevel-1 tocsection-6"><a href="#2010"><span class="tocnumber">6</span> <span class="toctext">2010</span></a></li>
+<li class="toclevel-1 tocsection-7"><a href="#2011"><span class="tocnumber">7</span> <span class="toctext">2011</span></a></li>
+</ul>
+</div>
+<h3><span class="mw-headline" id="1999">1999</span></h3>
+<p>In <a href="/wiki/Sudden_Season.html" title="Sudden Season">Sudden Season</a>:<br />
+</p><p>"Once an empty corpse is closed, it rots immediately. This is to alleviate lag caused by lots of useless corpses hanging around."
+</p>
+<h3><span class="mw-headline" id="2001">2001</span></h3>
+<p>In <a href="/wiki/The_Changing_of_the_Ways.html" title="The Changing of the Ways">The Changing of the Ways</a>:<br />
+</p><p>"Pack toys no longer decay when left on the ground. Mr. Tusker won't run away looking for nanners anymore."
+</p>
+<h3><span class="mw-headline" id="2002">2002</span></h3>
+<p>In <a href="/wiki/The_Iron_Coast.html" title="The Iron Coast">The Iron Coast</a>:<br />
+</p><p>"Currently when a monster dies, its corpse lies there for 90 seconds and then decays, leaving behind any loot that hasn't yet been claimed. This loot remains on the ground until it is either picked up by a player, or cleaned up by the housekeeping system. Unfortunately, as long as the loot sits on the ground it eats server resources, resources related to keeping track of each item and telling all the players in the area about it. In addition, a large number of items on the ground contribute to client lag, both by increasing the amount of messaging between server and client, and by straining the graphics capabilities of the client.
+</p><p>So in order to reduce these performance hits, we are changing the behavior of monster corpses slightly. In November, monster corpses will remain on the ground for five minutes--a much longer period than they currently do--but when they decay, any unclaimed loot that remains on the corpse will also decay. This will reduce the number of items on the ground and thus reduce the load on the game servers. Note that this change does not affect player corpses in any way. Also note that this does not change the period of time in which a monster corpse is "protected" (i.e., the period of time in which only the monster's killer--or the killer's fellowship, if the killer is sharing kill loot rights--can access it)."
+</p>
+<h3><span class="mw-headline" id="2004">2004</span></h3>
+<p>In <a href="/wiki/All_That_They_Survey.html" title="All That They Survey">All That They Survey</a>:<br />
+</p><p>"This month we've made some internal changes to allow us more flexibility in specifying how long items can stick around before they disappear. For the vast majority of items in the game, there is no change. Items such as Pack Dolls and Wedding Cake are still set to never housekeep. Items such as torches are still set to housekeep as quickly as possible.
+</p><p>One change that players may notice is that Holiday Lights, which were previously set to housekeep as quickly as possible, will now stay in game for at least 30 seconds before housekeeping. This means that if you accidentally drop your Holiday Lights, you have at least 30 seconds to pick them up. Previously they would disappear almost instantly.
+</p><p>There were a handful of items that were either set to never housekeep, or set to housekeep instantly, that are now set to housekeep normally. These include Olthoi Eggs, many title tokens, and the Statue rewards. Note that this change will not cause statues to housekeep when hooked."
+</p>
+<h3><span class="mw-headline" id="2005">2005</span></h3>
+<p>In <a href="/wiki/Assault.html" title="Assault">Assault</a>:<br />
+</p><p>"5th anniversary dolls are now set to never rot when left on the ground, so long as the landblock stays occupied. New language has been added to the Holiday Lights description stating that they will rot quickly when inside into a backpack that is placed on the ground."
+</p>
+<h3><span class="mw-headline" id="2010">2010</span></h3>
+<p>In <a href="/wiki/Celebration.html" title="Celebration">Celebration</a>:<br />
+</p><p>"Monster corpses will decay even if someone is holding them open. This should reduce the issue of corpses staying locked open and not rotting. (Decay takes longer then if the creature corpse were not opened)"
+</p>
+<h3><span class="mw-headline" id="2011">2011</span></h3>
+<p>In <a href="/wiki/Stirrings_in_the_Dark.html" title="Stirrings in the Dark">Stirrings in the Dark</a>:<br />
+</p><p>"Decay time for very low value items has been hastened."
+</p><p>"T'thuun pack dolls will now decay in 20 seconds if left on the ground."
+</p><p>In <a href="/wiki/Cloak_of_Darkness.html" title="Cloak of Darkness">Cloak of Darkness</a>:<br />
+</p><p>"All dolls will now have a decay time and do not stay on the landscape indefinitely."
+</p></div><div id="catlinks" class="catlinks" data-mw="interface"><div id="mw-normal-catlinks" class="mw-normal-catlinks"><a class="acw-nolink">Category</a>: <ul><li><a href="/wiki/Category~3AGame_Mechanic.html" title="Category:Game Mechanic">Game Mechanic</a></li></ul></div></div><div class="visualClear"></div></div></div>
+		<div class="visualClear"></div>
+	</div>
+	<div id="column-one" >
+		<h2>Navigation menu</h2>
+		<div class="portlet" id="p-logo" role="banner">
+			<a href="/wiki/Home.html" class="mw-wiki-logo"></a>
+		</div>
+		<div id="sidebar">
+		<div role="navigation" class="portlet" id="p-navigation"><h3>Navigation</h3><div class="pBody"><ul><li><a class="acw-nolink">Home</a></li><li><a class="acw-nolink">Quests</a></li><li><a class="acw-nolink">Creatures</a></li><li><a class="acw-nolink">Items</a></li><li><a class="acw-nolink">Locations</a></li><li><a class="acw-nolink">Tailoring</a></li><li><a class="acw-nolink">Patches</a></li><li><a class="acw-nolink">Live Events</a></li><li><a class="acw-nolink">Getting Started</a></li></ul></div></div><div role="search" class="portlet" id="p-search"><h3><label for="searchInput">Search</label></h3><div class="pBody" id="searchBody"><form action="/search.html" id="searchform"><input type="search" name="q" id="searchInput" placeholder="Search page titles" autocomplete="off"> <input type="submit" class="searchButton" value="Go"></form><div id="acw-suggest"></div></div></div>
+		</div>
+		<a href="#sidebar" title="Jump to navigation"
+			class="menu-toggle" id="sidebar-toggle"></a>
+		<a href="#p-personal" title="user tools"
+			class="menu-toggle" id="p-personal-toggle"></a>
+		<a href="#globalWrapper" title="back to top"
+			class="menu-toggle" id="globalWrapper-toggle"></a>
+	</div>
+	<!-- end of the left (by default at least) column -->
+	<div class="visualClear"></div>
+	<div id="footer" role="contentinfo"><ul id="f-list"><li>Archived copy of the Asheron's Call Community Wiki (ACCW, formerly acpedia.org). Text written by the ACCW community and contributors; Asheron's Call is a trademark of its owners. Read-only archive.</li></ul></div>
+</div>
+<script src="/static/search.js" defer></script></body>
+</html>

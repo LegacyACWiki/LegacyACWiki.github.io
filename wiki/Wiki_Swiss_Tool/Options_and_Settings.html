@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html class="client-nojs" lang="en" dir="ltr">
+<head>
+<meta charset="UTF-8">
+<title>Wiki Swiss Tool/Options and Settings - Asheron&#x27;s Call Community Wiki</title>
+<meta name="ResourceLoaderDynamicStyles" content="">
+<meta name="format-detection" content="telephone=no">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes, minimum-scale=0.25, maximum-scale=5.0">
+<link rel="stylesheet" href="/static/wiki.css"><link rel="icon" href="/favicon.ico"></head>
+<body class="mediawiki ltr sitedir-ltr ns-0 ns-subject page-Wiki_Swiss_Tool_Options_and_Settings skin-monobook action-view"><div id="globalWrapper">
+	<div id="column-content">
+		<div id="content" class="mw-body" role="main"><a id="top"></a><h1 id="firstHeading" class="firstHeading mw-first-heading"><span class="mw-page-title-main">Wiki Swiss Tool/Options and Settings</span></h1><div id="bodyContent" class="mw-body-content"><div id="siteSub">From Asheron&#x27;s Call Community Wiki</div><div id="contentSub"></div><div class="mw-content-ltr mw-parser-output" lang="en" dir="ltr"><h2><span class="mw-headline" id="Options">Options</span></h2>
+<p>Accessed by pressing the Options tab or pressing 6.
+</p>
+<dl><dd><ul><li><b>Autoname</b> - When checked saving files no longer asks for a name, it automatically generates a time stamp name and saves the file. This is mainly useful when you are capturing a lot of shots quickly while in game and you don't want to have to stop to name them. You can then go back later and name them. Note that you can also use the Expanded clipboard to temporarily store up to 8 screenshots (right click to store something, left click to recopy the stored item).</li>
+<li><b>Autocopy File Name</b> - When checked this will automatically copy the file name to the clipboard anytime an image is saved. This is primarily useful in saving a little time when uploading images (at least in Firefox typing part of the file name will bring up a list of files in the upload browse dialog, now you can just hit CTL + V instead of searching through the list for the file you just saved.</li>
+<li><b>Transparent Window</b> - Makes window see through. You can adjust the degree of transparency by opening Wiki Swiss Tool.ini with a text editor and changing the Opacity Value under the General section to a number between 0 and 255, the lower the number the more transparent the window will be.</li>
+<li><b>Always On Top</b> - The window will always be on top, no matter which window has the focus.</li>
+<li><b>Display Tooltips</b> - If unchecked, popup tool tips will not be displayed.</li>
+<li><b>Icon Position</b> - For users of an OS other than Windows XP, you may need to adjust the icon location if using windowed mode. This is because the window borders vary slightly from OS to OS and this causes the icon to be in a slightly different location as well. You can easily customize this location by going to the Options section, make sure Windowed Mode is checked. Capture a sample screen shot (ALT + PRT SCR) while in game. Then press the button marked "Train Icon Location." The upper right corner of the screen shot will appear, move the mouse over the image and move the red box until it is exactly covering the icon (a preview window in the lower left corner will show a zoomed view that makes it easier to line up the edges precisely.) Once the red box is exactly covering the icon, left click once. Now the icon should extract correctly whenever using windowed mode. (Whenever using full screen shots, or AC created screenshots, be sure to check Full Screen instead of Windowed).</li>
+<li><b>Image Settings</b> - You can specify the type, prefix, suffix, and save location for each of the three image types, icons, stats panels, and live shots. GIF support will likely be added in the next release. JPG quality can be specified (from 1 to 100%). The higher the number, the larger the file and the less compression used (fewer visible <a href="/wiki/JPG.html" title="JPG">artifacts</a>). If default path is checked, the images will be saved to the Images folder in the same location as this program. If unchecked images will be saved to the custom path you put (make sure the location is valid).</li></ul></dd></dl>
+<h2><span class="mw-headline" id="Settings_File">Settings File</span></h2>
+<p>Application settings are saved to a text editable file named Wiki Swiss Tool.ini, located in the same location as the exe. There are a number of settings you may find useful to manually edit.
+</p><p>Each button in the templates section is configured here, you can specify a name, back color (6 digit Hex in RGB format, see <a href="/wiki/Color_Chart.html" title="Color Chart">here</a> for more info).
+</p><p>The path should either be a valid path to the file, for example "C:\Temp\Template.txt". Or if you store your templates in the default location, the folder named Templates located where the program is at, put the word "Default" then the name of the file. For example, "Default Template.txt".
+</p><p>Expanded Templates are optional and are loaded onto a single button (the Reload button on the Text tab) using a drop down menu. Selecting one will cause the Reload button to change into a button for the template selected (the first time it is chosen from the drop down menu it will automatically perform that action. Create as many additional templates as you want, just update the "NumberofExpandedTemplates" and a pair of incremented values for the new template. Note that these don't have to be just page templates, they can be for any chunk of text you use on occasion. Note that you can also use the Add Expanded Template dialog (also from the drop down menu) to add one without messing with the settings file.
+</p><p>Although you can reconfigure dimension buttons while in use (SHIFT + Right Click on a button), you can permanently change a dimension in the settings file. For example, if you don't like the 120 pixel height of the first button and want it to be 140 pixels high instead, in the [StatsPanelDimensions] section change 1=120 to 1=140.
+</p></div><div id="catlinks" class="catlinks" data-mw="interface"><div id="mw-normal-catlinks" class="mw-normal-catlinks"><a class="acw-nolink">Category</a>: <ul><li><a href="/wiki/Category~3AHelp.html" title="Category:Help">Help</a></li></ul></div></div><div class="visualClear"></div></div></div>
+		<div class="visualClear"></div>
+	</div>
+	<div id="column-one" >
+		<h2>Navigation menu</h2>
+		<div class="portlet" id="p-logo" role="banner">
+			<a href="/wiki/Home.html" class="mw-wiki-logo"></a>
+		</div>
+		<div id="sidebar">
+		<div role="navigation" class="portlet" id="p-navigation"><h3>Navigation</h3><div class="pBody"><ul><li><a class="acw-nolink">Home</a></li><li><a class="acw-nolink">Quests</a></li><li><a class="acw-nolink">Creatures</a></li><li><a class="acw-nolink">Items</a></li><li><a class="acw-nolink">Locations</a></li><li><a class="acw-nolink">Tailoring</a></li><li><a class="acw-nolink">Patches</a></li><li><a class="acw-nolink">Live Events</a></li><li><a class="acw-nolink">Getting Started</a></li></ul></div></div><div role="search" class="portlet" id="p-search"><h3><label for="searchInput">Search</label></h3><div class="pBody" id="searchBody"><form action="/search.html" id="searchform"><input type="search" name="q" id="searchInput" placeholder="Search page titles" autocomplete="off"> <input type="submit" class="searchButton" value="Go"></form><div id="acw-suggest"></div></div></div>
+		</div>
+		<a href="#sidebar" title="Jump to navigation"
+			class="menu-toggle" id="sidebar-toggle"></a>
+		<a href="#p-personal" title="user tools"
+			class="menu-toggle" id="p-personal-toggle"></a>
+		<a href="#globalWrapper" title="back to top"
+			class="menu-toggle" id="globalWrapper-toggle"></a>
+	</div>
+	<!-- end of the left (by default at least) column -->
+	<div class="visualClear"></div>
+	<div id="footer" role="contentinfo"><ul id="f-list"><li>Archived copy of the Asheron's Call Community Wiki (ACCW, formerly acpedia.org). Text written by the ACCW community and contributors; Asheron's Call is a trademark of its owners. Read-only archive.</li></ul></div>
+</div>
+<script src="/static/search.js" defer></script></body>
+</html>

@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html class="client-nojs" lang="en" dir="ltr">
+<head>
+<meta charset="UTF-8">
+<title>February 2012 Weapon Changes/Option 1 Dev Comments - Asheron&#x27;s Call Community Wiki</title>
+<meta name="ResourceLoaderDynamicStyles" content="">
+<meta name="format-detection" content="telephone=no">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes, minimum-scale=0.25, maximum-scale=5.0">
+<link rel="stylesheet" href="/static/wiki.css"><link rel="icon" href="/favicon.ico"></head>
+<body class="mediawiki ltr sitedir-ltr ns-0 ns-subject page-February_2012_Weapon_Changes_Option_1_Dev_Comments skin-monobook action-view"><div id="globalWrapper">
+	<div id="column-content">
+		<div id="content" class="mw-body" role="main"><a id="top"></a><h1 id="firstHeading" class="firstHeading mw-first-heading"><span class="mw-page-title-main">February 2012 Weapon Changes/Option 1 Dev Comments</span></h1><div id="bodyContent" class="mw-body-content"><div id="siteSub">From Asheron&#x27;s Call Community Wiki</div><div id="contentSub"></div><div class="mw-content-ltr mw-parser-output" lang="en" dir="ltr"><center>
+<table cellpadding="3" style="border:1px solid #aaaaaa; background:#f9f9f9;">
+<tbody><tr>
+<td align="center">
+<p><b><a href="/wiki/February_2012_Weapon_Changes.html" title="February 2012 Weapon Changes">February 2012 Weapon Changes</a></b><br /><a href="/wiki/February_2012_Weapon_Changes/Option_1.html" title="February 2012 Weapon Changes/Option 1">Option 1</a> - <a href="/wiki/February_2012_Weapon_Changes/Option_2.html" title="February 2012 Weapon Changes/Option 2">Option 2</a> - <a href="/wiki/February_2012_Weapon_Changes/Option_0.3.html" title="February 2012 Weapon Changes/Option 0.3">Option 0.3</a><br /> <a class="mw-selflink selflink">Option 1 Dev Comments</a> - <a href="/wiki/February_2012_Weapon_Changes/Option_2_Dev_Comments.html" title="February 2012 Weapon Changes/Option 2 Dev Comments">Option 2 Dev Comments</a> - <a href="/wiki/February_2012_Weapon_Changes/Option_0.3_Dev_Comments.html" title="February 2012 Weapon Changes/Option 0.3 Dev Comments">Option 0.3 Dev Comments</a>
+</p>
+</td></tr></tbody></table>
+</center>
+<table border="0" cellpadding="8" align="right">
+<tbody><tr>
+<td><div id="toc" class="toc" role="navigation" aria-labelledby="mw-toc-heading"><input type="checkbox" role="button" id="toctogglecheckbox" class="toctogglecheckbox" style="display:none" /><div class="toctitle" lang="en" dir="ltr"><h2 id="mw-toc-heading">Contents</h2><span class="toctogglespan"><label class="toctogglelabel" for="toctogglecheckbox"></label></span></div>
+<ul>
+<li class="toclevel-1 tocsection-1"><a href="#Overview"><span class="tocnumber">1</span> <span class="toctext">Overview</span></a></li>
+<li class="toclevel-1 tocsection-2"><a href="#Developer_Responses"><span class="tocnumber">2</span> <span class="toctext">Developer Responses</span></a>
+<ul>
+<li class="toclevel-2 tocsection-3"><a href="#Will_each_option_require_new_weapons?"><span class="tocnumber">2.1</span> <span class="toctext">Will each option require new weapons?</span></a></li>
+<li class="toclevel-2 tocsection-4"><a href="#Why_is_the_weapons_system_being_changed?"><span class="tocnumber">2.2</span> <span class="toctext">Why is the weapons system being changed?</span></a></li>
+<li class="toclevel-2 tocsection-5"><a href="#What_are_the_strengths_of_Option_1?"><span class="tocnumber">2.3</span> <span class="toctext">What are the strengths of Option 1?</span></a></li>
+<li class="toclevel-2 tocsection-6"><a href="#Will_current_racial_augmentations_be_removed?"><span class="tocnumber">2.4</span> <span class="toctext">Will current racial augmentations be removed?</span></a></li>
+<li class="toclevel-2 tocsection-7"><a href="#Will_we_be_able_to_play_right_away_without_new_weapons?"><span class="tocnumber">2.5</span> <span class="toctext">Will we be able to play right away without new weapons?</span></a></li>
+<li class="toclevel-2 tocsection-8"><a href="#Why_do_Mace_spells_get_changed_to_Finesse_instead_of_Heavy?"><span class="tocnumber">2.6</span> <span class="toctext">Why do Mace spells get changed to Finesse instead of Heavy?</span></a></li>
+<li class="toclevel-2 tocsection-9"><a href="#Why_are_Staff_spells_changed_to_Light_Weapons_spells?"><span class="tocnumber">2.7</span> <span class="toctext">Why are Staff spells changed to Light Weapons spells?</span></a></li>
+<li class="toclevel-2 tocsection-10"><a href="#Does_Option_1_require_a_sweeping_change_across_all_tiers,_or_just_a_new_tier?"><span class="tocnumber">2.8</span> <span class="toctext">Does Option 1 require a sweeping change across all tiers, or just a new tier?</span></a></li>
+<li class="toclevel-2 tocsection-11"><a href="#Will_players_be_able_to_change_a_weapon_to_a_different_type?"><span class="tocnumber">2.9</span> <span class="toctext">Will players be able to change a weapon to a different type?</span></a></li>
+<li class="toclevel-2 tocsection-12"><a href="#In_Option_1_will_all_damage_types_be_available_for_all_melee_skills?"><span class="tocnumber">2.10</span> <span class="toctext">In Option 1 will all damage types be available for all melee skills?</span></a></li>
+<li class="toclevel-2 tocsection-13"><a href="#Will_UA_retain_all_damage_types?"><span class="tocnumber">2.11</span> <span class="toctext">Will UA retain all damage types?</span></a></li>
+<li class="toclevel-2 tocsection-14"><a href="#Will_loot_be_harder_to_come_by?"><span class="tocnumber">2.12</span> <span class="toctext">Will loot be harder to come by?</span></a></li>
+<li class="toclevel-2 tocsection-15"><a href="#Can_I_move_my_weapon_augmentations_from_an_old_weapon_to_a_new_one?"><span class="tocnumber">2.13</span> <span class="toctext">Can I move my weapon augmentations from an old weapon to a new one?</span></a></li>
+<li class="toclevel-2 tocsection-16"><a href="#Do_I_need_to_get_all_my_quest_weapons_again?"><span class="tocnumber">2.14</span> <span class="toctext">Do I need to get all my quest weapons again?</span></a></li>
+</ul>
+</li>
+</ul>
+</div>
+</td></tr>
+</tbody></table>
+<h2><span class="mw-headline" id="Overview">Overview</span></h2>
+<p><a rel="nofollow" class="external text" href="http://forums.ac.turbine.com/showthread.php?t=53264">Official Thread</a> - <i>Thread Closed Nov 17</i><br />
+<br />
+Comments listed below are developer responses on the Option 1 thread, some may pertain to other options. Off topic, or duplicate answers will be omitted. Please direct all questions or comments to the official forums.
+</p>
+<h2><span class="mw-headline" id="Developer_Responses">Developer Responses</span></h2>
+<h3><span id="Will_each_option_require_new_weapons.3F"></span><span class="mw-headline" id="Will_each_option_require_new_weapons?">Will each option require new weapons?</span></h3>
+<p>Original Post:
+</p>
+<blockquote><p>Posted by DuckyTheQuack <br />
+Nope don't see it happening, We are getting new tier of Weapons like it or not. Do work.</p></blockquote>
+<p><a rel="nofollow" class="external text" href="http://forums.ac.turbine.com/showpost.php?p=603269&amp;postcount=14">Response</a>
+</p>
+<blockquote><p>Option #2 does not involve upgraded weapons in loot. They will remain as they do now.<br />
+</p><p><br />
+</p><p>
+Sev~</p></blockquote>
+<h3><span id="Why_is_the_weapons_system_being_changed.3F"></span><span class="mw-headline" id="Why_is_the_weapons_system_being_changed?">Why is the weapons system being changed?</span></h3>
+<p>Original Post:
+</p>
+<blockquote><p>Posted by Televangelist<br />
+</p><p>Is there any reason you have to require us all to get new weapons?<br />
+Why not simply apply simple multipliers to get damage where you want it -- for example, all current staff damage multiplied by 2x or 2.5x or whatever you think is right in order to make it line up with where it "should" be?<br />
+For most of us, it will be a long, looooooooong time before we feel "done" with our weapons. And PvP damage feels just about right at the moment.<br />
+Why fix something that isn't broken (the weapons loot economy), when you can just add in some magic multipliers to fix that part?<br />
+</p><p>
+I like most all of what you're proposing, but the "Surprise! All the weapons you've been chasing for the last couple of years are now also-ran" part really saps my enthusiasm for this.</p></blockquote>
+<p><a rel="nofollow" class="external text" href="http://forums.ac.turbine.com/showpost.php?p=603278&amp;postcount=18">Response</a>
+</p>
+<blockquote><p>I wanted to address this.
+</p><p>The dev team is totally okay with new loot that supplants and overshadows old loot. Regardless of what happens in February, the basic argument of "Don't make us replace our gear" isn't going to sway us in the long term. This is an MMO, eventually there will be a new loot tier and new content to play the drops that loot and new content to play that is balanced for that loot. We don't want to fool anyone into thinking we are tentative about implementing a new loot tier... *if* it's the right time for a new loot tier.<br /><br />
+That said:<br />
+Looking at the numbers, the low damage on staff and dagger and the fact they are mutated and thus have to be versioned on makes plans to update the weapons very very difficult to balance. In essence because of the expanded range of damage there would end up being an additional random element to expanding loot effectiveness for these weapons. This is why we were not planning on doing that.<br /><br />
+</p><p>Sev~
+</p>
+</blockquote>
+<h3><span id="What_are_the_strengths_of_Option_1.3F"></span><span class="mw-headline" id="What_are_the_strengths_of_Option_1?">What are the strengths of Option 1?</span></h3>
+<p>Original Post
+</p>
+<blockquote><p>Posted by Xstar51<br />
+</p><p>K. I don't like this overall, unless dual weilding is a definite go. Because it would be pretty cool to hold an axe and a sword.<br />
+</p><p>
+I still think there should be a skill check for each skill, in addition to having one handed or two handed combat trained. Like a skill tree or something.</p></blockquote>
+<p><a rel="nofollow" class="external text" href="http://forums.ac.turbine.com/showpost.php?p=603295&amp;postcount=24">Response</a>
+</p>
+<blockquote><p>The strength of this option is that in the end you will see a lot more diversity in melee in terms of the weapons they use.<br />
+</p><p>With Option #2 if you want to do decent damage you are shoehorned into Sword, or maybe Mace/Unarmed/Axe.<br />
+With this option there are a lot of melee concepts that will still rock. You can, for example, make a rocking Heavy Weapon two dagger fighter that would be gimped in the Option #2. You can also make a pretty good Finesse Weapon - Two Weapon dagger fighter with Sneak Attack and Deception.<br />
+Neither of these concept will work with Option #2. It's more familiar, but a bunch of weapons are essentially junk. We strongly suspect that without the racial skill system to artificially prop them up Staff and Dagger will just fall off the map. It's a shame since dagger fighters are a pretty cool staple of fantasy lore and action.<br /><br />
+Sev~
+</p>
+</blockquote>
+<h3><span id="Will_current_racial_augmentations_be_removed.3F"></span><span class="mw-headline" id="Will_current_racial_augmentations_be_removed?">Will current racial augmentations be removed?</span></h3>
+<p>Original Post: 
+</p>
+<blockquote><p>Posted by Xstar51<br />
+I like the idea of the damage aug to define each race. I would go even further and define each race by adding a bonus aug, like +3 damage reduction to undead, or +3 damage rating to shadows. This would give more flavor to each race, and allow us players to feel like there is a big different in each race.</p></blockquote>
+<p><a rel="nofollow" class="external text" href="http://forums.ac.turbine.com/showpost.php?p=603295&amp;postcount=24">Response</a>
+</p>
+<blockquote><p>The current racial bonus augs will remain in either system.<br /><br />
+Sev~</p></blockquote>
+<h3><span id="Will_we_be_able_to_play_right_away_without_new_weapons.3F"></span><span class="mw-headline" id="Will_we_be_able_to_play_right_away_without_new_weapons?">Will we be able to play right away without new weapons?</span></h3>
+<p>Original Post
+</p>
+<blockquote><p>Posted by silvurhawke<br />
+</p><p>What about 12 years worth of maces I already have? Do they turn into light weapons or heavy weapons? And what about my quest weapons. And what about my epic mace cantrips? They turn into light weapons.<br />
+</p><p>
+Mace gets bent over here.</p></blockquote>
+<p><a rel="nofollow" class="external text" href="http://forums.ac.turbine.com/showpost.php?p=603351&amp;postcount=51">Response</a>
+</p>
+<blockquote><p>Yes, this is our essential loot dilemma, and the reason for some of these seemingly harsh changes to weapons.<br />
+</p><p>One thing we didn't mention with this option is we wanted to add a vendor that gave out attuned and bonded temporary weapons of the appropriate grade to players. This weapon would last a month so on patch day everyone could go out hunting with their new weapon skills. It was one way we were discussing getting everyone playing within 5 minutes of logging in.<br />
+And putting in a way to spend XP without hitting the up skill button 50 billion times.<br /><br />
+</p><p>
+Sev~</p></blockquote>
+<h3><span id="Why_do_Mace_spells_get_changed_to_Finesse_instead_of_Heavy.3F"></span><span class="mw-headline" id="Why_do_Mace_spells_get_changed_to_Finesse_instead_of_Heavy?">Why do Mace spells get changed to Finesse instead of Heavy?</span></h3>
+<p>Original Post
+</p>
+<blockquote><p>Posted by silvurhawke<br />
+</p><p>It doesn't increase either. Axe (same original cost) does.<br />
+</p><p>
+Because in reality mace is a "heavy" weapon. Because it is a classic 6 credit skill just like axe. Why does axe go heavy and mace not? The devs borked mace by making a gearknight racial and now long time players have to suffer? My macer is a brute. Mace is a brutes weapon and not a finess weapon. It is used for caving in skulls and breastplates<br /> </p></blockquote>
+<p><a rel="nofollow" class="external text" href="http://forums.ac.turbine.com/showpost.php?p=603355&amp;postcount=55">Response</a>
+</p>
+<blockquote><p>Keep in mind that's just how the Mace spells would convert. Maces themselves would drop with Heavy, Light and Finesse options.<br />
+</p><p>We could just as easily convert Mace to heavy if the player base seemed to go that way. We just didn't want to screw up Gearknights that still wanted Mace as a backup weapon.<br /><br />
+</p><p>
+Sev~</p></blockquote>
+<h3><span id="Why_are_Staff_spells_changed_to_Light_Weapons_spells.3F"></span><span class="mw-headline" id="Why_are_Staff_spells_changed_to_Light_Weapons_spells?">Why are Staff spells changed to Light Weapons spells?</span></h3>
+<p>Original Post
+</p>
+<blockquote><p>Posted by Sollielle<br />
+I still don't get why you would put Staff with finesse weapons. The skill set for Staff is currently str/coord. My character is developed with this in mind. I have no problem with finesse weapons, or the quick/coord combo, but don't change the base skills of established weapons. Introduce new weapons for this skill set, but please don't change the way existing weapon skills are calculated....</p></blockquote>
+<p><a rel="nofollow" class="external text" href="http://forums.ac.turbine.com/showpost.php?p=603380&amp;postcount=68">Response</a>
+</p>
+<blockquote><p>We want a good range of skill distribution, and figured it would be easiest for Staff to configure around the change since we don't see many Staff fighters that have configured a suit around that style.<br />
+</p><p>As a Staff fighter you would pick up the Light Weapons skill and do Str/Coord. You could also go with a Heavy Weapons staff fighter and be as good as Sword and also use Str/Coord.<br />
+We are just trying to get loot items to convert to a wider range of skills so everything isn't Heavy Weapons except dagger.<br /><br />
+</p><p>
+Sev~</p></blockquote>
+<h3><span id="Does_Option_1_require_a_sweeping_change_across_all_tiers.2C_or_just_a_new_tier.3F"></span><span class="mw-headline" id="Does_Option_1_require_a_sweeping_change_across_all_tiers,_or_just_a_new_tier?">Does Option 1 require a sweeping change across all tiers, or just a new tier?</span></h3>
+<p>Original Post
+</p>
+<blockquote><p>Posted by Ruhelos<br />
+I'm hoping this is a sweeping upgrade for all loot tiers, not adding a new one. But that hasn't been answered yet.</p></blockquote>
+<p><a rel="nofollow" class="external text" href="http://forums.ac.turbine.com/showpost.php?p=603381&amp;postcount=69">Response</a>
+</p>
+<blockquote><p>This would be a sweeping upgrade for all loot tiers, not adding a new one.<br /><br />
+Sev~</p></blockquote>
+<h3><span id="Will_players_be_able_to_change_a_weapon_to_a_different_type.3F"></span><span class="mw-headline" id="Will_players_be_able_to_change_a_weapon_to_a_different_type?">Will players be able to change a weapon to a different type?</span></h3>
+<p>Original Post
+</p>
+<blockquote><p>Posted by Televangelist<br />
+IMHO current Staff players should be able to choose whether their existing weapons become Light Weapons or Finesse Weapons.</p></blockquote>
+<p><a rel="nofollow" class="external text" href="http://forums.ac.turbine.com/showpost.php?p=603382&amp;postcount=70">Response</a>
+</p>
+<blockquote><p>To be honest, an existing staff player in the proposed system would just run over to the temporary weapon vendor, get a huge upgrade in damage, and probably have tons of much better replacement staves just from hunting during the first night.<br />
+</p><p>Remember the proposal assumes everyone would be hunting for new weapons. If we did manage to find a complicated system to change loot weapons in place to be competitive we would also have to have a complicated way for players to determine what skill their current weapons used, which would be a really difficult and complicated task.<br /><br />
+Sev~<br /><br />
+(Did I mention the word complicated enough?)
+</p>
+</blockquote>
+<h3><span id="In_Option_1_will_all_damage_types_be_available_for_all_melee_skills.3F"></span><span class="mw-headline" id="In_Option_1_will_all_damage_types_be_available_for_all_melee_skills?">In Option 1 will all damage types be available for all melee skills?</span></h3>
+<p>Original Post
+</p>
+<blockquote><p>Posted by Sollielle<br />
+But the problem is that I currently use the staff only because it is racially offered as a means to obtain blunt damage capabilities - I am a sword spec'd toon that uses this (poorer) choice of weapon for only certain situations - and I have adapted and managed loot etc. for just this reason. I still haven't seen a confirmation that all damage types would be available for all weapons - it was merely hinted at in yesterday's post. What am I missing?</p></blockquote>
+<p><a rel="nofollow" class="external text" href="http://forums.ac.turbine.com/showpost.php?p=603389&amp;postcount=75">Response</a>
+</p>
+<blockquote><p>All damage types would not be available for all weapons. All weapon types would drop for each type of melee skill which would then give access to all damage types for each skill type.</p></blockquote>
+<h3><span id="Will_UA_retain_all_damage_types.3F"></span><span class="mw-headline" id="Will_UA_retain_all_damage_types?">Will UA retain all damage types?</span></h3>
+<p>Original Post
+</p>
+<blockquote><p>Posted by balas41<br />
+</p><p>Sev, I asked this in the option 2, but it kind of got buried in replies late and pertained to option 1 so I'll ask it here.<br />
+</p><p>
+If damage types remain the same for each weapon type, what would keep people from gravitating towards the UA augmentation since it covers all damage types?</p></blockquote>
+<p><a rel="nofollow" class="external text" href="http://forums.ac.turbine.com/showpost.php?p=603621&amp;postcount=141">Response</a>
+</p>
+<blockquote><p>Like everything else, damage types would be balanced among the weapons.<br /><br />
+Sev~</p></blockquote>
+<h3><span id="Will_loot_be_harder_to_come_by.3F"></span><span class="mw-headline" id="Will_loot_be_harder_to_come_by?">Will loot be harder to come by?</span></h3>
+<p>Original Post
+</p>
+<blockquote><p>Posted by Cuttler<br />
+</p><p>So yes, in option #2 we stay at 7 choices of melee “flavor” and in #1 we get (if you say that all weapons will be avail in all 3 melee skills) to 21 choices. That may be a lot of options initially in #1 but once you do make your choice of melee category AND augmentation you will have a more difficult time finding the proper weapon to do the best damage for said choice. That's because the pool of loot weapons will be further diluted when weapons are forced into heavy, light, and finesse. This fact will make someone like me, who isn't typically lucky and isn't typically rich, have to re-gear my character with the new high end weapons inside that diluted pool. Yes you will now say that I will be able to use heavy hammers along with my beloved sword (of which I will be only able to use the heavy ones) but if it's an acid hammer it would be no good to me as it won't fit my augmentation.<br /><br />
+I understand that you are trying to address this pool dilution with maybe finding a way convert or reimburse us for our current weapons but when it IS time to release a new tier (and it will be some day even if it was determined that we are not ready for it yet) then this dilatation fact will come into play if option #1 has been chosen as the way to go.<br />
+</p><p>
+It is also not going to stop the best of the worst choices from dropping onto the corpse of my kills (see unlucky) or anyone elses and go well gee, that sucks, that no one is going to want this awesome weapon (like we say now for staff). That's because there is no way that 21 choices will ever all be made viable to the point where someone will play it and want said fantastic weapon.</p></blockquote>
+<p><a rel="nofollow" class="external text" href="http://forums.ac.turbine.com/showpost.php?p=603712&amp;postcount=182">Response</a>
+</p>
+<blockquote><p>You bring up good points about loot dilution, as did a few posters before you. While there are more raw options in this incarnation, there are some mitigating circumstances.<br /><br />
+</p><p>First, more weapons will be valuable to the player base as a whole. If a weapon has top damage and good spells (ie. Blooddrinker) then in this new system there is a much better chance someone will want it. While a top damage staff with Bloodthirst is currently not in high demand, a top damage Heavy Staff with Bloodthirst will be far more likely to be valuable in the new system.<br /><br />
+Second, players who are less concerned about concept can swap their Mastery to match a top weapon they found. There is a group of players that will gladly accept wielding a Staff, Dagger, Sword or Mace if it means have access to top damage. For these players finding a weapon is much easier, as it means getting a weapon from one of three pools. This also means that weapons you find that are top damage and have good spells are much more likely to sell and feeds back into the first point.
+<br /><br />
+In the end the number of weapons that will be valuable to the player base goes up dramatically in this system even if the weapon isn't good for a particular concept.
+<br /><br />
+Sev~
+<br /><br />
+</p><p>
+Edit: We have not revealed how difficult it will be to choose a new Mastery, but it will probably be similar to a respec of skills.</p></blockquote>
+<h3><span id="Can_I_move_my_weapon_augmentations_from_an_old_weapon_to_a_new_one.3F"></span><span class="mw-headline" id="Can_I_move_my_weapon_augmentations_from_an_old_weapon_to_a_new_one?">Can I move my weapon augmentations from an old weapon to a new one?</span></h3>
+<p>Original Post
+</p>
+<blockquote><p>Posted by BakuBaku<br />
+So whore alt currency now? Stock up on extra slayers before then? Grab extra bunny feet?</p></blockquote>
+<p><a rel="nofollow" class="external text" href="http://forums.ac.turbine.com/showpost.php?p=603834&amp;postcount=212">Response</a>
+</p>
+<blockquote><p>If we went with Option #1 and we had new weapons in all tiers of loot we would be looking at an option that would let players move imbues, slayers and mods from an old style weapon to a new weapon.<br />
+</p><p>We can't move tinks though. It's a technical limitation with how they were implemented.<br /><br />
+Sev~
+</p>
+</blockquote>
+<h3><span id="Do_I_need_to_get_all_my_quest_weapons_again.3F"></span><span class="mw-headline" id="Do_I_need_to_get_all_my_quest_weapons_again?">Do I need to get all my quest weapons again?</span></h3>
+<p>Original Post
+</p>
+<blockquote><p>Posted by BakuBaku<br />
+</p><p>Well whatever option wins...wins. Can't fight the poll.<br />
+Option 1 would be more appealing if I didn't have to find more weapons somehow. My current "top weapons" are gonna be mediocre and the grind beefing em up pointless. Maybe...if sword couldn't swing a dagger or a staff. Augs don't feel unique enough...but that's my opinion.<br />
+</p><p>
+What about existing weapons for quests? 12 years of questables goin down the potty? I don't see you guys updating every weapon/wand to reflect the changes come Feb...<br /></p></blockquote>
+<p><a rel="nofollow" class="external text" href="http://forums.ac.turbine.com/showpost.php?p=603842&amp;postcount=217">Response</a>
+</p>
+<blockquote><p>Quest weapons would under option #1 all be updated to reflect the changes, and existing quest weapons would inherit those changes because they are not mutated. We would release information about as many quest weapons as we could; particularly the quest weapons that currently are available in suites, so players could spent a couple of months getting the quest weapons that best serve their template.<br /><br />
+Sev~</p></blockquote></div><div id="catlinks" class="catlinks" data-mw="interface"><div id="mw-normal-catlinks" class="mw-normal-catlinks"><a class="acw-nolink">Category</a>: <ul><li><a href="/wiki/Category~3AUpdate_Notes.html" title="Category:Update Notes">Update Notes</a></li></ul></div></div><div class="visualClear"></div></div></div>
+		<div class="visualClear"></div>
+	</div>
+	<div id="column-one" >
+		<h2>Navigation menu</h2>
+		<div class="portlet" id="p-logo" role="banner">
+			<a href="/wiki/Home.html" class="mw-wiki-logo"></a>
+		</div>
+		<div id="sidebar">
+		<div role="navigation" class="portlet" id="p-navigation"><h3>Navigation</h3><div class="pBody"><ul><li><a class="acw-nolink">Home</a></li><li><a class="acw-nolink">Quests</a></li><li><a class="acw-nolink">Creatures</a></li><li><a class="acw-nolink">Items</a></li><li><a class="acw-nolink">Locations</a></li><li><a class="acw-nolink">Tailoring</a></li><li><a class="acw-nolink">Patches</a></li><li><a class="acw-nolink">Live Events</a></li><li><a class="acw-nolink">Getting Started</a></li></ul></div></div><div role="search" class="portlet" id="p-search"><h3><label for="searchInput">Search</label></h3><div class="pBody" id="searchBody"><form action="/search.html" id="searchform"><input type="search" name="q" id="searchInput" placeholder="Search page titles" autocomplete="off"> <input type="submit" class="searchButton" value="Go"></form><div id="acw-suggest"></div></div></div>
+		</div>
+		<a href="#sidebar" title="Jump to navigation"
+			class="menu-toggle" id="sidebar-toggle"></a>
+		<a href="#p-personal" title="user tools"
+			class="menu-toggle" id="p-personal-toggle"></a>
+		<a href="#globalWrapper" title="back to top"
+			class="menu-toggle" id="globalWrapper-toggle"></a>
+	</div>
+	<!-- end of the left (by default at least) column -->
+	<div class="visualClear"></div>
+	<div id="footer" role="contentinfo"><ul id="f-list"><li>Archived copy of the Asheron's Call Community Wiki (ACCW, formerly acpedia.org). Text written by the ACCW community and contributors; Asheron's Call is a trademark of its owners. Read-only archive.</li></ul></div>
+</div>
+<script src="/static/search.js" defer></script></body>
+</html>

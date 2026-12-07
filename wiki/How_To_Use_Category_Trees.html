@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html class="client-nojs" lang="en" dir="ltr">
+<head>
+<meta charset="UTF-8">
+<title>How To Use Category Trees - Asheron&#x27;s Call Community Wiki</title>
+<meta name="ResourceLoaderDynamicStyles" content="">
+<meta name="format-detection" content="telephone=no">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes, minimum-scale=0.25, maximum-scale=5.0">
+<link rel="stylesheet" href="/static/wiki.css"><link rel="icon" href="/favicon.ico"></head>
+<body class="mediawiki ltr sitedir-ltr ns-0 ns-subject page-How_To_Use_Category_Trees skin-monobook action-view"><div id="globalWrapper">
+	<div id="column-content">
+		<div id="content" class="mw-body" role="main"><a id="top"></a><h1 id="firstHeading" class="firstHeading mw-first-heading"><span class="mw-page-title-main">How To Use Category Trees</span></h1><div id="bodyContent" class="mw-body-content"><div id="siteSub">From Asheron&#x27;s Call Community Wiki</div><div id="contentSub"></div><div class="mw-content-ltr mw-parser-output" lang="en" dir="ltr"><table border="0" cellpadding="8" align="right">
+<tbody><tr>
+<td><div id="toc" class="toc" role="navigation" aria-labelledby="mw-toc-heading"><input type="checkbox" role="button" id="toctogglecheckbox" class="toctogglecheckbox" style="display:none" /><div class="toctitle" lang="en" dir="ltr"><h2 id="mw-toc-heading">Contents</h2><span class="toctogglespan"><label class="toctogglelabel" for="toctogglecheckbox"></label></span></div>
+<ul>
+<li class="toclevel-1 tocsection-1"><a href="#Usage"><span class="tocnumber">1</span> <span class="toctext">Usage</span></a>
+<ul>
+<li class="toclevel-2 tocsection-2"><a href="#The_&lt;categorytree&gt;_tag"><span class="tocnumber">1.1</span> <span class="toctext">The &lt;categorytree&gt; tag</span></a></li>
+<li class="toclevel-2 tocsection-3"><a href="#The_{{#categorytree}}_parser_function"><span class="tocnumber">1.2</span> <span class="toctext">The {{#categorytree}} parser function</span></a></li>
+<li class="toclevel-2 tocsection-4"><a href="#The_Special:CategoryTree_page"><span class="tocnumber">1.3</span> <span class="toctext">The Special:CategoryTree page</span></a></li>
+</ul>
+</li>
+</ul>
+</div>
+</td></tr>
+</tbody></table>
+<p><i><b>Related topics:</b> <a href="/wiki/Help~3AContents.html" title="Help:Contents">Help:Contents</a>, <a href="/wiki/Wiki_Markup_Reference.html" title="Wiki Markup Reference">Wiki Markup Reference</a>, <a href="/wiki/List_of_Categories.html" title="List of Categories">List of Categories</a></i>
+</p><p>A Category Tree provides a dynamic view of category structure as a tree. You can collapse or hide the branches of the tree and specify whether to display just categories, or also the individual pages within the categories. This function requires the <a class="external text" href="http://www.mediawiki.org/wiki/Extension:CategoryTree">CategoryTree Extension</a> be installed.
+</p>
+<h2><span class="mw-headline" id="Usage">Usage</span></h2>
+<p>CategoryTree can be used in three ways: 
+</p>
+<ul><li>directly on the category pages,</li>
+<li>as a "custom tag" (or "parser function") to show a category structure in-line on a wiki page,</li>
+<li>and as a special page.</li></ul>
+<p>The CategoryTree extension adds [+] "expand" widgets to the subcategories listed on category pages. If Javascript is disabled, those widgets takes you to the category page.
+</p>
+<h3><span id="The_.3Ccategorytree.3E_tag"></span><span class="mw-headline" id="The_&lt;categorytree&gt;_tag">The &lt;categorytree&gt; tag</span></h3>
+<p>Example (click + box to expand the example of the Help Category to the right):
+</p>
+<pre>&lt;categorytree mode=pages&gt;Help&lt;/categorytree&gt;
+</pre>
+<p>&lt;categorytree mode=pages depth=0 style="float:right; clear:right; margin-left:1ex; border:1px solid gray; padding:0.7ex; background-color:white;"&gt;Help&lt;/categorytree&gt;
+</p><p>The custom tag is called &lt;categorytree&gt;. For example, if you put &lt;categorytree&gt;Foo&lt;/categorytree&gt; on a wiki page, it will show the contents of category Foo as a dynamic tree on that page (see example to the right). <span id="options">The tag accepts the following attributes, using a HTML-like syntax</span>:
+</p>
+<dl><dt>mode</dt>
+<dd>determines which pages are shown in the tree. This may be overridden by the use of the <tt>namespaces</tt> option. Possible values:
+<dl><dt>categories</dt>
+<dd>show subcategories only (configuration constant <tt>CT_MODE_CATEGORIES</tt>)</dd>
+<dt>pages</dt>
+<dd>show subcategories and pages, except images (configuration constant <tt>CT_MODE_PAGES</tt>)</dd>
+<dt>all</dt>
+<dd>show all pages, subcategories, images, etc  (configuration constant <tt>CT_MODE_ALL</tt>)</dd>
+<dt>parents</dt>
+<dd>list parent categories instead of subcategories (configuration constant <tt>CT_MODE_PARENTS</tt>). This puts CategoryTree into "inverse" operation.</dd></dl></dd></dl>
+<dl><dt>depth</dt>
+<dd>determines how many levels of the tree are shown initially. Default is 1, 0 means only the root node. The maximum value depends on the mode specified, and on the $wgCategoryTreeMaxDepth option.</dd>
+<dt><s>onlyroot</s></dt>
+<dd>Deprecated as of July 2008: use <tt>depth="0"</tt> instead.</dd>
+<dt>hideroot</dt>
+<dd>set this to "on" to hide the "root" node of the tree, i.e. <tt>hideroot="on"</tt>. It will not display the category Foo in the example.</dd>
+<dt>hideprefix</dt>
+<dd>determines when the namespace prefix should be hidden from entries in the tree. Possible values are:
+<dl><dt>always</dt>
+<dd>always hide the prefix. Should be used only if all pages come from the same namespace (configuration constant <tt>CT_MODE_CT_HIDEPREFIX_ALWAYS</tt>).</dd>
+<dt>never</dt>
+<dd>never hide the namespace prefix, not even for categories (configuration constant <tt>CT_MODE_CT_HIDEPREFIX_NEVER</tt>).</dd>
+<dt>auto</dt>
+<dd>hide the namespace of categories, if only categories are shown, as with <tt>mode="categories"</tt> (configuration constant <tt>CT_MODE_CT_HIDEPREFIX_AUTO</tt>); This is equivalent to the old default behavior.</dd>
+<dt>categories</dt>
+<dd>always hide the namespace of categories, but show all other prefixes (configuration constant <tt>CT_MODE_CT_HIDEPREFIX_CATEGORIES</tt>). This is the new default behavior.</dd></dl></dd></dl>
+<dl><dt>showcount</dt>
+<dd>show the number of entries in subcategories. This is disabled per default for category trees inlined on pages, but enabled per default in category listings an on Special:CategoryTree.</dd>
+<dt>namespaces</dt>
+<dd>a list of namespaces from which pages should be shown in the tree. The entries in the list must be namespace names, separated by spaces. The main namespaces can be represented by "-" or "0". This overrides the <tt>mode</tt> option.</dd>
+<dt>class, style, id, <i>etc</i></dt>
+<dd>The &lt;categorytree&gt; tag supports all standard HTML attributes for block elements.</dd></dl>
+<h3><span id="The_.7B.7B.23categorytree.7D.7D_parser_function"></span><span class="mw-headline" id="The_{{#categorytree}}_parser_function">The {{#categorytree}} parser function</span></h3>
+<p>You can also use <i>parser function</i> syntax to place a category tree on a page. This works just like the &lt;categorytree&gt; tag, using a different syntax, e.g. <tt>{{#categorytree:Foo}}</tt>; options can be specified using the syntax for named template parameters, e.g. <tt>{{#categorytree:Foo|hideroot|mode=pages}}</tt>.
+</p><p>Using the parser function syntax has the advantage that it allows you to use magic words, templates and template parameters when specifying the category to show. Some examples:
+</p>
+<ul><li>Using a magic variable to show "this pages" category tree (may be useful on category description pages): <tt>{{#categorytree:{{PAGENAME}}}}</tt>.</li>
+<li>Using a template to specify the category: <tt>{{#categorytree:{{root category}}}}</tt> - the name of the root category would be defined by the contents of Template:Root_category.</li>
+<li>Using a template parameter to specify the category, when using CategoryTree inside a template: <tt>{{#categorytree:{{{1}}}}}</tt> in Template:Baz can be called using {{Baz|Foo}}</li></ul>
+<h3><span class="mw-headline" id="The_Special:CategoryTree_page">The Special:CategoryTree page</span></h3>
+<p>The special page is called <a class="acw-nolink">Special:CategoryTree</a>; there you can enter the name of a category and then browse its content.
+</p></div><div id="catlinks" class="catlinks" data-mw="interface"><div id="mw-normal-catlinks" class="mw-normal-catlinks"><a class="acw-nolink">Category</a>: <ul><li><a href="/wiki/Category~3AHelp.html" title="Category:Help">Help</a></li></ul></div></div><div class="visualClear"></div></div></div>
+		<div class="visualClear"></div>
+	</div>
+	<div id="column-one" >
+		<h2>Navigation menu</h2>
+		<div class="portlet" id="p-logo" role="banner">
+			<a href="/wiki/Home.html" class="mw-wiki-logo"></a>
+		</div>
+		<div id="sidebar">
+		<div role="navigation" class="portlet" id="p-navigation"><h3>Navigation</h3><div class="pBody"><ul><li><a class="acw-nolink">Home</a></li><li><a class="acw-nolink">Quests</a></li><li><a class="acw-nolink">Creatures</a></li><li><a class="acw-nolink">Items</a></li><li><a class="acw-nolink">Locations</a></li><li><a class="acw-nolink">Tailoring</a></li><li><a class="acw-nolink">Patches</a></li><li><a class="acw-nolink">Live Events</a></li><li><a class="acw-nolink">Getting Started</a></li></ul></div></div><div role="search" class="portlet" id="p-search"><h3><label for="searchInput">Search</label></h3><div class="pBody" id="searchBody"><form action="/search.html" id="searchform"><input type="search" name="q" id="searchInput" placeholder="Search page titles" autocomplete="off"> <input type="submit" class="searchButton" value="Go"></form><div id="acw-suggest"></div></div></div>
+		</div>
+		<a href="#sidebar" title="Jump to navigation"
+			class="menu-toggle" id="sidebar-toggle"></a>
+		<a href="#p-personal" title="user tools"
+			class="menu-toggle" id="p-personal-toggle"></a>
+		<a href="#globalWrapper" title="back to top"
+			class="menu-toggle" id="globalWrapper-toggle"></a>
+	</div>
+	<!-- end of the left (by default at least) column -->
+	<div class="visualClear"></div>
+	<div id="footer" role="contentinfo"><ul id="f-list"><li>Archived copy of the Asheron's Call Community Wiki (ACCW, formerly acpedia.org). Text written by the ACCW community and contributors; Asheron's Call is a trademark of its owners. Read-only archive.</li></ul></div>
+</div>
+<script src="/static/search.js" defer></script></body>
+</html>

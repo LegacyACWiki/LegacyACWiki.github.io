@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html class="client-nojs" lang="en" dir="ltr">
+<head>
+<meta charset="UTF-8">
+<title>Crafter NPC Template - Asheron&#x27;s Call Community Wiki</title>
+<meta name="ResourceLoaderDynamicStyles" content="">
+<meta name="format-detection" content="telephone=no">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes, minimum-scale=0.25, maximum-scale=5.0">
+<link rel="stylesheet" href="/static/wiki.css"><link rel="icon" href="/favicon.ico"></head>
+<body class="mediawiki ltr sitedir-ltr ns-0 ns-subject page-Crafter_NPC_Template skin-monobook action-view"><div id="globalWrapper">
+	<div id="column-content">
+		<div id="content" class="mw-body" role="main"><a id="top"></a><h1 id="firstHeading" class="firstHeading mw-first-heading"><span class="mw-page-title-main">Crafter NPC Template</span></h1><div id="bodyContent" class="mw-body-content"><div id="siteSub">From Asheron&#x27;s Call Community Wiki</div><div id="contentSub"></div><div class="mw-content-ltr mw-parser-output" lang="en" dir="ltr"><table border="0" cellpadding="8" align="right">
+<tbody><tr>
+<td><div id="toc" class="toc" role="navigation" aria-labelledby="mw-toc-heading"><input type="checkbox" role="button" id="toctogglecheckbox" class="toctogglecheckbox" style="display:none" /><div class="toctitle" lang="en" dir="ltr"><h2 id="mw-toc-heading">Contents</h2><span class="toctogglespan"><label class="toctogglelabel" for="toctogglecheckbox"></label></span></div>
+<ul>
+<li class="toclevel-1 tocsection-1"><a href="#Wiki_Code"><span class="tocnumber">1</span> <span class="toctext">Wiki Code</span></a></li>
+<li class="toclevel-1 tocsection-2"><a href="#Example"><span class="tocnumber">2</span> <span class="toctext">Example</span></a></li>
+</ul>
+</div>
+</td></tr>
+</tbody></table>
+<p><i><b>Related topics:</b> <a href="/wiki/Page_Templates.html" title="Page Templates">Page Templates</a>, <a href="/wiki/NPCs.html" title="NPCs">NPCs</a>, <a href="/wiki/Quest_NPC_Template.html" title="Quest NPC Template">Quest NPC Template</a>, <a href="/wiki/Shopkeeper_NPC_Template.html" title="Shopkeeper NPC Template">Shopkeeper NPC Template</a>, <a class="acw-nolink">{{NPC}}</a>, <a class="acw-nolink">{{Intro}}</a>, <a class="acw-nolink">{{Crafter Table}}</a>, <a class="acw-nolink">{{Crafter Item}}</a></i>
+</p><p>Use this template for Crafter NPCs that exchange trophies, hides, or other items for xp, pyreals or crafted items. Use an in game screen shot (ideally 300x400 pixels) and append "Live" to the name. For example, Gillian the Poacher Live.jpg. Place an image of the in game stats panel using just the name (e.g., Gillian the Poacher.jpg) on the Talk page for future reference.
+</p>
+<ul><li>Leave blank any items that do not apply.</li>
+<li>The page will automatically be categorized as an NPC. Add any additional categories as appropriate, for example <a href="/wiki/Category~3ACrafter.html" title="Category:Crafter">Crafter</a> (included in code below), <a href="/wiki/Category~3AQuest_NPC.html" title="Category:Quest NPC">Librarian</a> or <a href="/wiki/Category~3AQuest_NPC.html" title="Category:Quest NPC">Translator</a>.</li>
+<li>Patch introduced, related quests, and updated should be wiki linked (double brackets).</li>
+<li>If there is no live image indicated or if it is "Live.jpg" then a temporary image will be displayed.</li>
+<li>For each trophy or item the crafter accepts, use a new <a class="acw-nolink">{{Crafter Item}}</a> to list each within the <a class="acw-nolink">{{Crafter Table}}</a>. If the items accepted belong to a larger class of items add a link to the table, for example <code>See Also = [[Trophies]]</code>.</li>
+<li>If the Crafter returns more than a single item as a reward, additional items and a quantity can optionally be specified (see the bottom of the code below).</li></ul>
+<h2><span class="mw-headline" id="Wiki_Code">Wiki Code</span></h2><p>
+&lt;section begin=CrafterNPC /&gt;</p><pre style="width:auto; overflow:auto">{{Intro
+ | Patch Introduced = 
+ |   Related Quests = 
+ |          Updated = 
+}}
+{{NPC
+ |         Name = 
+ |   Live Image =  Live.jpg
+ |         Race = 
+ |        Title = 
+ |       Status = Non-Player Killer
+ |        Level = 
+ |     Strength = 
+ |    Endurance = 
+ | Coordination = 
+ |    Quickness = 
+ |        Focus = 
+ |         Self = 
+ |       Health = 
+ |      Stamina = 
+ |         Mana = 
+ |     Location = 
+}}
+== Notes ==
+* Route: 
+== Crafter Turn Ins ==
+{{Crafter Table
+ |   See Also = 
+ | Table Rows =
+{{Crafter Item
+ | Turn In Item = 
+ |   Experience = 
+ |      Pyreals = 
+ |  Reward Item = 
+}}
+{{Crafter Item
+ | Turn In Item = 
+ |   Experience = 
+ |      Pyreals = 
+ |  Reward Item = 
+}}
+{{Crafter Item
+ |  Turn In Item = 
+ |   Turn In Qty = 
+ |    Experience = 
+ |       Pyreals = 
+ |   Reward Item = 
+ |    Reward Qty = 
+}}
+{{Crafter Item
+ |  Turn In Item = 
+ |    Experience = 
+ |       Pyreals = 
+ |   Reward Item = 
+ |    Reward Qty = 
+ | Reward Item 2 = 
+ |  Reward 2 Qty = 
+ | Reward Item 3 = 
+ |  Reward 3 Qty = 
+ | Reward Item 4 = 
+ |  Reward 4 Qty = 
+}}
+}}
+== Lore &amp; Dialog ==
+&lt;font color=darkgoldenrod&gt;
+&lt;/font&gt;
+== Update History ==
+{{Update History|
+Patch Name
+*&#160;??
+}}
+[[Category:Crafter]]
+</pre><p>&lt;section end=CrafterNPC /&gt;
+</p><h2><span class="mw-headline" id="Example">Example</span></h2>
+<p>See <a href="/wiki/Gillian_the_Poacher.html" title="Gillian the Poacher">Gillian the Poacher</a> for the results of the example code below:
+</p>
+<pre style="width:auto; overflow:auto">{{Intro
+ | Patch Introduced = [[Spring's Sorrows]]
+ | Related Quests = 
+ | Updated = [[The Child of Daralet]], [[The Slumbering Giant]]
+}}
+{{NPC
+ |         Name = Gillian the Poacher
+ |   Live Image = Gillian the Poacher Live.jpg
+ |         Race = Female Aluvian
+ |        Title = Trophy Collector
+ |       Status = Non-Player Killer
+ |        Level = 45
+ |     Strength = 150
+ |    Endurance = 150
+ | Coordination = 150
+ |    Quickness = 150
+ |        Focus = 90
+ |         Self = 50
+ |       Health = 155
+ |      Stamina = 250
+ |         Mana = 50
+ |     Location = 66.3N 49.9E in [[Bandit Castle]]
+}}
+== Notes ==
+* Route: Take Mountain Shortcut at 34.9N 56.0E in Arwic, run due east and then take the Bandit Castle Portal at 42.4N 60.5E. The castle is just north of the drop on the hill at 66.5N 50.0E. 
+* As Gillian the Hunter, she is responsible for the text of the [[Book of Seasons]].
+== Crafter Turn Ins ==
+{{Crafter Table
+ |   See Also = [[Trophies by Creature#Wisp]]
+ | Table Rows =
+{{Crafter Item
+ | Turn In Item = Glowing Wisp Heart
+ |   Experience = 7,500xp
+ |      Pyreals = 
+ |  Reward Item = Dark Heart
+}}
+{{Crafter Item
+ | Turn In Item = Large Ursuin Hide with Head
+ |   Experience = 2,500xp
+ |      Pyreals = 
+ |  Reward Item = Ursuin Rug
+}}
+{{Crafter Item
+ | Turn In Item = Pulsating Wisp Heart
+ |   Experience = 5,000xp
+ |      Pyreals = 
+ |  Reward Item = Essence Flare
+}}
+{{Crafter Item
+ | Turn In Item = Sickly Wisp Heart
+ |   Experience = 1,000xp
+ |      Pyreals = 
+ |  Reward Item = Essence Flicker
+}}
+}}
+== Lore &amp; Dialog ==
+* See [[Book of Seasons]].
+&lt;font color=darkgoldenrod&gt;Gillian the Poacher tells you, "Hello, my name's Gillian!  Do you know of any good places to hunt creatures?  I'm looking for standard leather crafter items, plus some wisp hearts, if you find them. Also, if you bring me the hide of an Ursuin Slasher I can make you a comfy Ursuin hide rug."&lt;/font&gt;&lt;br&gt;
+&lt;font color=darkgoldenrod&gt;Gillian the Poacher tells you, "Hello, my name's Gillian!  Do you know of any good places to hunt creatures?  I'm looking for standard leather crafter items, plus some wisp hearts, if you find them. Also, if you bring me the hide of an Ursuin Slasher I can make you a comfy Ursuin hide rug."&lt;/font&gt;&lt;br&gt;
+&lt;font color=darkgoldenrod&gt;Gillian the Poacher tells you, "Did you know that some creatures change along with the seasons?  It makes for prime hunting all year round!"&lt;/font&gt;&lt;br&gt;
+&lt;font color=darkgoldenrod&gt;Gillian the Poacher tells you, "It seems like Dereth is going downhill pretty rapidly.  That's why I'm up here in the Bandit Castle.  After its all over, we'll pick up the pieces."&lt;/font&gt;&lt;br&gt;
+[[Category:Crafter]]
+</pre></div><div id="catlinks" class="catlinks" data-mw="interface"><div id="mw-normal-catlinks" class="mw-normal-catlinks"><a class="acw-nolink">Category</a>: <ul><li><a href="/wiki/Category~3APage_Template.html" title="Category:Page Template">Page Template</a></li></ul></div></div><div class="visualClear"></div></div></div>
+		<div class="visualClear"></div>
+	</div>
+	<div id="column-one" >
+		<h2>Navigation menu</h2>
+		<div class="portlet" id="p-logo" role="banner">
+			<a href="/wiki/Home.html" class="mw-wiki-logo"></a>
+		</div>
+		<div id="sidebar">
+		<div role="navigation" class="portlet" id="p-navigation"><h3>Navigation</h3><div class="pBody"><ul><li><a class="acw-nolink">Home</a></li><li><a class="acw-nolink">Quests</a></li><li><a class="acw-nolink">Creatures</a></li><li><a class="acw-nolink">Items</a></li><li><a class="acw-nolink">Locations</a></li><li><a class="acw-nolink">Tailoring</a></li><li><a class="acw-nolink">Patches</a></li><li><a class="acw-nolink">Live Events</a></li><li><a class="acw-nolink">Getting Started</a></li></ul></div></div><div role="search" class="portlet" id="p-search"><h3><label for="searchInput">Search</label></h3><div class="pBody" id="searchBody"><form action="/search.html" id="searchform"><input type="search" name="q" id="searchInput" placeholder="Search page titles" autocomplete="off"> <input type="submit" class="searchButton" value="Go"></form><div id="acw-suggest"></div></div></div>
+		</div>
+		<a href="#sidebar" title="Jump to navigation"
+			class="menu-toggle" id="sidebar-toggle"></a>
+		<a href="#p-personal" title="user tools"
+			class="menu-toggle" id="p-personal-toggle"></a>
+		<a href="#globalWrapper" title="back to top"
+			class="menu-toggle" id="globalWrapper-toggle"></a>
+	</div>
+	<!-- end of the left (by default at least) column -->
+	<div class="visualClear"></div>
+	<div id="footer" role="contentinfo"><ul id="f-list"><li>Archived copy of the Asheron's Call Community Wiki (ACCW, formerly acpedia.org). Text written by the ACCW community and contributors; Asheron's Call is a trademark of its owners. Read-only archive.</li></ul></div>
+</div>
+<script src="/static/search.js" defer></script></body>
+</html>

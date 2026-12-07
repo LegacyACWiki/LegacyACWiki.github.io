@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html class="client-nojs" lang="en" dir="ltr">
+<head>
+<meta charset="UTF-8">
+<title>Forum:Reference Footnotes (An Adventurer Mar 2009) - Asheron&#x27;s Call Community Wiki</title>
+<meta name="ResourceLoaderDynamicStyles" content="">
+<meta name="format-detection" content="telephone=no">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes, minimum-scale=0.25, maximum-scale=5.0">
+<link rel="stylesheet" href="/static/wiki.css"><link rel="icon" href="/favicon.ico"></head>
+<body class="mediawiki ltr sitedir-ltr ns-110 ns-subject page-Forum_Reference_Footnotes__An_Adventurer_Mar_2009_ skin-monobook action-view"><div id="globalWrapper">
+	<div id="column-content">
+		<div id="content" class="mw-body" role="main"><a id="top"></a><h1 id="firstHeading" class="firstHeading mw-first-heading"><span class="mw-page-title-namespace">Forum</span><span class="mw-page-title-separator">:</span><span class="mw-page-title-main">Reference Footnotes (An Adventurer Mar 2009)</span></h1><div id="bodyContent" class="mw-body-content"><div id="siteSub">From Asheron&#x27;s Call Community Wiki</div><div id="contentSub"></div><div class="mw-content-ltr mw-parser-output" lang="en" dir="ltr"><div class="forumheader" style="margin-bottom: .25em">
+<table style="background-color:inherit;">
+<tbody><tr>
+<td><b>Forums:</b> <a href="/wiki/Forum~3AIndex.html" title="Forum:Index">Index</a> <b>→</b>
+</td>
+<td>
+<table style="background-color:inherit;">
+<tbody><tr>
+<td><a href="/wiki/Forum~3AGeneral.html" title="Forum:General">General</a>
+</td></tr></tbody></table>
+</td>
+<td><b>→</b> Reference Footnotes (An Adventurer Mar 2009)
+</td></tr></tbody></table></div>
+<p><br />
+</p>
+<dl><dd><table border="0" cellpadding="0" cellspacing="0" class="toccolours" style="float:none; padding: 5px 5px 5px 5px;">
+<tbody><tr>
+<td>
+<p><i><b>To:</b> Tlosk</i><br />
+Hey, I have a request for a wiki template. I'd like a simple template that I can use for the footnotes I made for lore articles. I just added my initial footnotes to the <a href="/wiki/Timeline_of_Auberean.html" title="Timeline of Auberean">Timeline of Auberean</a> I'm working on, and it was a +3,123 edit. I am using the following code to make footnotes (You'll have to edit to see it):
+</p>
+<pre><sup><a class="acw-nolink">[1]</a></sup>
+</pre>
+<p>I'd like to just have something simple like:
+</p>
+<pre>{{Footnote|1}} or {{FN|1}} or {{Ref|1}}
+</pre>
+<p>Do you think you could put this together? --<a class="acw-nolink">An Adventurer</a> 13:48, 6 March 2009 (CST)
+</p>
+</td></tr></tbody></table></dd></dl>
+<dl><dd><dl><dd><table border="0" cellpadding="0" cellspacing="0" class="toccolours" style="float:none; padding: 5px 5px 5px 5px;">
+<tbody><tr>
+<td>
+<p><i><b>To:</b> An Adventurer</i><br />
+You can now use wikipedia style footnotes by enclosing the link or reference in ref tags, then placing &lt;references/&gt; where you want the footnotes to appear. Clicking on any footnote number will automatically take you to that reference and highlight it. Numbering is automatic so inserting additional footnotes will automatically renumber any existing footnotes given the order they appear on the page. If a footnote is referenced more than once, add a name parameter the first time it's used (for example &lt;ref name=loot&gt;[[Loot]]&lt;/ref&gt;), then each time you use it again use &lt;ref name=loot/&gt;. All such uses will link to the same footnote number, and the footnote itself will link back to all uses (names have to be a single word with no spaces).
+</p><p>For example:
+</p>
+<pre>...Deru Trees.&lt;ref name=Knight&gt;2008/08 [[Ancient Powers]] - [[The Blessed Trees]]&lt;/ref&gt;
+...sun and stars.&lt;ref&gt;1999/11 [[Release]] - [[Microsoft Zone Archive/Asheron's Lore/The Mysterious Portals Archive/The Advocate Towers|The Advocate Towers]]&lt;/ref&gt;
+...across the world.&lt;ref&gt;2008/08 [[Ancient Powers]] - [[The Blessed Trees]]&lt;/ref&gt;
+...Deru Trees.&lt;ref name=Knight/&gt;
+----
+&lt;references/&gt;
+</pre>
+<p>will display as:
+</p><p>The Falatacot diverge into two branches: the Dark Falatacot, dealing in the power of undeath and corruption in service to the Old Ones; and the Light Falatacot, working to protect what they consider to be worshipful spirits - the Deru Trees.<sup id="cite&#95;ref-Knight&#95;1-0" class="reference"><a href="#cite_note-Knight-1"><span class="cite-bracket">&#91;</span>1<span class="cite-bracket">&#93;</span></a></sup>
+</p><p>Primordial gods struggle with evil shadow creatures. After a long contest that exhausted their powers, the gods banish the shadows into the earth by creating the sun and stars.<sup id="cite&#95;ref-2" class="reference"><a href="#cite_note-2"><span class="cite-bracket">&#91;</span>2<span class="cite-bracket">&#93;</span></a></sup>  
+</p><p>The <a href="/wiki/Deru_Tree.html" title="Deru Tree">Deru Trees</a> are created by the Light and they drive the Living Dark below, allowing life to spread across the world.<sup id="cite&#95;ref-3" class="reference"><a href="#cite_note-3"><span class="cite-bracket">&#91;</span>3<span class="cite-bracket">&#93;</span></a></sup>
+</p><p>The Falatacot diverge into two branches: the Dark Falatacot, dealing in the power of undeath and corruption in service to the Old Ones; and the Light Falatacot, working to protect what they consider to be worshipful spirits - the Deru Trees.<sup id="cite&#95;ref-Knight&#95;1-1" class="reference"><a href="#cite_note-Knight-1"><span class="cite-bracket">&#91;</span>1<span class="cite-bracket">&#93;</span></a></sup>
+</p>
+<hr />
+<div class="mw-references-wrap"><ol class="references">
+<li id="cite&#95;note-Knight-1"><span class="mw-cite-backlink">↑ <sup><a href="#cite_ref-Knight_1-0">1.0</a></sup> <sup><a href="#cite_ref-Knight_1-1">1.1</a></sup></span> <span class="reference-text">2008/08 <a href="/wiki/Ancient_Powers.html" title="Ancient Powers">Ancient Powers</a> - <a href="/wiki/Knight_Test.html" title="Knight Test">Knight Test</a></span>
+</li>
+<li id="cite&#95;note-2"><span class="mw-cite-backlink"><a href="#cite_ref-2">↑</a></span> <span class="reference-text">1999/11 <a href="/wiki/Release.html" title="Release">Release</a> - <a href="/wiki/Microsoft_Zone_Archive/Asheron&#x27;s_Lore/The_Mysterious_Portals_Archive/The_Advocate_Towers.html" title="Microsoft Zone Archive/Asheron&#39;s Lore/The Mysterious Portals Archive/The Advocate Towers">The Advocate Towers</a></span>
+</li>
+<li id="cite&#95;note-3"><span class="mw-cite-backlink"><a href="#cite_ref-3">↑</a></span> <span class="reference-text">2008/08 <a href="/wiki/Ancient_Powers.html" title="Ancient Powers">Ancient Powers</a> - <a href="/wiki/The_Blessed_Trees.html" title="The Blessed Trees">The Blessed Trees</a></span>
+</li>
+</ol></div>
+</td></tr></tbody></table></dd></dl></dd></dl></div><div id="catlinks" class="catlinks" data-mw="interface"><div id="mw-normal-catlinks" class="mw-normal-catlinks"><a class="acw-nolink">Category</a>: <ul><li><a href="/wiki/Category~3AGeneral.html" title="Category:General">General</a></li></ul></div></div><div class="visualClear"></div></div></div>
+		<div class="visualClear"></div>
+	</div>
+	<div id="column-one" >
+		<h2>Navigation menu</h2>
+		<div class="portlet" id="p-logo" role="banner">
+			<a href="/wiki/Home.html" class="mw-wiki-logo"></a>
+		</div>
+		<div id="sidebar">
+		<div role="navigation" class="portlet" id="p-navigation"><h3>Navigation</h3><div class="pBody"><ul><li><a class="acw-nolink">Home</a></li><li><a class="acw-nolink">Quests</a></li><li><a class="acw-nolink">Creatures</a></li><li><a class="acw-nolink">Items</a></li><li><a class="acw-nolink">Locations</a></li><li><a class="acw-nolink">Tailoring</a></li><li><a class="acw-nolink">Patches</a></li><li><a class="acw-nolink">Live Events</a></li><li><a class="acw-nolink">Getting Started</a></li></ul></div></div><div role="search" class="portlet" id="p-search"><h3><label for="searchInput">Search</label></h3><div class="pBody" id="searchBody"><form action="/search.html" id="searchform"><input type="search" name="q" id="searchInput" placeholder="Search page titles" autocomplete="off"> <input type="submit" class="searchButton" value="Go"></form><div id="acw-suggest"></div></div></div>
+		</div>
+		<a href="#sidebar" title="Jump to navigation"
+			class="menu-toggle" id="sidebar-toggle"></a>
+		<a href="#p-personal" title="user tools"
+			class="menu-toggle" id="p-personal-toggle"></a>
+		<a href="#globalWrapper" title="back to top"
+			class="menu-toggle" id="globalWrapper-toggle"></a>
+	</div>
+	<!-- end of the left (by default at least) column -->
+	<div class="visualClear"></div>
+	<div id="footer" role="contentinfo"><ul id="f-list"><li>Archived copy of the Asheron's Call Community Wiki (ACCW, formerly acpedia.org). Text written by the ACCW community and contributors; Asheron's Call is a trademark of its owners. Read-only archive.</li></ul></div>
+</div>
+<script src="/static/search.js" defer></script></body>
+</html>

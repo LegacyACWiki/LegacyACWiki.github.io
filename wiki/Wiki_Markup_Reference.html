@@ -1,0 +1,543 @@
+<!DOCTYPE html>
+<html class="client-nojs" lang="en" dir="ltr">
+<head>
+<meta charset="UTF-8">
+<title>Wiki Markup Reference - Asheron&#x27;s Call Community Wiki</title>
+<meta name="ResourceLoaderDynamicStyles" content="">
+<meta name="format-detection" content="telephone=no">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes, minimum-scale=0.25, maximum-scale=5.0">
+<link rel="stylesheet" href="/static/wiki.css"><link rel="icon" href="/favicon.ico"></head>
+<body class="mediawiki ltr sitedir-ltr ns-0 ns-subject page-Wiki_Markup_Reference skin-monobook action-view"><div id="globalWrapper">
+	<div id="column-content">
+		<div id="content" class="mw-body" role="main"><a id="top"></a><h1 id="firstHeading" class="firstHeading mw-first-heading"><span class="mw-page-title-main">Wiki Markup Reference</span></h1><div id="bodyContent" class="mw-body-content"><div id="siteSub">From Asheron&#x27;s Call Community Wiki</div><div id="contentSub"></div><div class="mw-content-ltr mw-parser-output" lang="en" dir="ltr"><p>If you find new markup that you need to use, please add it for future reference.
+</p>
+<div id="toc" class="toc" role="navigation" aria-labelledby="mw-toc-heading"><input type="checkbox" role="button" id="toctogglecheckbox" class="toctogglecheckbox" style="display:none" /><div class="toctitle" lang="en" dir="ltr"><h2 id="mw-toc-heading">Contents</h2><span class="toctogglespan"><label class="toctogglelabel" for="toctogglecheckbox"></label></span></div>
+<ul>
+<li class="toclevel-1 tocsection-1"><a href="#Text"><span class="tocnumber">1</span> <span class="toctext">Text</span></a></li>
+<li class="toclevel-1 tocsection-2"><a href="#Links"><span class="tocnumber">2</span> <span class="toctext">Links</span></a>
+<ul>
+<li class="toclevel-2 tocsection-3"><a href="#External_Links"><span class="tocnumber">2.1</span> <span class="toctext">External Links</span></a></li>
+<li class="toclevel-2 tocsection-4"><a href="#Internal_Links"><span class="tocnumber">2.2</span> <span class="toctext">Internal Links</span></a></li>
+</ul>
+</li>
+<li class="toclevel-1 tocsection-5"><a href="#Lists"><span class="tocnumber">3</span> <span class="toctext">Lists</span></a>
+<ul>
+<li class="toclevel-2 tocsection-6"><a href="#Unordered_Lists"><span class="tocnumber">3.1</span> <span class="toctext">Unordered Lists</span></a></li>
+<li class="toclevel-2 tocsection-7"><a href="#Numbered_Lists"><span class="tocnumber">3.2</span> <span class="toctext">Numbered Lists</span></a></li>
+<li class="toclevel-2 tocsection-8"><a href="#Nested_Lists"><span class="tocnumber">3.3</span> <span class="toctext">Nested Lists</span></a></li>
+</ul>
+</li>
+<li class="toclevel-1 tocsection-9"><a href="#Indentation,_Alignment,_and_Spacing"><span class="tocnumber">4</span> <span class="toctext">Indentation, Alignment, and Spacing</span></a></li>
+<li class="toclevel-1 tocsection-10"><a href="#Special_Wiki_Code"><span class="tocnumber">5</span> <span class="toctext">Special Wiki Code</span></a>
+<ul>
+<li class="toclevel-2 tocsection-11"><a href="#Signing_Comments"><span class="tocnumber">5.1</span> <span class="toctext">Signing Comments</span></a></li>
+<li class="toclevel-2 tocsection-12"><a href="#What_Links_Here"><span class="tocnumber">5.2</span> <span class="toctext">What Links Here</span></a></li>
+<li class="toclevel-2 tocsection-13"><a href="#Search"><span class="tocnumber">5.3</span> <span class="toctext">Search</span></a></li>
+</ul>
+</li>
+<li class="toclevel-1 tocsection-14"><a href="#Magic_Words"><span class="tocnumber">6</span> <span class="toctext">Magic Words</span></a>
+<ul>
+<li class="toclevel-2 tocsection-15"><a href="#HTML_Characters"><span class="tocnumber">6.1</span> <span class="toctext">HTML Characters</span></a></li>
+<li class="toclevel-2 tocsection-16"><a href="#Variables"><span class="tocnumber">6.2</span> <span class="toctext">Variables</span></a></li>
+</ul>
+</li>
+<li class="toclevel-1 tocsection-17"><a href="#CSS_Elements"><span class="tocnumber">7</span> <span class="toctext">CSS Elements</span></a></li>
+<li class="toclevel-1 tocsection-18"><a href="#Miscellaneous"><span class="tocnumber">8</span> <span class="toctext">Miscellaneous</span></a></li>
+</ul>
+</div>
+<h2><span class="mw-headline" id="Text">Text</span></h2>
+<table border="0" cellpadding="4">
+<tbody><tr>
+<td>
+<pre>'''Bold Text'''
+</pre>
+</td>
+<td><b>Bold Text</b>
+</td></tr>
+<tr>
+<td>
+<pre>''Italics Text''
+</pre>
+</td>
+<td><i>Italics Text</i>
+</td></tr>
+<tr>
+<td>
+<pre>'''''Bold Italics Text'''''
+</pre>
+</td>
+<td><i><b>Bold Italics Text</b></i>
+</td></tr>
+<tr>
+<td>
+<pre>&lt;big&gt;Big Text&lt;/big&gt;
+</pre>
+</td>
+<td><big>Big Text</big>
+</td></tr>
+<tr>
+<td>
+<pre>&lt;small&gt;Small Text&lt;/small&gt;
+</pre>
+</td>
+<td><small>Small Text</small>
+</td></tr>
+<tr>
+<td>
+<pre>&lt;span style="font-size: xx-large"&gt;xx-large Text&lt;/span&gt;
+</pre>
+</td>
+<td><span style="font-size: xx-large">xx-large Text</span>
+</td></tr>
+<tr>
+<td>
+<pre>&lt;span style="font-size: x-large"&gt;x-large Text&lt;/span&gt;
+</pre>
+</td>
+<td><span style="font-size: x-large">x-large Text</span>
+</td></tr>
+<tr>
+<td>
+<pre>&lt;span style="font-size: large"&gt;large Text&lt;/span&gt;
+</pre>
+</td>
+<td><span style="font-size: large">large Text</span>
+</td></tr>
+<tr>
+<td>
+<pre>&lt;span style="font-size: x-small"&gt;x-small Text&lt;/span&gt;
+</pre>
+</td>
+<td><span style="font-size: x-small">x-small Text</span>
+</td></tr>
+<tr>
+<td>
+<pre>&lt;span style="font-size: xx-small"&gt;xx-small Text&lt;/span&gt;
+</pre>
+</td>
+<td><span style="font-size: xx-small">xx-small Text</span>
+</td></tr>
+<tr>
+<td>
+<pre>&lt;strike&gt;Stricken Text&lt;/strike&gt;
+</pre>
+</td>
+<td><strike>Stricken Text</strike>
+</td></tr>
+<tr>
+<td>
+<pre>&lt;u&gt;Underlined Text&lt;/u&gt;
+</pre>
+</td>
+<td><u>Underlined Text</u>
+</td></tr>
+<tr>
+<td>
+<pre>Super&lt;sup&gt;Script&lt;/sup&gt;
+</pre>
+</td>
+<td>Super<sup>Script</sup>
+</td></tr>
+<tr>
+<td>
+<pre>Sub&lt;sub&gt;Script&lt;/sub&gt;
+</pre>
+</td>
+<td>Sub<sub>Script</sub>
+</td></tr>
+<tr>
+<td>
+<pre>&lt;tt&gt;Teletype text&lt;/tt&gt;
+</pre>
+</td>
+<td><tt>Teletype text</tt>
+</td></tr>
+<tr>
+<td>
+<pre>&lt;span style="font-variant:
+small-caps"&gt;small caps&lt;/span&gt;
+</pre>
+</td>
+<td><span style="font-variant:small-caps">small caps</span>
+</td></tr>
+<tr>
+<td>
+<pre>&lt;font color=red&gt;Red Text&lt;/font&gt;
+</pre>
+</td>
+<td><font color="red">Red Text</font>
+</td></tr>
+<tr>
+<td>
+<pre>&lt;font color=#00FF00&gt;Green Text&lt;/font&gt;
+</pre>
+</td>
+<td><font color="#00FF00">Green Text</font>
+</td></tr>
+<tr>
+<td>
+<pre>{{lc:Lower Case}}
+</pre>
+</td>
+<td>lower case
+</td></tr>
+<tr>
+<td>
+<pre>{{uc:Upper Case}}
+</pre>
+</td>
+<td>UPPER CASE
+</td></tr>
+<tr>
+<td>
+<pre>{{ucfirst:first letter upper case}}
+</pre>
+</td>
+<td>First letter upper case
+</td></tr>
+<tr>
+<td>
+<pre>{{lcfirst:FIRST LETTER LOWER CASE}}
+</pre>
+</td>
+<td>fIRST LETTER LOWER CASE
+</td></tr>
+</tbody></table>
+<h2><span class="mw-headline" id="Links">Links</span></h2>
+<h3><span class="mw-headline" id="External_Links">External Links</span></h3>
+<p><a rel="nofollow" class="external autonumber" href="http://ac.turbine.com/">[1]</a>
+</p><p><a rel="nofollow" class="external text" href="http://ac.turbine.com/">Turbine</a>
+</p>
+<h3><span class="mw-headline" id="Internal_Links">Internal Links</span></h3>
+<p><a href="/wiki/Armor.html" title="Armor">Armor</a>
+</p><p><a href="/wiki/Armor.html" title="Armor"> Link to Armor</a>
+</p><p><a href="/wiki/Category~3AArmor.html" title="Category:Armor">Category:Armor</a>
+</p><p><a class="acw-nolink"> What Links Here</a>
+</p><p><span class="plainlinks"><a rel="nofollow" class="external text" href="http://localhost:8080/wiki/File:Icon.png">Image:Icon.png</a></span> (internal link, no redirect symbol)
+</p>
+<h2><span class="mw-headline" id="Lists">Lists</span></h2>
+<h3><span class="mw-headline" id="Unordered_Lists">Unordered Lists</span></h3>
+<ul><li>Item A</li>
+<li>Item B</li>
+<li>Item C</li></ul>
+<h3><span class="mw-headline" id="Numbered_Lists">Numbered Lists</span></h3>
+<ol><li>First Item</li>
+<li>Second Item</li>
+<li>Third Item</li></ol>
+<h3><span class="mw-headline" id="Nested_Lists">Nested Lists</span></h3>
+<p>Putting an unordered list within a numbered list:
+</p>
+<ol><li>Numbered List 1</li>
+<li>Numbered List 2
+<ul><li>Unordered List A</li>
+<li>Unordered List B</li></ul></li>
+<li>Numbered List 3</li></ol>
+<h2><span id="Indentation.2C_Alignment.2C_and_Spacing"></span><span class="mw-headline" id="Indentation,_Alignment,_and_Spacing">Indentation, Alignment, and Spacing</span></h2>
+<center>Centered text</center>
+<dl><dd>Single Indentation</dd></dl>
+<dl><dd><dl><dd>Double Indentation</dd></dl></dd></dl>
+<dl><dd><dl><dd><dl><dd>Triple Indentation</dd></dl></dd></dl></dd></dl>
+<dl><dt>Definition List Term</dt>
+<dd>Definition List Definition</dd></dl>
+<h2><span class="mw-headline" id="Special_Wiki_Code">Special Wiki Code</span></h2>
+<h3><span class="mw-headline" id="Signing_Comments">Signing Comments</span></h3>
+<p>It's helpful to sign comments made on disscussion/talk pages so later on we know who left the comment and when it was made. Clicking the Signature button on the edit toolbar will automatically insert wiki code that will be translated into a link to your user page and the current time when you click the Save Page button. Alternatively you can insert the code yourself:
+</p>
+<pre>--~~~~
+</pre>
+<h3><span class="mw-headline" id="What_Links_Here">What Links Here</span></h3>
+<p>You can create a hard link to the Whatlinkshere function. Use either a particular article name, or you can use a variable. The primary benefit to using a whatlinkshere function as opposed to just listing items, is in the future when more items are added to the wiki, a whatlinkshere will automatically reflect the new additions. A static list will depend on being correctly updated, something that may or may not happen.
+</p>
+<pre>[[:Special:Whatlinkshere/Pack (White)|Vendors that sell White Packs.]]
+[[:Special:Whatlinkshere/{{PAGENAME}}|Variable]]
+</pre>
+<h3><span class="mw-headline" id="Search">Search</span></h3>
+<p>You can create a wiki link to a search for a particular term or variable. For example to create a link that searches for the term <a class="acw-nolink">Geomancy</a>:
+</p>
+<pre>[[:Special:Search/Geomancy|Geomancy]]
+</pre>
+<p>For more than one word, separate terms with +, such as:
+</p>
+<pre>[[:Special:Search/Fire+Cold]]
+</pre>
+<p>You can also use <a class="mw-selflink-fragment" href="#Variables">variables</a> such as:
+</p>
+<pre>[[:Special:Search/{{PAGENAME}}|Article]]
+</pre>
+<p>Note that a search term that exactly matches the name of an existing article will resolve to that article, not a search.
+</p>
+<h2><span class="mw-headline" id="Magic_Words">Magic Words</span></h2>
+<table border="1" cellpadding="3" cellspacing="0">
+<tbody><tr>
+<th bgcolor="#F0F0F0">Word
+</th>
+<th bgcolor="#F0F0F0">Description
+</th></tr>
+<tr>
+<td>__NOTOC__
+</td>
+<td>Hides ToC on the current page.
+</td></tr>
+<tr>
+<td>__FORCETOC__
+</td>
+<td>Forces the table of contents to appear.
+</td></tr>
+<tr>
+<td>__TOC__
+</td>
+<td>Places a ToC here (overriding any __NOTOC__). Multiple ToCs are no longer supported. If __TOC__ is used multiple times, only the first occurrence causes a ToC to appear.
+</td></tr>
+<tr>
+<td>
+<p>{|align=right cellpadding=10<br />
+| __TOC__<br />
+|}
+</p>
+</td>
+<td>Place the table of contents into a floating table on the right side, in other words the table of contents appears the same, just to the right side with text flowing normally alongside on the left. You can adjust the alignment, cellpadding (whitespace around the ToC), color, etc if desired. For simple usage, you can use <a class="acw-nolink">{{RightToC}}</a>.
+</td></tr>
+<tr>
+<td>__NOEDITSECTION__
+</td>
+<td>Hides the edit links beside headings. Also, will no longer automatically edit only one section at a time when double- or right-clicking a heading (if you have that feature enabled in your preferences)
+</td></tr>
+<tr>
+<td>__NEWSECTIONLINK__
+</td>
+<td>[MW1.7+] Gives a "+"-link next to the edit-tab to make a new section on a non-talk page (post-a-comment feature).
+</td></tr>
+<tr>
+<td>__NOCONTENTCONVERT__<br />__NOCC__
+</td>
+<td>Don't perform the content language conversion (character and phase) in article display; for example, Chinese zh with zh_cn, zh_tw, zh_sg, zh_hk.
+</td></tr>
+<tr>
+<td>__NOGALLERY__
+</td>
+<td>[MW1.7+] This magic word allows images in category pages to be displayed as inline links instead of gallery.
+</td></tr>
+<tr>
+<td>__NOTITLECONVERT__<br />__NOTC__
+</td>
+<td>Like __NOCC__ but affecting article title only.
+</td></tr>
+<tr>
+<td>__END__
+</td>
+<td>Allows for trailing whitespace to be included in the page save (does not seem to work anymore).
+</td></tr>
+<tr>
+<td>__START__
+</td>
+<td>This magic word has no effect but an ID in MagicWord.php (MAG_START).
+</td></tr>
+<tr>
+<td>__HIDDENCAT__
+</td>
+<td>When placed anywhere on a category page, this magic word causes that category not to appear in the horizontal box near the bottom of every member page. See Help:Category#Hidden_categories for further detail.
+</td></tr>
+</tbody></table>
+<h3><span class="mw-headline" id="HTML_Characters">HTML Characters</span></h3>
+<p>Some characters are either reserved in HTML or are special characters used by the wiki parser engine. To display these characters while sidestepping their special uses you can use special codes.
+</p>
+<table border="1" cellpadding="5" cellspacing="0">
+<tbody><tr>
+<th bgcolor="#F0F0F0">Character
+</th>
+<th bgcolor="#F0F0F0">Code
+</th>
+<th bgcolor="#F0F0F0">Description
+</th></tr>
+<tr>
+<td>"</td>
+<td><code>&amp;quot;</code></td>
+<td>quotation mark
+</td></tr>
+<tr>
+<td>'</td>
+<td><code>&amp;apos;</code></td>
+<td>apostrophe
+</td></tr>
+<tr>
+<td>&amp;</td>
+<td><code>&amp;amp;</code></td>
+<td>ampersand
+</td></tr>
+<tr>
+<td>&lt;</td>
+<td><code>&amp;lt;</code></td>
+<td>less-than
+</td></tr>
+<tr>
+<td>&gt;</td>
+<td><code>&amp;gt;</code></td>
+<td>greater-than
+</td></tr>
+<tr>
+<td>&#169;</td>
+<td><code>&amp;copy;</code></td>
+<td>copyright
+</td></tr>
+<tr>
+<td>&#160;</td>
+<td>&amp;nbsp;</td>
+<td><a rel="nofollow" class="external text" href="http://en.wikipedia.org/wiki/Non-breaking_space">non-breaking space</a>
+</td></tr>
+<tr>
+<td>&#32;</td>
+<td><code>&amp;#32;</code></td>
+<td>space
+</td></tr>
+<tr>
+<td>!</td>
+<td><code>&amp;#33;</code></td>
+<td>exclamation mark
+</td></tr>
+<tr>
+<td>"</td>
+<td><code>&amp;#34;</code></td>
+<td>quotation mark
+</td></tr>
+<tr>
+<td>#</td>
+<td><code>&amp;#35;</code></td>
+<td>number sign
+</td></tr>
+<tr>
+<td>$</td>
+<td><code>&amp;#36;</code></td>
+<td>dollar sign
+</td></tr>
+<tr>
+<td>%</td>
+<td><code>&amp;#37;</code></td>
+<td>percent sign
+</td></tr>
+<tr>
+<td>&amp;</td>
+<td><code>&amp;#38;</code></td>
+<td>ampersand
+</td></tr>
+<tr>
+<td>'</td>
+<td><code>&amp;#39;</code></td>
+<td>apostrophe
+</td></tr>
+<tr>
+<td>(</td>
+<td><code>&amp;#40;</code></td>
+<td>left parenthesis
+</td></tr>
+<tr>
+<td>)</td>
+<td><code>&amp;#41;</code></td>
+<td>right parenthesis
+</td></tr>
+<tr>
+<td>*</td>
+<td><code>&amp;#42;</code></td>
+<td>asterisk
+</td></tr>
+<tr>
+<td>+</td>
+<td><code>&amp;#43;</code></td>
+<td>plus sign
+</td></tr>
+<tr>
+<td>:</td>
+<td><code>&amp;#58;</code></td>
+<td>colon
+</td></tr>
+<tr>
+<td>;</td>
+<td><code>&amp;#59;</code></td>
+<td>semicolon
+</td></tr>
+<tr>
+<td>[</td>
+<td><code>&amp;#91;</code></td>
+<td>left square bracket
+</td></tr>
+<tr>
+<td>\</td>
+<td><code>&amp;#92;</code></td>
+<td>backslash
+</td></tr>
+<tr>
+<td>]</td>
+<td><code>&amp;#93;</code></td>
+<td>right square bracket
+</td></tr>
+<tr>
+<td>&#123;</td>
+<td><code>&amp;#123;</code></td>
+<td>left curly brace
+</td></tr>
+<tr>
+<td>&#124;</td>
+<td><code>&amp;#124;</code></td>
+<td>vertical bar
+</td></tr>
+<tr>
+<td>&#125;</td>
+<td><code>&amp;#125;</code></td>
+<td>right curly brace
+</td></tr>
+<tr>
+<td>~</td>
+<td><code>&amp;#126;</code></td>
+<td>tilde
+</td></tr>
+</tbody></table>
+<h3><span class="mw-headline" id="Variables">Variables</span></h3>
+<p><i>See <a class="external text" href="http://www.mediawiki.org/wiki/Help:Magic_words">MediaWiki.org</a> for an exhaustive list.</i>
+</p>
+<pre>{{PAGENAME}} - Name of the article where the variable is used.
+{{FULLPAGENAME}} - Name of the article where the variable is used including the namespace if any.
+                   For example, "File:Image.jpg", "MediaWiki:Sidebar", and "Creatures". The 
+                   PAGENAME variable would by contrast give "Image.jpg", "Sidebar", and "Creatures".
+{{PAGESINCATEGORY:categoryname}} - Total number of pages in the category specified. This is 
+                                   an expensive function and should not be used many times on 
+                                   the same page.
+</pre>
+<h2><span class="mw-headline" id="CSS_Elements">CSS Elements</span></h2>
+<ol><li>When one to four values can be specified they are top, right, bottom, and left. If one value is given, it will be applied to all four, for two to three values any missing values will take the value of their opposite.</li>
+<li>For possible color values, see <a href="/wiki/Color_Chart.html" title="Color Chart">Color Chart</a>.</li></ol>
+<ul><li><b>clear: &lt;value&gt;</b> - <font color="#808080">clear: right</font> - Values can be none, left, right, or both and specifies whether an element allows floating elements to its sides.</li>
+<li><b>border: &lt;value&gt;</b> - <font color="#808080">border: 2px dotted #808080</font> - Specify the width, style, and color (any or all) for all four borders. To specify the properties of an individual border see below.
+<ul><li><b>border-color: &lt;value&gt;</b> - <font color="#808080">border-color: #F0F0F0 #303030 #F0F0F0 #303030</font> - Specify one to four color values, top, right, bottom, and left.</li>
+<li><b>border-style: &lt;value&gt;</b> - <font color="#808080">border-style: dashed</font> - Value can be none, dotted, dashed, solid, double, groove, ridge, inset, outset. Specify one to four color values, top, right, bottom, and left.</li>
+<li><b>border-width: &lt;value&gt;</b> - <font color="#808080">border-width: 3px</font> - The value can be thin, medium, thick, or a numeric value. Specify one to four values, top, right, bottom, and left.</li></ul></li>
+<li><b>float: &lt;value&gt;</b> - <font color="#808080">float: left</font> - Values can be left, right, or none and allow text to wrap (or not) around the element.</li>
+<li><b>font-family: &lt;family-name&gt;</b> - <font color="#808080">font-family: Courier</font> - Use the font name.</li>
+<li><b>font-size: &lt;value&gt;</b> - <font color="#808080">font-size: large</font> - Values can be xx-small, x-small, small, medium,  large, x-large, xx-large, larger, smaller, a length, or a percentage.</li>
+<li><b>margin: &lt;value&gt;</b> - <font color="#808080">margin: 5px</font> - Values can be a length a percentage, or auto and specifies the margins of an element. Specify one to four values, top, right, bottom, and left.</li>
+<li><b>padding: &lt;value&gt;</b> - <font color="#808080">padding: 10px</font> - Values can be a length or a percentage and specifies the amount of space between a border and the content of an element. Specify one to four values, top, right, bottom, and left.</li></ul>
+<h2><span class="mw-headline" id="Miscellaneous">Miscellaneous</span></h2>
+<ul><li>Horizontal lines</li></ul>
+<pre>&lt;hr style="background-color:red;" /&gt;
+</pre></div><div id="catlinks" class="catlinks" data-mw="interface"><div id="mw-normal-catlinks" class="mw-normal-catlinks"><a class="acw-nolink">Category</a>: <ul><li><a href="/wiki/Category~3AHelp.html" title="Category:Help">Help</a></li></ul></div></div><div class="visualClear"></div></div></div>
+		<div class="visualClear"></div>
+	</div>
+	<div id="column-one" >
+		<h2>Navigation menu</h2>
+		<div class="portlet" id="p-logo" role="banner">
+			<a href="/wiki/Home.html" class="mw-wiki-logo"></a>
+		</div>
+		<div id="sidebar">
+		<div role="navigation" class="portlet" id="p-navigation"><h3>Navigation</h3><div class="pBody"><ul><li><a class="acw-nolink">Home</a></li><li><a class="acw-nolink">Quests</a></li><li><a class="acw-nolink">Creatures</a></li><li><a class="acw-nolink">Items</a></li><li><a class="acw-nolink">Locations</a></li><li><a class="acw-nolink">Tailoring</a></li><li><a class="acw-nolink">Patches</a></li><li><a class="acw-nolink">Live Events</a></li><li><a class="acw-nolink">Getting Started</a></li></ul></div></div><div role="search" class="portlet" id="p-search"><h3><label for="searchInput">Search</label></h3><div class="pBody" id="searchBody"><form action="/search.html" id="searchform"><input type="search" name="q" id="searchInput" placeholder="Search page titles" autocomplete="off"> <input type="submit" class="searchButton" value="Go"></form><div id="acw-suggest"></div></div></div>
+		</div>
+		<a href="#sidebar" title="Jump to navigation"
+			class="menu-toggle" id="sidebar-toggle"></a>
+		<a href="#p-personal" title="user tools"
+			class="menu-toggle" id="p-personal-toggle"></a>
+		<a href="#globalWrapper" title="back to top"
+			class="menu-toggle" id="globalWrapper-toggle"></a>
+	</div>
+	<!-- end of the left (by default at least) column -->
+	<div class="visualClear"></div>
+	<div id="footer" role="contentinfo"><ul id="f-list"><li>Archived copy of the Asheron's Call Community Wiki (ACCW, formerly acpedia.org). Text written by the ACCW community and contributors; Asheron's Call is a trademark of its owners. Read-only archive.</li></ul></div>
+</div>
+<script src="/static/search.js" defer></script></body>
+</html>

@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html class="client-nojs" lang="en" dir="ltr">
+<head>
+<meta charset="UTF-8">
+<title>Mediawiki 1.14 Changes - Asheron&#x27;s Call Community Wiki</title>
+<meta name="ResourceLoaderDynamicStyles" content="">
+<meta name="format-detection" content="telephone=no">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes, minimum-scale=0.25, maximum-scale=5.0">
+<link rel="stylesheet" href="/static/wiki.css"><link rel="icon" href="/favicon.ico"></head>
+<body class="mediawiki ltr sitedir-ltr ns-0 ns-subject page-Mediawiki_1_14_Changes skin-monobook action-view"><div id="globalWrapper">
+	<div id="column-content">
+		<div id="content" class="mw-body" role="main"><a id="top"></a><h1 id="firstHeading" class="firstHeading mw-first-heading"><span class="mw-page-title-main">Mediawiki 1.14 Changes</span></h1><div id="bodyContent" class="mw-body-content"><div id="siteSub">From Asheron&#x27;s Call Community Wiki</div><div id="contentSub"></div><div class="mw-content-ltr mw-parser-output" lang="en" dir="ltr"><table border="0" cellpadding="8" align="right">
+<tbody><tr>
+<td><div id="toc" class="toc" role="navigation" aria-labelledby="mw-toc-heading"><input type="checkbox" role="button" id="toctogglecheckbox" class="toctogglecheckbox" style="display:none" /><div class="toctitle" lang="en" dir="ltr"><h2 id="mw-toc-heading">Contents</h2><span class="toctogglespan"><label class="toctogglelabel" for="toctogglecheckbox"></label></span></div>
+<ul>
+<li class="toclevel-1 tocsection-1"><a href="#Change_Highlights"><span class="tocnumber">1</span> <span class="toctext">Change Highlights</span></a>
+<ul>
+<li class="toclevel-2 tocsection-2"><a href="#New_Help_Pages"><span class="tocnumber">1.1</span> <span class="toctext">New Help Pages</span></a></li>
+<li class="toclevel-2 tocsection-3"><a href="#Images"><span class="tocnumber">1.2</span> <span class="toctext">Images</span></a></li>
+</ul>
+</li>
+<li class="toclevel-1 tocsection-4"><a href="#Unexpected_Behavior"><span class="tocnumber">2</span> <span class="toctext">Unexpected Behavior</span></a></li>
+</ul>
+</div>
+</td></tr>
+</tbody></table>
+<h2><span class="mw-headline" id="Change_Highlights">Change Highlights</span></h2>
+<ul><li>Search bar is now higher so always on screen and has drop down suggestions.</li>
+<li>Many new options available on <a class="acw-nolink">Special Pages</a>.
+<ul><li><a class="acw-nolink">Special:MultiCategorySearch</a> - Search for items that belong to multiple categories (and don't belong to others). For example find weapons that are Bonded and have Biting Strike.</li>
+<li><a class="acw-nolink">User Edit Count</a> - Returns a breakdown of a user's edits. See <a href="/wiki/How_To_Use_Edit_Count.html" title="How To Use Edit Count">How To Use Edit Count</a> for in-line use.</li></ul></li></ul>
+<h3><span class="mw-headline" id="New_Help_Pages">New Help Pages</span></h3>
+<ul><li><a href="/wiki/How_To_Use_Category_Trees.html" title="How To Use Category Trees">How To Use Category Trees</a></li>
+<li><a href="/wiki/How_To_Use_Variables.html" title="How To Use Variables">How To Use Variables</a></li>
+<li><a href="/wiki/How_To_Use_Autoincrement.html" title="How To Use Autoincrement">How To Use Autoincrement</a></li>
+<li><a href="/wiki/How_To_Use_Edit_Count.html" title="How To Use Edit Count">How To Use Edit Count</a></li></ul>
+<h3><span class="mw-headline" id="Images">Images</span></h3>
+<ul><li>While Image: will still work, start using File: instead. In image galleries it is the same, either File: or Image: will work.</li>
+<li>Images no longer automatically redirect when #Redirect[[]] is placed on the image's page. Therefore it is no longer necessary to put it there (no point anymore). To use an image as a redirect, add <code>|link=Page Name</code> as a parameter. Note that for icons this will be automatically included in templates that use icons, you will only need to do this if you are directly specifying an image. The <tt><a class="acw-nolink">{{Icon}}</a></tt> template will be updated and can also be used for this. On pages that are terminal (for the icon for a Pyreal mote, <a href="/wiki/Pyreal_Mote.html" title="Pyreal Mote">Pyreal Mote</a> is the terminal page) icons should not redirect, but should go to their image file page (<a href="/images/6/6c/Pyreal_Mote_Icon.png" title="File:Pyreal Mote Icon.png">File:Pyreal Mote Icon.png</a>.</li></ul>
+<h2><span class="mw-headline" id="Unexpected_Behavior">Unexpected Behavior</span></h2>
+<p><i>Describe here, if noncosmetic and needs immediate attention please leave a message on <a class="acw-nolink">Tlosk's talk page</a>.</i>
+</p>
+<ul><li>Sidebar below bottom of page on <a class="acw-nolink">Template:Map Point</a>.
+<ul><li>Update: Markup issue isolated to that page, not indicative of a larger problem.</li></ul></li>
+<li>Some search items, for example "Axe" display no results in search.
+<ul><li>Update: The search table has been refreshed and should work for all terms again.</li></ul></li>
+<li>Broken pages: <a href="/wiki/Drudge_Scrying_Orb.html" title="Drudge Scrying Orb">Drudge Scrying Orb</a>
+<ul><li>Update: There are problems with the revision table between about Nov 7th, 2008 and Dec 14th, 2008 and any pages that were last updated during that period won't display. I'm working on a fix now to repair it. Please post if you find any pages that are not displaying and were last updated on a date outside that range.
+<ul><li>Update: The table has been successfully repaired, if you come across a broken page, click History, click on the most recent (top most) version, click edit and save. (Before the repair any versions in the affected date range would come up empty).</li></ul></li></ul></li>
+<li>Icons - All old icons of the form icon.png or icon.PNG are being converted to Icon.png. Also icon displays that are not part of a formal template are being replaced with <tt><a class="acw-nolink">{{Icon}}</a></tt>, <tt><a class="acw-nolink">{{Icon Bullet}}</a></tt>, or <tt><a class="acw-nolink">{{Item Table}}</a></tt> so that they automatically redirect (now that redirects saved on image pages do not do so automatically anymore). Due to the large number  of icons this will take a while and you may see pages with the icons appearing in bad shape in the meantime. (They should all be updated within a day or two.)
+<ul><li>Update: The number of instances has proven resistant to a mass replace, so if you see a page with a broken image link feel free to edit it (changing icon to Icon). Work is in progress on cleaning them up manually.</li></ul></li></ul></div><div id="catlinks" class="catlinks" data-mw="interface"><div id="mw-normal-catlinks" class="mw-normal-catlinks"><a class="acw-nolink">Category</a>: <ul><li><a href="/wiki/Category~3AHelp.html" title="Category:Help">Help</a></li></ul></div></div><div class="visualClear"></div></div></div>
+		<div class="visualClear"></div>
+	</div>
+	<div id="column-one" >
+		<h2>Navigation menu</h2>
+		<div class="portlet" id="p-logo" role="banner">
+			<a href="/wiki/Home.html" class="mw-wiki-logo"></a>
+		</div>
+		<div id="sidebar">
+		<div role="navigation" class="portlet" id="p-navigation"><h3>Navigation</h3><div class="pBody"><ul><li><a class="acw-nolink">Home</a></li><li><a class="acw-nolink">Quests</a></li><li><a class="acw-nolink">Creatures</a></li><li><a class="acw-nolink">Items</a></li><li><a class="acw-nolink">Locations</a></li><li><a class="acw-nolink">Tailoring</a></li><li><a class="acw-nolink">Patches</a></li><li><a class="acw-nolink">Live Events</a></li><li><a class="acw-nolink">Getting Started</a></li></ul></div></div><div role="search" class="portlet" id="p-search"><h3><label for="searchInput">Search</label></h3><div class="pBody" id="searchBody"><form action="/search.html" id="searchform"><input type="search" name="q" id="searchInput" placeholder="Search page titles" autocomplete="off"> <input type="submit" class="searchButton" value="Go"></form><div id="acw-suggest"></div></div></div>
+		</div>
+		<a href="#sidebar" title="Jump to navigation"
+			class="menu-toggle" id="sidebar-toggle"></a>
+		<a href="#p-personal" title="user tools"
+			class="menu-toggle" id="p-personal-toggle"></a>
+		<a href="#globalWrapper" title="back to top"
+			class="menu-toggle" id="globalWrapper-toggle"></a>
+	</div>
+	<!-- end of the left (by default at least) column -->
+	<div class="visualClear"></div>
+	<div id="footer" role="contentinfo"><ul id="f-list"><li>Archived copy of the Asheron's Call Community Wiki (ACCW, formerly acpedia.org). Text written by the ACCW community and contributors; Asheron's Call is a trademark of its owners. Read-only archive.</li></ul></div>
+</div>
+<script src="/static/search.js" defer></script></body>
+</html>

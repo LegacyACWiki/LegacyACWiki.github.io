@@ -1,0 +1,459 @@
+<!DOCTYPE html>
+<html class="client-nojs" lang="en" dir="ltr">
+<head>
+<meta charset="UTF-8">
+<title>Combat - Asheron&#x27;s Call Community Wiki</title>
+<meta name="ResourceLoaderDynamicStyles" content="">
+<meta name="format-detection" content="telephone=no">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes, minimum-scale=0.25, maximum-scale=5.0">
+<link rel="stylesheet" href="/static/wiki.css"><link rel="icon" href="/favicon.ico"></head>
+<body class="mediawiki ltr sitedir-ltr ns-0 ns-subject page-Combat skin-monobook action-view"><div id="globalWrapper">
+	<div id="column-content">
+		<div id="content" class="mw-body" role="main"><a id="top"></a><h1 id="firstHeading" class="firstHeading mw-first-heading"><span class="mw-page-title-main">Combat</span></h1><div id="bodyContent" class="mw-body-content"><div id="siteSub">From Asheron&#x27;s Call Community Wiki</div><div id="contentSub"></div><div class="mw-content-ltr mw-parser-output" lang="en" dir="ltr"><table cellpadding="3" cellspacing="3" align="center" style="width:62%; border:1px solid #aaaaaa; background:#F0F0F0;">
+<tbody><tr>
+<td align="right" style="width:12%;"><i><b>Main game topics:</b></i>
+</td>
+<td style="width:50%;"><a href="/wiki/Category~3AGetting_Started.html" title="Category:Getting Started">Getting Started</a> | <b><a href="/wiki/Category~3AGameplay.html" title="Category:Gameplay">Gameplay</a></b> | <a href="/wiki/Category~3APlayer_Character.html" title="Category:Player Character">Player Character</a> | <a href="/wiki/Items.html" title="Items">Items</a> | <a href="/wiki/Category~3AWorld.html" title="Category:World">World</a> | <a href="/wiki/Patches.html" title="Patches">Patches</a> | <a href="/wiki/Live_Event.html" class="mw-redirect" title="Live Events">Live Events</a>
+</td></tr>
+<tr>
+<td align="right" style="width:12%;"><i><b>Sub-topics:</b></i>
+</td>
+<td style="width:50%;"><a class="mw-selflink selflink">Combat</a> | <a href="/wiki/Crafting.html" title="Crafting">Crafting</a> | <a href="/wiki/Game_Mechanics.html" title="Game Mechanics">Game Mechanics</a> | <a href="/wiki/Grouping.html" title="Grouping">Grouping</a> | <a href="/wiki/Hobbies.html" title="Hobbies">Hobbies</a> | <a href="/wiki/Housing.html" title="Housing">Housing</a> | <a href="/wiki/Magic.html" title="Magic">Magic</a> | <a href="/wiki/Player_Versus_Player.html" title="Player Versus Player">Player Versus Player</a> | <a href="/wiki/Trading.html" title="Trading">Trading</a> | <a href="/wiki/Travelling.html" title="Travelling">Travelling</a>
+</td></tr></tbody></table>
+<p><br />
+</p>
+<table border="0" align="right" cellpadding="8" style="float:right">
+<tbody><tr>
+<td align="center">
+<table border="4" cellpadding="0" cellspacing="0" style="color:#FFFF00">
+<tbody><tr>
+<td><span class="mw-default-size" typeof="mw:File"><a href="/images/4/4d/Combat_Exemplar.jpg" class="mw-file-description"><img src="/images/4/4d/Combat_Exemplar.jpg" width="200" height="200" class="mw-file-element" /></a></span>
+</td></tr></tbody></table>
+</td></tr>
+<tr>
+<td align="center">
+<div id="toc" class="toc" role="navigation" aria-labelledby="mw-toc-heading"><input type="checkbox" role="button" id="toctogglecheckbox" class="toctogglecheckbox" style="display:none" /><div class="toctitle" lang="en" dir="ltr"><h2 id="mw-toc-heading">Contents</h2><span class="toctogglespan"><label class="toctogglelabel" for="toctogglecheckbox"></label></span></div>
+<ul>
+<li class="toclevel-1 tocsection-1"><a href="#Interface"><span class="tocnumber">1</span> <span class="toctext">Interface</span></a>
+<ul>
+<li class="toclevel-2 tocsection-2"><a href="#Peace_mode"><span class="tocnumber">1.1</span> <span class="toctext">Peace mode</span></a></li>
+<li class="toclevel-2 tocsection-3"><a href="#Combat_mode"><span class="tocnumber">1.2</span> <span class="toctext">Combat mode</span></a></li>
+</ul>
+</li>
+<li class="toclevel-1 tocsection-4"><a href="#Offense"><span class="tocnumber">2</span> <span class="toctext">Offense</span></a>
+<ul>
+<li class="toclevel-2 tocsection-5"><a href="#Skills"><span class="tocnumber">2.1</span> <span class="toctext">Skills</span></a>
+<ul>
+<li class="toclevel-3 tocsection-6"><a href="#Primary_Combat_Skills"><span class="tocnumber">2.1.1</span> <span class="toctext">Primary Combat Skills</span></a></li>
+<li class="toclevel-3 tocsection-7"><a href="#Secondary_Combat_Skills"><span class="tocnumber">2.1.2</span> <span class="toctext">Secondary Combat Skills</span></a></li>
+</ul>
+</li>
+<li class="toclevel-2 tocsection-8"><a href="#Telling_Blows"><span class="tocnumber">2.2</span> <span class="toctext">Telling Blows</span></a></li>
+<li class="toclevel-2 tocsection-9"><a href="#Modifiers"><span class="tocnumber">2.3</span> <span class="toctext">Modifiers</span></a>
+<ul>
+<li class="toclevel-3 tocsection-10"><a href="#Modifiers_by_Combat_Type"><span class="tocnumber">2.3.1</span> <span class="toctext">Modifiers by Combat Type</span></a>
+<ul>
+<li class="toclevel-4 tocsection-11"><a href="#Melee"><span class="tocnumber">2.3.1.1</span> <span class="toctext">Melee</span></a></li>
+<li class="toclevel-4 tocsection-12"><a href="#Ranged"><span class="tocnumber">2.3.1.2</span> <span class="toctext">Ranged</span></a></li>
+<li class="toclevel-4 tocsection-13"><a href="#Magic"><span class="tocnumber">2.3.1.3</span> <span class="toctext">Magic</span></a></li>
+</ul>
+</li>
+<li class="toclevel-3 tocsection-14"><a href="#Weapon_Variance"><span class="tocnumber">2.3.2</span> <span class="toctext">Weapon Variance</span></a></li>
+<li class="toclevel-3 tocsection-15"><a href="#Weapon_Rending"><span class="tocnumber">2.3.3</span> <span class="toctext">Weapon Rending</span></a></li>
+<li class="toclevel-3 tocsection-16"><a href="#Critical_Hits"><span class="tocnumber">2.3.4</span> <span class="toctext">Critical Hits</span></a></li>
+<li class="toclevel-3 tocsection-17"><a href="#Character_Rating"><span class="tocnumber">2.3.5</span> <span class="toctext">Character Rating</span></a></li>
+</ul>
+</li>
+<li class="toclevel-2 tocsection-18"><a href="#Attack_Speed"><span class="tocnumber">2.4</span> <span class="toctext">Attack Speed</span></a></li>
+<li class="toclevel-2 tocsection-19"><a href="#Maneuvers"><span class="tocnumber">2.5</span> <span class="toctext">Maneuvers</span></a>
+<ul>
+<li class="toclevel-3 tocsection-20"><a href="#Charge_Attacks"><span class="tocnumber">2.5.1</span> <span class="toctext">Charge Attacks</span></a></li>
+<li class="toclevel-3 tocsection-21"><a href="#Power_bar_maneuvers"><span class="tocnumber">2.5.2</span> <span class="toctext">Power bar maneuvers</span></a>
+<ul>
+<li class="toclevel-4 tocsection-22"><a href="#Recklessness"><span class="tocnumber">2.5.2.1</span> <span class="toctext">Recklessness</span></a></li>
+</ul>
+</li>
+<li class="toclevel-3 tocsection-23"><a href="#Attack_height"><span class="tocnumber">2.5.3</span> <span class="toctext">Attack height</span></a>
+<ul>
+<li class="toclevel-4 tocsection-24"><a href="#Body_Zones"><span class="tocnumber">2.5.3.1</span> <span class="toctext">Body Zones</span></a></li>
+<li class="toclevel-4 tocsection-25"><a href="#Dirty_Fighting"><span class="tocnumber">2.5.3.2</span> <span class="toctext">Dirty Fighting</span></a></li>
+</ul>
+</li>
+<li class="toclevel-3 tocsection-26"><a href="#Sneak_Attacks"><span class="tocnumber">2.5.4</span> <span class="toctext">Sneak Attacks</span></a></li>
+</ul>
+</li>
+<li class="toclevel-2 tocsection-27"><a href="#Stamina_loss"><span class="tocnumber">2.6</span> <span class="toctext">Stamina loss</span></a></li>
+</ul>
+</li>
+<li class="toclevel-1 tocsection-28"><a href="#Defense"><span class="tocnumber">3</span> <span class="toctext">Defense</span></a>
+<ul>
+<li class="toclevel-2 tocsection-29"><a href="#Skills_2"><span class="tocnumber">3.1</span> <span class="toctext">Skills</span></a></li>
+<li class="toclevel-2 tocsection-30"><a href="#Resisting_Telling_Blows"><span class="tocnumber">3.2</span> <span class="toctext">Resisting Telling Blows</span></a></li>
+<li class="toclevel-2 tocsection-31"><a href="#Modifiers_2"><span class="tocnumber">3.3</span> <span class="toctext">Modifiers</span></a>
+<ul>
+<li class="toclevel-3 tocsection-32"><a href="#Character_Rating_2"><span class="tocnumber">3.3.1</span> <span class="toctext">Character Rating</span></a></li>
+</ul>
+</li>
+<li class="toclevel-2 tocsection-33"><a href="#Maneuvers_2"><span class="tocnumber">3.4</span> <span class="toctext">Maneuvers</span></a>
+<ul>
+<li class="toclevel-3 tocsection-34"><a href="#Counterattacks"><span class="tocnumber">3.4.1</span> <span class="toctext">Counterattacks</span></a></li>
+</ul>
+</li>
+<li class="toclevel-2 tocsection-35"><a href="#Body_Zones_and_Armor_Protection"><span class="tocnumber">3.5</span> <span class="toctext">Body Zones and Armor Protection</span></a></li>
+<li class="toclevel-2 tocsection-36"><a href="#Shields"><span class="tocnumber">3.6</span> <span class="toctext">Shields</span></a></li>
+<li class="toclevel-2 tocsection-37"><a href="#Life_Magic_and_Natural_Resistances"><span class="tocnumber">3.7</span> <span class="toctext">Life Magic and Natural Resistances</span></a></li>
+<li class="toclevel-2 tocsection-38"><a href="#Stamina_loss_2"><span class="tocnumber">3.8</span> <span class="toctext">Stamina loss</span></a></li>
+</ul>
+</li>
+<li class="toclevel-1 tocsection-39"><a href="#Death,_resurrection_and_vitae"><span class="tocnumber">4</span> <span class="toctext">Death, resurrection and vitae</span></a></li>
+<li class="toclevel-1 tocsection-40"><a href="#See_also"><span class="tocnumber">5</span> <span class="toctext">See also</span></a></li>
+<li class="toclevel-1 tocsection-41"><a href="#Images"><span class="tocnumber">6</span> <span class="toctext">Images</span></a></li>
+</ul>
+</div>
+</td></tr></tbody></table>
+<dl><dd><i>This page largely covers the melee and ranged modes of combat. For magical combat, see the <a href="/wiki/Magic.html" title="Magic">Magic</a> article.</i></dd></dl>
+<p><b>Combat</b> is the use of combat skills to defeat <a href="/wiki/Creatures.html" title="Creatures">Creatures</a> when hunting or completing <a href="/wiki/Quests.html" title="Quests">Quests</a>. It is how you ultimately earn experience and <a href="/wiki/Luminance.html" title="Luminance">Luminance</a> to improve your <a href="/wiki/Category~3APlayer_Character.html" class="mw-redirect" title="Player Character">Character</a>.
+</p>
+<h2><span class="mw-headline" id="Interface">Interface</span></h2>
+<h3><span class="mw-headline" id="Peace_mode">Peace mode</span></h3>
+<p><span typeof="mw:File"><a href="/images/4/47/Peace_Mode.png" class="mw-file-description"><img src="/images/thumb/4/47/Peace_Mode.png/40px-Peace_Mode.png" width="40" height="42" class="mw-file-element" /></a></span>
+</p><p>Peace mode is the state you're in when the dove button is shown on the interface and you're not in a combat stance. In this mode you can perform <a href="/wiki/Trading.html#Secure_Trade" class="mw-redirect" title="Secure Trade">Secure Trades</a>, carry out all <a href="/wiki/Crafting.html" title="Crafting">Crafting</a> actions and <a href="/wiki/Healing_(Skill).html" class="mw-redirect" title="Healing">heal</a> yourself more successfully; however, your defense will be at its lowest in this mode and you be open to attack and damage. You click the dove to go into combat mode and bring up the corresponding combat panel depending on which type of weapon you're wielding. You can also press the tilde(~) button to toggle combat/peace mode.
+</p>
+<h3><span class="mw-headline" id="Combat_mode">Combat mode</span></h3>
+<p>This mode is active when you're wielding a melee weapon such as a <a href="/wiki/Sword.html" title="Sword">Sword</a> or a missile weapon such an <a href="/wiki/Thrown_Weapons.html" class="mw-redirect" title="Thrown Weapon">Atlatl</a>. The combat bar has a slider for changing the speed versus power when wielding a melee weapon or speed vs accuracy when holding a missile weapon. The high, medium and low buttons refer to the attack height. When you're in combat mode, your defense is at its maximum.
+</p>
+<figure class="mw-halign-center" typeof="mw:File/Frame"><a href="/images/5/5a/Combat_Panel_Live.jpg" class="mw-file-description"><img src="/images/5/5a/Combat_Panel_Live.jpg" width="717" height="65" class="mw-file-element" /></a><figcaption>The combat panel while wielding a ranged weapon.</figcaption></figure>
+<p><i>For the magic mode of combat, see: <a href="/wiki/Magic.html#Magic_Mode" title="Magic">Magic#Magic Mode</a></i>
+</p>
+<h2><span class="mw-headline" id="Offense">Offense</span></h2>
+<p>This section covers information on skills and methods to successfully hit the target and inflict damage.
+</p>
+<h3><span class="mw-headline" id="Skills">Skills</span></h3>
+<p>There are two main classes of offensive combat skills. Primary skills that are used to inflict damage on the target, and secondary combat skills that work with the primary skills to carry out additional maneuvers and improve their damage output.
+</p>
+<h4><span class="mw-headline" id="Primary_Combat_Skills">Primary Combat Skills</span></h4>
+<ul><li><a href="/wiki/Missile_Weapons.html" title="Missile Weapons">Missile Weapons</a>—Helps you fire missile weapons such as bows, crossbows and thrown weapons.</li>
+<li><a href="/wiki/Finesse_Weapons.html" title="Finesse Weapons">Finesse Weapons</a>—Helps you wield finesse style melee weapons.</li>
+<li><a href="/wiki/Heavy_Weapons.html" title="Heavy Weapons">Heavy Weapons</a>—Helps you wield heavy one handed melee weapons.</li>
+<li><a href="/wiki/Light_Weapons.html" title="Light Weapons">Light Weapons</a>—Helps you wield light one handed melee weapons. Also helps you punch and kick.</li>
+<li><a href="/wiki/Two_Handed_Combat.html" title="Two Handed Combat">Two Handed Combat</a>—Helps you wield all two handed weapons.</li></ul>
+<h4><span class="mw-headline" id="Secondary_Combat_Skills">Secondary Combat Skills</span></h4>
+<ul><li><a href="/wiki/Dual_Wield.html" title="Dual Wield">Dual Wield</a>—Allows you to equip any one handed weapon in your off hand (shield) slot.</li>
+<li><a href="/wiki/Dirty_Fighting.html" title="Dirty Fighting">Dirty Fighting</a>—Your melee and missile attacks have a chance to weaken your opponent. High attacks can reduce healing effects on and attack skills of the opponent. Low attacks can reduce the defense skills of the opponent. Medium attacks can cause small amounts of bleeding damage.</li>
+<li><a href="/wiki/Recklessness.html" title="Recklessness">Recklessness</a>—Increases outgoing melee or missile non-critical damage, and incoming non-critical damage from all sources.</li>
+<li><a href="/wiki/Sneak_Attack.html" title="Sneak Attack">Sneak Attack</a>—Your melee, missile, and magic attacks do more damage from behind. In addition, if you have Deception you have a chance to cause this extra Sneak Attack damage from the front.</li></ul>
+<h3><span class="mw-headline" id="Telling_Blows">Telling Blows</span></h3>
+<p>Successfully hitting the target depends on the attacker's abilities being greater than the defender's ability to resist/defend. Attack ability is affected by the following:
+</p>
+<ul><li>Attacker's skill with the weapon used.
+<ul><li>Skill level can be affected by <a href="/wiki/Death_Penalty.html#Vitae_Penalty" class="mw-redirect" title="Vitae">Vitae</a>, <a href="/wiki/Burden.html" title="Burden">Burden</a>, weapon modifiers, buffs.</li></ul></li>
+<li>Range modifier (missile weapons) causing accuracy to decrease with distance (each missile weapon lists its range).</li>
+<li>The accuracy bar (missile weapons) on the combat panel.</li></ul>
+<h3><span class="mw-headline" id="Modifiers">Modifiers</span></h3>
+<p>Once a successful hit has been made, the resulting damage is a total of many different modifiers:
+</p>
+<ul><li>Power/accuracy bar settings.</li>
+<li>Attribute/skill damage modifiers</li>
+<li><a href="#Weapon_Modifiers">Weapon modifiers</a>.</li>
+<li><a href="#Critical_Hits">Critical hits</a>.</li>
+<li>The target's level of vulnerability increased by life magic and weapon rends.</li>
+<li>A character's <a href="#Character_Rating">damage rating</a>.</li></ul>
+<h4><span class="mw-headline" id="Modifiers_by_Combat_Type">Modifiers by Combat Type</span></h4>
+<h5><span class="mw-headline" id="Melee">Melee</span></h5>
+<ul><li><a href="#Power_bar_maneuvers">Power bar maneuvers</a> ranging from the lowest setting of 50% to the highest power setting of 150% damage.</li>
+<li><a href="/wiki/Attributes.html" title="Attributes">Attributes</a>
+<ul><li>Heavy, Two Handed and Light Weapon damage is increased by raising the <a href="/wiki/Strength.html" title="Strength">Strength</a> attribute.</li></ul></li>
+<li>Melee weapons have a base damage range (damage <a href="#Weapon_Variance">variance</a> differs by weapon type) and do not get a damage bonus modifier (visible on a weapon) like with ranged weapons and magic casters as they already get a damage modifier through use of the power bar (i.e. a longer power up increases damage). They do, however, get modifiers for both offensive and defensive skills.</li></ul>
+<table>
+<tbody><tr>
+<td><figure typeof="mw:Error mw:File/Frame"><a class="acw-nolink"><span class="mw-file-element mw-broken-media" data-width="180">File:Melee Weapon Offensive Modifiers.jpg</span></a><figcaption>Typical modifiers found on a melee weapon.</figcaption></figure>
+</td></tr></tbody></table>
+<h5><span class="mw-headline" id="Ranged">Ranged</span></h5>
+<ul><li>The speed/accuracy slider for bow, crossbow, and thrown weapons allows the player to decide whether to attack more quickly at the expense of accuracy, or more accurately at the expense of speed. At the far left of the slider, the attack is fastest but incurs a -40% penalty to the player's attack skill. At the far right, the attack is slowest but gives a +50% bonus to skill.</li>
+<li><a href="/wiki/Attributes.html" title="Attributes">Attributes</a>
+<ul><li>Finesse and Missile Weapon damage is increased by raising the <a href="/wiki/Coordination.html" title="Coordination">Coordination</a> attribute.</li></ul></li>
+<li>Ranged weapons get a damage modifier (as a percentage) and a damage bonus value. The modifier is multipled by the <a href="/wiki/Ammunition.html" title="Ammunition">projectile's</a> damage and the damage bonus is then added to get the total damage.</li>
+<li>Ranged weapons also get modifiers for defensive skills but <b>not</b> offensive as with melee weapons.</li></ul>
+<table>
+<tbody><tr>
+<td><figure typeof="mw:Error mw:File/Frame"><a class="acw-nolink"><span class="mw-file-element mw-broken-media" data-width="180">File:Ranged Weapon Offensive Modifiers.jpg</span></a><figcaption>Typical modifiers on an elemental ranged weapon.</figcaption></figure>
+</td></tr></tbody></table>
+<h5><span class="mw-headline" id="Magic">Magic</span></h5>
+<ul><li>Skill based damage bonus. This additional damage will be a constant percentage of the minimum damage value. The percentage is determined by comparing the level of the spell against the buffed war magic skill of the character.</li>
+<li>Elemental magic casters (e.g. elemental loot casters and rended quest casters) have modifiers which provide a damage bonus to spells which match the caster's element. These bonuses apply to spells used in <a href="/wiki/Player_Versus_Player.html" title="Player Versus Player">Player versus Player</a> (PvP) and Player versus Monsters (PvM) combat.</li>
+<li>In addition to the damage and defensive skill modifiers, all <a href="/wiki/Magic_Casters.html" title="Magic Casters">Magic Casters</a> can also get a modifier that adds a bonus to <a href="/wiki/Mana_Conversion_(Skill).html" class="mw-redirect" title="Mana Conversion">Mana Conversion</a>. Magic casters do not currently have offensive skill modifiers.</li></ul>
+<table>
+<tbody><tr>
+<td><figure typeof="mw:Error mw:File/Frame"><a class="acw-nolink"><span class="mw-file-element mw-broken-media" data-width="180">File:Magic Caster Offensive Modifiers.jpg</span></a><figcaption>Modifiers on a elemental magic caster (the melee modifier has been increased further through <a href="/wiki/Weapon_Tinkering.html" title="Weapon Tinkering">Weapon Tinkering</a>.</figcaption></figure>
+</td></tr></tbody></table>
+<h4><span class="mw-headline" id="Weapon_Variance">Weapon Variance</span></h4>
+<p><i>Main article: <a href="/wiki/Variance.html" title="Variance">Variance</a></i>
+</p><p>Variance is the difference between top end and low end damage on a melee weapon. Weapons spawn with a top end damage, and the low end is calculated using the variance. One handed melee weapons spawn with one of 5 variances, Two Handed weapons spawn with one of 6 variances.
+</p>
+<h4><span class="mw-headline" id="Weapon_Rending">Weapon Rending</span></h4>
+<p>Rending gives the weapon the ability to make its opponent vulnerable to attacks of a certain specific element. The amount of vulnerability depends on the attack skill of the wielder. This effect does not stack with Life Magic Vulnerability spells. Rending properties can be added to loot weapons by imbuing with certain types of Salvage using the Weapon Tinkering skill.
+</p>
+<h4><span class="mw-headline" id="Critical_Hits">Critical Hits</span></h4>
+<p>Critical hits allow you to inflict twice as much damage onto the target for melee and ranged weapons and an additional 50% of the maximum (50% of the minimum for PvP) damage of a magical spell (i.e. 90 of a 110-180 spell). 10% of all melee and ranged attacks and 5% of projectile spells are critical hits. Critical hits can also be inflicted by creatures. <a href="/wiki/Category~3ASpecial_Property.html" class="mw-redirect" title="Special Properties">Special Properties</a> can be found on weapons, or added to them using the <a href="/wiki/Magic_Item_Tinkering.html" title="Magic Item Tinkering">Magic Item Tinkering</a> skill, that increase the chance or damage of a critical hit.
+</p>
+<dl><dd><font color="darkred">Critical hit! You impale Olthoi Ripper for 1320 points of piercing damage!</font></dd></dl>
+<h4><span class="mw-headline" id="Character_Rating">Character Rating</span></h4>
+<p><i>Main article: <a href="/wiki/Rating.html" title="Rating">Rating</a></i>
+</p><p>Each character has a rating for outgoing damage including critical hits. Your rating modifiers can be increased through various means such as your choice of <a href="/wiki/Weapon_Mastery.html" title="Weapon Mastery">Weapon Mastery</a> or through the use of <a href="/wiki/Augmentations.html" title="Augmentations">Augmentations</a>. There are also rating modifiers for healing, mana consumption, mana charging and aetheria surging.
+</p>
+<table>
+<tbody><tr>
+<td><figure typeof="mw:Error mw:File/Frame"><a class="acw-nolink"><span class="mw-file-element mw-broken-media" data-width="180">File:Character Damage Rating.jpg</span></a><figcaption>You can view your current damage ratings by <a href="/wiki/Examine_Target_Panel.html" title="Examine Target Panel">assessing</a> your character.</figcaption></figure>
+</td></tr></tbody></table>
+<h3><span class="mw-headline" id="Attack_Speed">Attack Speed</span></h3>
+<p>In addition to the power/accuracy bar setting, attack speed is also a function of your weapon's speed and your character's <a href="/wiki/Quickness.html" title="Quickness">Quickness</a> attribute.
+</p>
+<h3><span class="mw-headline" id="Maneuvers">Maneuvers</span></h3>
+<h4><span class="mw-headline" id="Charge_Attacks">Charge Attacks</span></h4>
+<p>When a player executes a melee attack, they first move towards their target until they are within range to attack. This movement is a charge–it is much faster than the character's normal movement rate, but because of that speed it can only be sustained for a very short distance. If, at the end of the charge, the player is still too far away from their target to attack, they will stop the attack and see the message, "You have charged too far!"
+</p>
+<h4><span class="mw-headline" id="Power_bar_maneuvers">Power bar maneuvers</span></h4>
+<p>Many weapons can alternate between stabbing and slash motions depending on the power setting. Some one-handed weapons can also deal more than one blow per attack when they have the <a href="/wiki/Category~3AMulti-Strike.html" class="mw-redirect" title="Multi-Strike">Multi-Strike</a> property. 
+</p>
+<table class="wikitable">
+<tbody><tr>
+<th>Maneuver
+</th>
+<th>Stance
+</th>
+<th>Power Bar (PB)
+</th>
+<th>PB Damage Modifier
+</th></tr>
+<tr>
+<td>Slash
+</td>
+<td>One-Handed<br />One-Handed (Dual Wield)<br />One-Handed (Shield)
+</td>
+<td>Full<br />Medium to Full<br />Medium to Full
+</td>
+<td>150%<br />100% to 150%<br />100% to 150%
+</td></tr>
+<tr>
+<td>Backhand
+</td>
+<td>One-Handed
+</td>
+<td>Medium
+</td>
+<td>100%
+</td></tr>
+<tr>
+<td>Stab
+</td>
+<td>One-Handed<br />One-Handed (Dual Wield)<br />One-Handed (Shield)
+</td>
+<td>Low<br />Low to Medium<br />Low to Medium
+</td>
+<td>50%<br />50% to 100%<br />50% to 100%
+</td></tr>
+<tr>
+<td>Double Slash
+</td>
+<td>One-Handed<br />One-Handed (Dual Wield)<br />Two-Handed
+</td>
+<td>Medium to Full<br />Medium to Full<br />Low to Full
+</td>
+<td>100% to 150%<br />100% to 150%<br />50% to 150%
+</td></tr>
+<tr>
+<td>Double Stab
+</td>
+<td>One-Handed<br />One-Handed (Dual Wield)<br />One-Handed (Shield)<br />Two-Handed
+</td>
+<td>Low to Medium<br />Low<br />Low to Full<br />Low to Full
+</td>
+<td>50% to 100%<br />50%<br />50% to 150%<br />50% to 150%
+</td></tr>
+<tr>
+<td>Kick
+</td>
+<td>Unarmed
+</td>
+<td>Full
+</td>
+<td>150%
+</td></tr>
+<tr>
+<td>Punch
+</td>
+<td>Unarmed
+</td>
+<td>Medium
+</td>
+<td>100%
+</td></tr>
+<tr>
+<td>Jab
+</td>
+<td>Unarmed
+</td>
+<td>Low
+</td>
+<td>50%
+</td></tr></tbody></table>
+<h5><span class="mw-headline" id="Recklessness">Recklessness</span></h5>
+<p>"Recklessness allows a player to increase their melee or missile damage at the cost of increase the incoming damage they take. Recklessness does not apply to critical damage numbers. When trained, the combat bar will highlight the area where recklessness is active, which is between 10-90% power. Below or above this range allows the player to attack normally without the recklessness effect. The skill provides a maximum +20 Damage Rating increase if specialized and +10 Damage Rating if trained. This effect decreases proportionally if the Recklessness skill is less than the combat skill."
+</p>
+<table>
+<tbody><tr>
+<td><figure typeof="mw:Error mw:File/Frame"><a class="acw-nolink"><span class="mw-file-element mw-broken-media" data-width="180">File:Combat Panel with Recklessness Live.jpg</span></a><figcaption>How the combat panel appears when <a href="/wiki/Recklessness.html" title="Recklessness">Recklessness</a> is trained or specialized.</figcaption></figure>
+</td></tr></tbody></table>
+<h4><span class="mw-headline" id="Attack_height">Attack height</span></h4>
+<p>Changing the attack height via the combat panel allows you to direct your attack to a specific part of the target's body. This is can be used to exploit a weakness in the opponent's armor or for attacking a creature that is too high or too low for any other attack height to reach. The attack height is also used by the <a href="/wiki/Dirty_Fighting.html" title="Dirty Fighting">Dirty Fighting</a> skill to weaken the target.
+</p>
+<h5><span class="mw-headline" id="Body_Zones">Body Zones</span></h5>
+<p>Player characters and creatures are divided into various zones, which correspond to specific body parts. For example, the head, chest and upper arms are considered to be in the high zone whilst the lower legs and feet are in the low zone. The medium zone is slightly more complex and can include the chest, abomen, upper arms, lower arms, hands and upper legs. Left and right body parts can be hit individually but is not important as armor levels for the left and right sides are always equal. Once an attack height is chosen, the actual zone that is attacked is a matter of chance with equal probability. 
+</p><p>Front and back attacks are also distinct. For example, a creature wielding a shield would be weaker when attacked from behind as shields only protect the front. Rear attacks are very useful if a target is not directly engaged in combat with you. The Sneak Attack skill provides bonuses to rear attacks.
+</p>
+<h5><span class="mw-headline" id="Dirty_Fighting">Dirty Fighting</span></h5>
+<p>"The <a href="/wiki/Dirty_Fighting.html" title="Dirty Fighting">Dirty Fighting</a> skill works with missile and melee combat skills by weakening your opponent based on your attack height. The chance for you to land the Dirty Fighting attack is maximized at 25% if your Dirty Fighting skill is equal to or greater than your combat skill. If your Dirty Fighting skill is below your combat skill the chance is decreased proportionally.
+</p>
+<ul><li>High Attack Height: Target’s Attack skills reduced by 20 if specialized, 10 if trained. Also, the target’s <a href="/wiki/Healing_Reduction_Rating.html" title="Healing Reduction Rating">Healing Reduction Rating</a> is increased by 30 if specialized, 15 if trained.</li>
+<li>Medium Attack Height: The target bleeds by 20 damage per tick if specialized, 10 damage per tick if trained.</li>
+<li>Low Attack Height: Target’s Defensive Skills reduced by 20 if specialized, 10 if trained.</li></ul>
+<p>All of the Dirty Fighting effects last for 20 seconds once activated."
+</p>
+<h4><span class="mw-headline" id="Sneak_Attacks">Sneak Attacks</span></h4>
+<p>"The Sneak Attack skill gives a bonus to attacks landing from behind the target. This skill works with Melee, Missile and Magic attacks. Specialized Sneak Attack provides a maximum of +20 Damage Rating to attacks from behind and Trained Sneak Attack provides a maximum of +10 Damage Rating. If your Sneak Attack skill is equal to or higher than your attacking skill (War Magic, Missile Weapon, Heavy Weapons, etc.), then you receive the maximum damage. If your Sneak Attack skill is lower than your attacking skill, the effect you gain is reduced proportionally compared to the difference of the skills.<br /><br />Another benefit of the Sneak Attack skill is that it allows a chance to do an increased attack from the front of the target if the player also has the Deception skill. Trained Deception will allow for a maximum 10% chance to land a Sneak Attack from the front of the target, Specialized has a maximum of 15%. If the Deception skill is 306 or higher, the player receives the maximum benefit. Anything below 306 reduces the chance proportionally.<br /><br />A player or creature can reduce the damage of a frontal Sneak Attack by having the Assess Person skill. An Assess Person skill of 306 will prevent all frontal Sneak Attack damage. An Assess Person skill below 306 will reduce the damage of a frontal Sneak Attack proportionally."
+</p>
+<h3><span class="mw-headline" id="Stamina_loss">Stamina loss</span></h3>
+<p><i>Main article: <a href="/wiki/Stamina.html" title="Stamina">Stamina</a></i>
+</p><p>When you attack you lose stamina. The amount of stamina lost depends on a number of factors:
+</p>
+<ul><li>The weight (burden units) of your weapon.</li>
+<li>The weight (burden units) of your shield.</li>
+<li>The setting on the power bar.</li></ul>
+<p>Should your stamina loss become so great that your amount of stamina points reaches zero, the power bar will automatically use the lowest setting.
+</p><p>In addition to using lighter items and a lower power setting, the rate at which you lose stamina can also be reduced by increasing the <a href="/wiki/Endurance.html" title="Endurance">Endurance</a> attribute (regeneration bonus) when you have a non magic defensive skill trained or specialized.
+</p>
+<h2><span class="mw-headline" id="Defense">Defense</span></h2>
+<h3><span class="mw-headline" id="Skills_2">Skills</span></h3>
+<p>Defensive skills aid in reducing damage received or avoiding it altogether.
+</p>
+<ul><li><a href="/wiki/Magic_Defense.html" title="Magic Defense">Magic Defense</a>—Helps you resist magic from spells and magic items.</li>
+<li><a href="/wiki/Melee_Defense.html" title="Melee Defense">Melee Defense</a>—Helps you evade melee (hand-to-hand) attacks.</li>
+<li><a href="/wiki/Missile_Defense.html" title="Missile Defense">Missile Defense</a>—Helps you avoid damage in missile (long-ranged) combat.</li>
+<li><a href="/wiki/Shield.html" title="Shield">Shield</a>—Use the Shield skill to make full use of shields and magic reducing properties of shields.</li></ul>
+<h3><span class="mw-headline" id="Resisting_Telling_Blows">Resisting Telling Blows</span></h3>
+<p>Successfully resisting an attacker's blow depends on the defender's abilities being greater than the attacker's ability to land a blow. Resist ability is affected by the following:
+</p>
+<ul><li>Defense skill related to attacker's weapon type.
+<ul><li>Skill level can be affected by <a href="/wiki/Death_Penalty.html#Vitae_Penalty" class="mw-redirect" title="Vitae">Vitae</a>, <a href="/wiki/Burden.html" title="Burden">Burden</a>, weapon modifiers, buffs.</li></ul></li>
+<li>Whether the defender is in Peace Mode or Combat Mode.</li>
+<li>Counterattacks.</li>
+<li>Defender's current stamina.</li></ul>
+<h3><span class="mw-headline" id="Modifiers_2">Modifiers</span></h3>
+<p>In addition to the offensive modifiers mentioned above, weapons can also receive bonuses to all three of the defensive skills. 
+</p>
+<table>
+<tbody><tr>
+<td><figure typeof="mw:Error mw:File/Frame"><a class="acw-nolink"><span class="mw-file-element mw-broken-media" data-width="180">File:Melee Weapon Defensive Modifiers.jpg</span></a><figcaption>A melee weapon with 2 of the 3 possible modifiers.</figcaption></figure>
+</td>
+<td><figure typeof="mw:Error mw:File/Frame"><a class="acw-nolink"><span class="mw-file-element mw-broken-media" data-width="180">File:Ranged Weapon Defensive Modifiers.jpg</span></a><figcaption>Defense modifiers on an elemental ranged weapon.</figcaption></figure>
+</td>
+<td><figure typeof="mw:Error mw:File/Frame"><a class="acw-nolink"><span class="mw-file-element mw-broken-media" data-width="180">File:Magic Caster Defensive Modifiers.jpg</span></a><figcaption>Defense modifiers on an elemental magic caster (the melee modifier has been increased further through <a href="/wiki/Weapon_Tinkering.html" title="Weapon Tinkering">Weapon Tinkering</a>.</figcaption></figure>
+</td></tr></tbody></table>
+<h4><span class="mw-headline" id="Character_Rating_2">Character Rating</span></h4>
+<p><i>Main article: <a href="/wiki/Rating.html" title="Rating">Rating</a></i>
+</p><p>There are also ratings for damage resistance and critical damage resistance that can be increased through various means such as your choice of <a href="/wiki/Weapon_Mastery.html" title="Weapon Mastery">Weapon Mastery</a> or through the use of <a href="/wiki/Augmentations.html" title="Augmentations">Augmentations</a>. In addition to damage ratings, there are rating modifiers for healing, mana consumption, mana charging and aetheria surging.
+</p>
+<table>
+<tbody><tr>
+<td><figure typeof="mw:Error mw:File/Frame"><a class="acw-nolink"><span class="mw-file-element mw-broken-media" data-width="180">File:Character Damage Reduction Rating.jpg</span></a><figcaption>You can view your current damage ratings by <a href="/wiki/Examine_Target_Panel.html" title="Examine Target Panel">assessing</a> your character.</figcaption></figure>
+</td></tr></tbody></table>
+<h3><span class="mw-headline" id="Maneuvers_2">Maneuvers</span></h3>
+<h4><span class="mw-headline" id="Counterattacks">Counterattacks</span></h4>
+<p>If you counterattack at the same height as the target is attacking you will gain extra defense. However, if you counterattack at a different height your defense will be reduced based on the difference in height.
+</p>
+<h3><span class="mw-headline" id="Body_Zones_and_Armor_Protection">Body Zones and Armor Protection</span></h3>
+<p><i>For lists of armor by coverage, see: <a href="/wiki/Armor.html" title="Armor">Armor</a></i>
+</p><p>Wearing armor protects your character's body zones from damage and also gives your character <a href="/wiki/Spells.html" title="Spells">endowments</a> if the armor is magical. Successful hits on your character always display the body zone affected during melee combat.
+</p>
+<dl><dd><font color="darkred">Tumerok Gladiator grazes your lower arm for 2 points of bludgeoning damage!</font></dd></dl>
+<h3><span class="mw-headline" id="Shields">Shields</span></h3>
+<h3><span class="mw-headline" id="Life_Magic_and_Natural_Resistances">Life Magic and Natural Resistances</span></h3>
+<p>Increasing the attributes, Strength and Endurance (the two are roughly of equivalent importance), allows you to have a level of "natural resistance" to the 7 damage types (bludgeoning, piercing, slashing, acid, fire, cold and electric).
+</p><p>This caps out at 50% resistance (the equivalent to level 5 life protections) to these damage types. This resistance is not additive to life protections: higher level life protections will overwrite these natural resistances, although life vulns will take these natural resistances into account, if the player does not have a higher level life protection cast upon them.
+</p><p>For example, a player will not get a free protective bonus from natural resistances if they have both Prot 7 and Vuln 7 cast upon them. The Prot and Vuln will cancel each other out, and since the Prot has overwritten the natural resistances, there will be no resistance bonus.
+</p><p>Your character's natural resistances, drain resistances, and regeneration rate info is found on the <a href="/wiki/Status_Panels.html#Character_Information" class="mw-redirect" title="Character Information">Character Information</a> panel.
+</p><p><b>Note:</b> Natural resistances are not increased by Strength or Endurance buffs. It is the raw Strength and Endurance scores that determine the bonus.
+</p>
+<h3><span class="mw-headline" id="Stamina_loss_2">Stamina loss</span></h3>
+<p>When you're in combat mode (and your defense is at its maximum), you will lose <a href="/wiki/Stamina.html" title="Stamina">Stamina</a> for every incoming attack that you successfully evade. You do not lose stamina when evading attacks in peace mode; however, you will be more open to attack as your defense is at its lowest when out of combat mode.<br />
+The rate at which you lose stamina can be reduced by increasing the <a href="/wiki/Endurance.html" title="Endurance">Endurance</a> attribute (regeneration bonus) when you have a non magic defensive skill trained or specialized.
+</p>
+<h2><span id="Death.2C_resurrection_and_vitae"></span><span class="mw-headline" id="Death,_resurrection_and_vitae">Death, resurrection and vitae</span></h2>
+<p><i>Main article: <a href="/wiki/Death_Penalty.html" title="Death Penalty">Death Penalty</a></i>
+</p><p>When you die (by misadventure or by being killed by an enemy), you leave behind a corpse containing some of your items and you'll resurrect at the last <a href="/wiki/Lifestone.html" title="Lifestone">Lifestone</a> to which you attuned your character. In addition to your dropped items, you will also incur a Vitae Penalty and all your skills will be decreased by the percentage of that penalty along with the maximum values of your secondary attributes -- Health, Stamina, and Mana.
+</p>
+<h2><span class="mw-headline" id="See_also">See also</span></h2>
+<ul><li><a href="/wiki/Armor_and_Weapon_Augmentations.html" title="Armor and Weapon Augmentations">Armor and Weapon Augmentations</a></li>
+<li><a href="/wiki/Health_Regeneration.html" title="Health Regeneration">Health Regeneration</a></li>
+<li><a href="/wiki/Mana_Regeneration.html" title="Mana Regeneration">Mana Regeneration</a></li>
+<li><a href="/wiki/Stamina_Regeneration.html" title="Stamina Regeneration">Stamina Regeneration</a></li></ul>
+<h2><span class="mw-headline" id="Images">Images</span></h2>
+<p>Click image for full size.
+</p>
+<ul class="gallery mw-gallery-traditional" style="max-width: 972px;">
+		<li class="gallerybox" style="width: 235px">
+			<div class="thumb" style="width: 230px; height: 230px;"><span typeof="mw:File"><a href="/images/3/38/Teaser_20100408.jpg" class="mw-file-description"><img src="/images/thumb/3/38/Teaser_20100408.jpg/200px-Teaser_20100408.jpg" width="200" height="120" class="mw-file-element" /></a></span></div>
+			<div class="gallerytext"></div>
+		</li>
+		<li class="gallerybox" style="width: 235px">
+			<div class="thumb" style="width: 230px; height: 230px;"><span typeof="mw:File"><a href="/images/1/1a/Teaser_20110203.jpg" class="mw-file-description"><img src="/images/thumb/1/1a/Teaser_20110203.jpg/200px-Teaser_20110203.jpg" width="200" height="120" class="mw-file-element" /></a></span></div>
+			<div class="gallerytext"></div>
+		</li>
+		<li class="gallerybox" style="width: 235px">
+			<div class="thumb" style="width: 230px; height: 230px;"><span typeof="mw:File"><a href="/images/4/4c/Teaser_200904DerethInfo.jpg" class="mw-file-description"><img src="/images/thumb/4/4c/Teaser_200904DerethInfo.jpg/200px-Teaser_200904DerethInfo.jpg" width="200" height="120" class="mw-file-element" /></a></span></div>
+			<div class="gallerytext"></div>
+		</li>
+		<li class="gallerybox" style="width: 235px">
+			<div class="thumb" style="width: 230px; height: 230px;"><span typeof="mw:File"><a href="/images/1/13/Teaser_20120202.jpg" class="mw-file-description"><img src="/images/thumb/1/13/Teaser_20120202.jpg/200px-Teaser_20120202.jpg" width="200" height="132" class="mw-file-element" /></a></span></div>
+			<div class="gallerytext"></div>
+		</li>
+		<li class="gallerybox" style="width: 235px">
+			<div class="thumb" style="width: 230px; height: 230px;"><span typeof="mw:File"><a href="/images/9/98/Teaser_200411Stratics_B.jpg" class="mw-file-description"><img src="/images/thumb/9/98/Teaser_200411Stratics_B.jpg/200px-Teaser_200411Stratics_B.jpg" width="200" height="147" class="mw-file-element" /></a></span></div>
+			<div class="gallerytext"></div>
+		</li>
+		<li class="gallerybox" style="width: 235px">
+			<div class="thumb" style="width: 230px; height: 230px;"><span typeof="mw:File"><a href="/images/9/92/Teaser_200501_B.jpg" class="mw-file-description"><img src="/images/thumb/9/92/Teaser_200501_B.jpg/200px-Teaser_200501_B.jpg" width="200" height="156" class="mw-file-element" /></a></span></div>
+			<div class="gallerytext"></div>
+		</li>
+		<li class="gallerybox" style="width: 235px">
+			<div class="thumb" style="width: 230px; height: 230px;"><span typeof="mw:File"><a href="/images/5/5e/Teaser_200501_C.jpg" class="mw-file-description"><img src="/images/thumb/5/5e/Teaser_200501_C.jpg/200px-Teaser_200501_C.jpg" width="200" height="156" class="mw-file-element" /></a></span></div>
+			<div class="gallerytext"></div>
+		</li>
+		<li class="gallerybox" style="width: 235px">
+			<div class="thumb" style="width: 230px; height: 230px;"><span typeof="mw:File"><a href="/images/e/ea/Teaser_200407_D.jpg" class="mw-file-description"><img src="/images/thumb/e/ea/Teaser_200407_D.jpg/200px-Teaser_200407_D.jpg" width="200" height="112" class="mw-file-element" /></a></span></div>
+			<div class="gallerytext"></div>
+		</li>
+</ul></div><div id="catlinks" class="catlinks" data-mw="interface"><div id="mw-normal-catlinks" class="mw-normal-catlinks"><a class="acw-nolink">Categories</a>: <ul><li><a href="/wiki/Category~3APages_with_broken_file_links.html" title="Category:Pages with broken file links">Pages with broken file links</a></li><li><a href="/wiki/Category~3ACombat.html" title="Category:Combat">Combat</a></li><li><a href="/wiki/Category~3AGameplay.html" title="Category:Gameplay">Gameplay</a></li></ul></div></div><div class="visualClear"></div></div></div>
+		<div class="visualClear"></div>
+	</div>
+	<div id="column-one" >
+		<h2>Navigation menu</h2>
+		<div class="portlet" id="p-logo" role="banner">
+			<a href="/wiki/Home.html" class="mw-wiki-logo"></a>
+		</div>
+		<div id="sidebar">
+		<div role="navigation" class="portlet" id="p-navigation"><h3>Navigation</h3><div class="pBody"><ul><li><a class="acw-nolink">Home</a></li><li><a class="acw-nolink">Quests</a></li><li><a class="acw-nolink">Creatures</a></li><li><a class="acw-nolink">Items</a></li><li><a class="acw-nolink">Locations</a></li><li><a class="acw-nolink">Tailoring</a></li><li><a class="acw-nolink">Patches</a></li><li><a class="acw-nolink">Live Events</a></li><li><a class="acw-nolink">Getting Started</a></li></ul></div></div><div role="search" class="portlet" id="p-search"><h3><label for="searchInput">Search</label></h3><div class="pBody" id="searchBody"><form action="/search.html" id="searchform"><input type="search" name="q" id="searchInput" placeholder="Search page titles" autocomplete="off"> <input type="submit" class="searchButton" value="Go"></form><div id="acw-suggest"></div></div></div>
+		</div>
+		<a href="#sidebar" title="Jump to navigation"
+			class="menu-toggle" id="sidebar-toggle"></a>
+		<a href="#p-personal" title="user tools"
+			class="menu-toggle" id="p-personal-toggle"></a>
+		<a href="#globalWrapper" title="back to top"
+			class="menu-toggle" id="globalWrapper-toggle"></a>
+	</div>
+	<!-- end of the left (by default at least) column -->
+	<div class="visualClear"></div>
+	<div id="footer" role="contentinfo"><ul id="f-list"><li>Archived copy of the Asheron's Call Community Wiki (ACCW, formerly acpedia.org). Text written by the ACCW community and contributors; Asheron's Call is a trademark of its owners. Read-only archive.</li></ul></div>
+</div>
+<script src="/static/search.js" defer></script></body>
+</html>

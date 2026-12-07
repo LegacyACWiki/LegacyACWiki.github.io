@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html class="client-nojs" lang="en" dir="ltr">
+<head>
+<meta charset="UTF-8">
+<title>Dungeon Template - Asheron&#x27;s Call Community Wiki</title>
+<meta name="ResourceLoaderDynamicStyles" content="">
+<meta name="format-detection" content="telephone=no">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes, minimum-scale=0.25, maximum-scale=5.0">
+<link rel="stylesheet" href="/static/wiki.css"><link rel="icon" href="/favicon.ico"></head>
+<body class="mediawiki ltr sitedir-ltr ns-0 ns-subject page-Dungeon_Template skin-monobook action-view"><div id="globalWrapper">
+	<div id="column-content">
+		<div id="content" class="mw-body" role="main"><a id="top"></a><h1 id="firstHeading" class="firstHeading mw-first-heading"><span class="mw-page-title-main">Dungeon Template</span></h1><div id="bodyContent" class="mw-body-content"><div id="siteSub">From Asheron&#x27;s Call Community Wiki</div><div id="contentSub"></div><div class="mw-content-ltr mw-parser-output" lang="en" dir="ltr"><table border="0" cellpadding="8" align="right">
+<tbody><tr>
+<td><div id="toc" class="toc" role="navigation" aria-labelledby="mw-toc-heading"><input type="checkbox" role="button" id="toctogglecheckbox" class="toctogglecheckbox" style="display:none" /><div class="toctitle" lang="en" dir="ltr"><h2 id="mw-toc-heading">Contents</h2><span class="toctogglespan"><label class="toctogglelabel" for="toctogglecheckbox"></label></span></div>
+<ul>
+<li class="toclevel-1 tocsection-1"><a href="#Wiki_Code"><span class="tocnumber">1</span> <span class="toctext">Wiki Code</span></a></li>
+<li class="toclevel-1 tocsection-2"><a href="#Example"><span class="tocnumber">2</span> <span class="toctext">Example</span></a></li>
+</ul>
+</div>
+</td></tr>
+</tbody></table>
+<p><i><b>Related topics:</b> <a href="/wiki/Page_Templates.html" title="Page Templates">Page Templates</a>, <a href="/wiki/Dungeons.html" title="Dungeons">Dungeons</a>, <a class="acw-nolink">{{Dungeon Summary}}</a></i>
+</p><p>This template is for use with individual dungeons. Include in the general section any useful or interesting information regarding the dungeon. It is fine to leave the general section blank if there aren't any distinguishing features.
+</p>
+<ul><li>If a non copyright map is available, upload a local copy named after the <a href="/wiki/Landblock.html" title="Landblock">Landblock</a> where the dungeon is located and place the map in its own section (see example below).</li>
+<li>If a map is extremely large you may need to manipulate the size, do this by adding a pixel argument, e.g., [[Image:Map.gif|300px]].</li>
+<li>If a map is hosted on the wiki, set <b>Wiki Map File</b> = <b>Name.gif</b> . There are some rare cases where a second map is needed, you can set this by adding <b>Wiki Map Two</b> = <b>Name.gif</b> . If there are more than two maps you can set this to <b>Wiki Map Two</b> = <b>See Below</b> and a link to the Map section will be displayed.</li>
+<li>If using a png instead of gif file, reducing to 256 colors helps minimize the size without affecting the quality noticably. (In GIMP, Image&gt;Mode&gt;Indexed&gt;Generate Optimum Palette 256.)</li>
+<li>If a map is hosted on ACmaps.com use the 4 digit ID that is at the end of the map link, eg <b>ACmaps.com ID</b> = <b>05CE</b> . If there are maps at both the wiki and acmaps, list both.</li>
+<li>You can also give a web address for a map located somewhere else, e.g. <b>Other Map</b> = <b>http://ac.warcry.com/media/images/maps/Northern%20Catacombs.jpg</b> .</li>
+<li>The page will automatically be categorized as a <a href="/wiki/Category~3ADungeon.html" title="Category:Dungeon">Dungeon</a>.</li></ul>
+<h2><span class="mw-headline" id="Wiki_Code">Wiki Code</span></h2><p>
+&lt;section begin=Dungeon /&gt;</p><pre style="width:auto; overflow:auto">{{Dungeon Summary
+ |   Patch Introduced = 
+ |     Related Quests = 
+ |            Updated = 
+ |
+ |         Live Image =  Live.jpg
+ | Live Image Caption = 
+ |
+ |      Wiki Map File = 
+ |       Wiki Map Two = 
+ |      ACmaps.com ID = 
+ |          Other Map = 
+ |
+ |        Coordinates = 
+ |          Landblock = 
+ |         Dereth Map = {{Map Point|||||Marker=Dungeon}}
+ |       Nearest Town = 
+ |         Nearest LS = 
+ |              Route = 
+ |     
+ | Level Restrictions = 
+ |            Tieable = 
+ |         Recallable = 
+ |         Summonable = 
+ |   Lifestone if Log = 
+ |         Quest Flag = 
+}}
+== General ==
+== Maps ==
+* {{ACMaps.com|####}}
+* Wiki Map:
+:[[File:Name.png]]
+== NPCs ==
+* [[Name]]
+== Creatures ==
+{{Creature Class|&lt;Class Name&gt;
+ | Location = Dungeon
+ | &lt;Creature Name&gt;
+ | &lt;Creature Name&gt;
+}}
+== Items and Objects ==
+* {{Icon Link|Item}} - Location/pickup timer/useful info.
+== Portals ==
+* [[Portal]] - General location, drop coords, restrictions.
+== Images ==
+Click image for full size version.
+&lt;gallery heights=200px widths=200px perrow=3&gt;
+File:Image.jpg|Caption
+File:Image.jpg|Caption
+&lt;/gallery&gt;
+== Update History ==
+{{Update History|
+Patch Name
+*&#160;??
+}}
+</pre><p>&lt;section end=Dungeon /&gt;
+</p><h2><span class="mw-headline" id="Example">Example</span></h2>
+<p>See <a href="/wiki/Monouga_Feeding_Pits.html" title="Monouga Feeding Pits">Monouga Feeding Pits</a> for the results of the example code below:
+</p>
+<pre style="width:auto; overflow:auto">{{Dungeon Summary
+ |   Patch Introduced = [[Intelligent Designs]]
+ |     Related Quests = [[Monouga Feeding Pits Quest]], [[Monouga Laboratory]]
+ |            Updated = 
+ |
+ |         Live Image = Monouga Feeding Pits Live.jpg
+ | Live Image Caption = Burrow style entrance.
+ |
+ |      Wiki Map File = 1A73.png
+ |       Wiki Map Two = 
+ |      ACmaps.com ID = 
+ |          Other Map = 
+ |
+ |        Coordinates = 9.8S 81.0W
+ |          Landblock = 1A73
+ |         Dereth Map = {{Map Point|9.8|S|81.0|W}}
+ |       Nearest Town = [[Fort Tethana]]
+ |         Nearest LS = 1.0N 70.7W
+ |              Route = Run south from [[Fort Tethana]] or from the [[Northwest Direlands Portal]].
+ |     
+ | Level Restrictions = None
+ |            Tieable = False
+ |         Recallable = False
+ |         Summonable = False
+ |   Lifestone if Log = False
+ |         Quest Flag = None
+ | 
+}}
+== General ==
+Also known as the Monouga Laboratory. The beginning of the dungeon is an open pit in the Direlands south of [[Fort Tethana]]. To enter any of the level restricted [[Laboratory]], you must speak to [[Corporal Liao Chen]] in [[Cragstone]] at 25.6N 49.4E. He will give you an attunement gem to give to one of the three bells near the start (ID for level req), ringing the bell after giving the gem summons a brief portal at the bottom (each of the three wings has a level segmented portal).
+# Get [[Monouga Laboratory Portal Attunement Gem]] from [[Corporal Liao Chen]].
+# Give gem to Bell for your level (you can go into all three wings if you wish), the timers are independent so you can get all three logs. Just speak to Chen several times to get a gem for each trip.
+# Run down quickly and use portal that spawns in room at end of that wing of the dungeon.
+The [[Drudge Caretaker]] spawns intermittently near the end of each wing.
+== Map ==
+[[File:1A73.png]]
+== NPCs ==
+* None
+== Creatures ==
+{{Creature Class|Drudge
+ | Location = Dungeon
+ | Ascendant Drudge
+ | Drudge Caretaker
+ | Drudge Mystic
+ | Unconquered Drudge
+}}
+{{Creature Class|Monouga
+ | Location = Dungeon
+ | Large Imprisoned Monouga
+ | Huge Imprisoned Monouga
+ | Giant Imprisoned Monouga
+}}
+== Items and Objects ==
+* {{Icon Link|Bell 80+}} (South Wing)
+* {{Icon Link|Bell 120+}} (East Wing)
+* {{Icon Link|Bell 150+}} (North Wing)
+* {{Icon Link|Large Bag of Food}} - Dropped by the [[Drudge Caretaker]] who spawns intermittently in the rooms near the hay bales in each wing.
+*:&lt;font color=green&gt;The Drudge Caretaker spreads his collected food out in the Monouga's feeding area.&lt;/font&gt;&lt;br&gt;
+* {{Icon Link|Instructions (Monouga Feeding Pit)}} - On ground by all three bells.
+* {{Icon Link|Large Monouga Rib}} - Dropped by [[Large Imprisoned Monouga]]
+* {{Icon Link|Huge Monouga Rib}} - Dropped by [[Huge Imprisoned Monouga]]
+* {{Icon Link|Giant Monouga Rib}} - Dropped by [[Giant Imprisoned Monouga]]
+== Portals ==
+* A surface portal occasionally appears in the large, partitioned room near the end of the north wing of the dungeon. It is unclear what causes the portal to appear. Note that it does not go to the dungeon surface, rather it drops you at 25.9N 45.4E near [[Cragstone]]. It is tiable/recallable/summonable.
+* [[Monouga Laboratory (80+)|Laboratory]] (80+, South Side)
+* [[Monouga Laboratory (120+)|Laboratory]] (120+, East Side)
+* [[Monouga Laboratory (150+)|Laboratory]] (150+, North Side)
+== Images ==
+Click image for full size version.
+&lt;gallery heights=300px widths=300px perrow=2&gt;
+File:Feeding Pit Room Live.jpg|Feeding Pit Room
+File:Monouga Feeding Bell Live.jpg|Monouga Feeding Bell
+File:Large Imprisoned Monouga Live.jpg|Large Imprisoned Monouga
+File:Drudge Caretaker Live.jpg|Drudge Caretaker
+&lt;/gallery&gt;
+== Update History ==
+{{Update History|
+[[Intelligent Designs]]
+* [[Monouga Laboratory Portal Attunement Gem|Attunement Gems]] can now be given to the bells to summon the Laboratory quest portals.
+}}
+</pre></div><div id="catlinks" class="catlinks" data-mw="interface"><div id="mw-normal-catlinks" class="mw-normal-catlinks"><a class="acw-nolink">Category</a>: <ul><li><a href="/wiki/Category~3APage_Template.html" title="Category:Page Template">Page Template</a></li></ul></div></div><div class="visualClear"></div></div></div>
+		<div class="visualClear"></div>
+	</div>
+	<div id="column-one" >
+		<h2>Navigation menu</h2>
+		<div class="portlet" id="p-logo" role="banner">
+			<a href="/wiki/Home.html" class="mw-wiki-logo"></a>
+		</div>
+		<div id="sidebar">
+		<div role="navigation" class="portlet" id="p-navigation"><h3>Navigation</h3><div class="pBody"><ul><li><a class="acw-nolink">Home</a></li><li><a class="acw-nolink">Quests</a></li><li><a class="acw-nolink">Creatures</a></li><li><a class="acw-nolink">Items</a></li><li><a class="acw-nolink">Locations</a></li><li><a class="acw-nolink">Tailoring</a></li><li><a class="acw-nolink">Patches</a></li><li><a class="acw-nolink">Live Events</a></li><li><a class="acw-nolink">Getting Started</a></li></ul></div></div><div role="search" class="portlet" id="p-search"><h3><label for="searchInput">Search</label></h3><div class="pBody" id="searchBody"><form action="/search.html" id="searchform"><input type="search" name="q" id="searchInput" placeholder="Search page titles" autocomplete="off"> <input type="submit" class="searchButton" value="Go"></form><div id="acw-suggest"></div></div></div>
+		</div>
+		<a href="#sidebar" title="Jump to navigation"
+			class="menu-toggle" id="sidebar-toggle"></a>
+		<a href="#p-personal" title="user tools"
+			class="menu-toggle" id="p-personal-toggle"></a>
+		<a href="#globalWrapper" title="back to top"
+			class="menu-toggle" id="globalWrapper-toggle"></a>
+	</div>
+	<!-- end of the left (by default at least) column -->
+	<div class="visualClear"></div>
+	<div id="footer" role="contentinfo"><ul id="f-list"><li>Archived copy of the Asheron's Call Community Wiki (ACCW, formerly acpedia.org). Text written by the ACCW community and contributors; Asheron's Call is a trademark of its owners. Read-only archive.</li></ul></div>
+</div>
+<script src="/static/search.js" defer></script></body>
+</html>

@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html class="client-nojs" lang="en" dir="ltr">
+<head>
+<meta charset="UTF-8">
+<title>Quest Guide Template - Asheron&#x27;s Call Community Wiki</title>
+<meta name="ResourceLoaderDynamicStyles" content="">
+<meta name="format-detection" content="telephone=no">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes, minimum-scale=0.25, maximum-scale=5.0">
+<link rel="stylesheet" href="/static/wiki.css"><link rel="icon" href="/favicon.ico"></head>
+<body class="mediawiki ltr sitedir-ltr ns-0 ns-subject page-Quest_Guide_Template skin-monobook action-view"><div id="globalWrapper">
+	<div id="column-content">
+		<div id="content" class="mw-body" role="main"><a id="top"></a><h1 id="firstHeading" class="firstHeading mw-first-heading"><span class="mw-page-title-main">Quest Guide Template</span></h1><div id="bodyContent" class="mw-body-content"><div id="siteSub">From Asheron&#x27;s Call Community Wiki</div><div id="contentSub"></div><div class="mw-content-ltr mw-parser-output" lang="en" dir="ltr"><table border="0" cellpadding="8" align="right">
+<tbody><tr>
+<td><div id="toc" class="toc" role="navigation" aria-labelledby="mw-toc-heading"><input type="checkbox" role="button" id="toctogglecheckbox" class="toctogglecheckbox" style="display:none" /><div class="toctitle" lang="en" dir="ltr"><h2 id="mw-toc-heading">Contents</h2><span class="toctogglespan"><label class="toctogglelabel" for="toctogglecheckbox"></label></span></div>
+<ul>
+<li class="toclevel-1 tocsection-1"><a href="#Wiki_Code"><span class="tocnumber">1</span> <span class="toctext">Wiki Code</span></a></li>
+<li class="toclevel-1 tocsection-2"><a href="#Example"><span class="tocnumber">2</span> <span class="toctext">Example</span></a></li>
+<li class="toclevel-1 tocsection-3"><a href="#Non-template_Code"><span class="tocnumber">3</span> <span class="toctext">Non-template Code</span></a></li>
+</ul>
+</div>
+</td></tr>
+</tbody></table>
+<p><i><b>Related topics:</b> <a href="/wiki/Page_Templates.html" title="Page Templates">Page Templates</a>, <a href="/wiki/Quests.html" title="Quests">Quests</a>, <a class="acw-nolink">{{Quest Summary}}</a>, <a class="acw-nolink">{{Dungeon Table}}</a>, <a class="acw-nolink">{{Dungeon Maps}}</a>, <a class="acw-nolink">{{Item Table}}</a>, <a class="acw-nolink">{{Quest Experience Table}}</a>, <a class="acw-nolink">{{Title Rewards Table}}</a>, <a class="acw-nolink">{{Hub Quest}}</a></i>
+</p><p>This page template is used for quest and kill task guides. Remove sections that don't apply.
+</p>
+<ul><li>In the Quest Overview list prerequisite quests and lockpicking requirements.  List the quests in the order they must be completed.</li>
+<li>See <a href="/wiki/Quest_Type.html" title="Quest Type">Quest Type</a> for a list of the different types of quests.</li>
+<li>If a quest has been updated, include details on how in the Notes section.</li>
+<li>Include the absolute max experience available in the summary table, if the reward is level based or there are multiple parts, include the details in an Experience Reward table. If a reward isn't level based (a percentage), set <b>Percent of Level</b> and or <b>Repeat Percent of Level</b> to either <b>N/A</b> or to <b>Fixed</b>.</li>
+<li>Format dialog using <a href="/wiki/Page_Templates.html#Text_Colors" title="Page Templates">Text Colors</a>. Include town crier and ulgrim sayings that refer to the quest.</li>
+<li>If there is more than one dungeon associated with the quest add a <tt><a class="acw-nolink">{{Dungeon Maps}}</a></tt> for each dungeon inside the <tt><a class="acw-nolink">{{Dungeon Table}}</a></tt>.
+<ul><li>If a map is hosted on the wiki, set <b><code>Wiki Map File = Name.gif</code></b>.</li>
+<li>If a map is hosted on ACmaps.com use the 4 digit ID that is at the end of the map link, eg <b><code>ACmaps.com ID = 05CE</code></b> . If there are maps at both the wiki and acmaps, list both.</li>
+<li>You can also give a web address for a map located somewhere else, e.g. <b><code>Other Map = http://ac.warcry.com/media/images/maps/Northern%20Catacombs.jpg</code></b> .</li></ul></li>
+<li>The page will automatically be categorized as a <a href="/wiki/Category~3AQuest.html" title="Category:Quest">Quest</a>, if it is also a <a href="/wiki/Category~3AKilltask.html" title="Category:Killtask">Killtask</a>, set <b>Kill Task = True</b>.</li>
+<li>If there the quest has other names it is commonly called, create redirect pages for each page that point to the main quest page. Also categorize these redirects as a <a href="/wiki/Category~3AQuest.html" title="Category:Quest">Category:Quest</a> so they will show up in searches.</li>
+<li>For quests that are part of the <a href="/wiki/Facility_Hub_Quests.html" title="Facility Hub Quests">Facility Hub Quests</a> you can add a special box that details the bonus task and reward. Use the <tt><a class="acw-nolink">{{Hub Quest}}</a></tt> subtemplate to fill out the field. See <a href="/wiki/Ice_Tachi_Quest.html" title="Ice Tachi Quest">Ice Tachi Quest</a> for an example.</li>
+<li>Optional Sections:
+<ul><li>Detailed Walk Through - Provide more detail than would be included in the walkthrough section for complex quests or for quests with a strong story component. Whenever there is a dungeon involved, link it to that dungeon's page on this site and provide a link to a map.</li>
+<li>Appendix - Some quests such as the <a href="/wiki/Harbinger_Quest.html" title="Harbinger Quest">Harbinger Quest</a> require a substantial amount of supplemental information.</li></ul></li></ul>
+<h2><span class="mw-headline" id="Wiki_Code">Wiki Code</span></h2><p>
+&lt;section begin=QuestGuide /&gt;</p><pre style="width:auto; overflow:auto">{{Quest Summary
+ |    Patch Introduced = 
+ |      Related Quests = 
+ |             Updated = 
+ | 
+ |          Live Image =  Live.jpg
+ |  Live Image Caption = 
+ |          Quest Type = Solo/Group
+ |           Kill Task = False
+ |      Start Location = 
+ |               Timer = 
+ |    Time to Complete = 
+ |  Level Restrictions = 
+ |   Level Suggestions = 
+ |           Contracts = 
+ |        Item Rewards = 
+ |    Luminance Reward = 
+ |       Max XP Reward = 
+ |          MMD Reward = 
+ |              Titles = 
+ |           Hub Quest = 
+ | 
+ |   Link Walk Through = True
+ |           Link Maps = True
+ |          Link Items = True
+ |     Link XP Rewards = True
+ |  Link Title Rewards = False
+ |         Link Images = True
+ |  Link Lore &amp; Dialog = True
+ |          Link Notes = False
+}}
+== Quest Overview ==
+== Walk Through ==
+# First step.
+#* '''Route:''' 
+# Second step.
+== Maps ==
+{{Dungeon Table
+ | Table Rows = 
+{{Dungeon Maps
+ |         Dungeon = 
+ |     Coordinates = 
+ |   Wiki Map File = 
+ |       ACmaps ID = 
+ | Other Site Name = 
+ | Other Site Link = 
+}}
+}}
+== Items == 
+{{Item Table|Caption=Quest Items|??}}
+{{Item Table|Caption=Rewards|??}}
+== Experience Rewards ==
+{{Quest Experience Table
+ | Repeat Differs = True
+ |     Table Rows =
+{{Quest Task
+ |             Description = 
+ |                  Max XP = 
+ |        Percent of Level = 
+ |               Level Cap = 
+ |           Repeat Max XP = 
+ | Repeat Percent of Level = 
+ |        Repeat Level Cap = 
+}}
+}}
+{{Quest Experience Table
+ | Repeat Differs = False
+ |     Table Rows =
+{{Quest Task
+ |      Description = 
+ |           Max XP = 
+ | Percent of Level = 
+ |        Level Cap = 
+}}
+}}
+== Title Rewards ==
+{{Title Rewards Table
+ | Table Rows =
+{{Title
+ | Title = 
+ |  Task = 
+}}
+{{Title
+ | Title = 
+ |  Task = 
+}}
+{{Title
+ | Title = 
+ |  Task = 
+}}
+}}
+== Images ==
+Click image for full size version.
+&lt;gallery widths=200px heights=200px perrow=3&gt;
+File:Live.jpg|Caption
+File:Live.jpg|Caption
+&lt;/gallery&gt;
+== Lore &amp; Dialog ==
+&lt;font color=darkgoldenrod&gt;&lt;/font&gt;&lt;br&gt;
+== Notes ==
+*&#160;??
+</pre><p>&lt;section end=QuestGuide /&gt;
+</p><h2><span class="mw-headline" id="Example">Example</span></h2>
+<p>See&#160;?? for the results of the example code below:
+</p>
+<pre style="width:auto; overflow:auto">
+</pre>
+<h2><span class="mw-headline" id="Non-template_Code">Non-template Code</span></h2>
+<p>If customization is required that deviates substantially from the template, you can construct the page using the non-template code below as a base: 
+</p>
+<pre style="width:auto; overflow:auto">
+</pre></div><div id="catlinks" class="catlinks" data-mw="interface"><div id="mw-normal-catlinks" class="mw-normal-catlinks"><a class="acw-nolink">Category</a>: <ul><li><a href="/wiki/Category~3APage_Template.html" title="Category:Page Template">Page Template</a></li></ul></div></div><div class="visualClear"></div></div></div>
+		<div class="visualClear"></div>
+	</div>
+	<div id="column-one" >
+		<h2>Navigation menu</h2>
+		<div class="portlet" id="p-logo" role="banner">
+			<a href="/wiki/Home.html" class="mw-wiki-logo"></a>
+		</div>
+		<div id="sidebar">
+		<div role="navigation" class="portlet" id="p-navigation"><h3>Navigation</h3><div class="pBody"><ul><li><a class="acw-nolink">Home</a></li><li><a class="acw-nolink">Quests</a></li><li><a class="acw-nolink">Creatures</a></li><li><a class="acw-nolink">Items</a></li><li><a class="acw-nolink">Locations</a></li><li><a class="acw-nolink">Tailoring</a></li><li><a class="acw-nolink">Patches</a></li><li><a class="acw-nolink">Live Events</a></li><li><a class="acw-nolink">Getting Started</a></li></ul></div></div><div role="search" class="portlet" id="p-search"><h3><label for="searchInput">Search</label></h3><div class="pBody" id="searchBody"><form action="/search.html" id="searchform"><input type="search" name="q" id="searchInput" placeholder="Search page titles" autocomplete="off"> <input type="submit" class="searchButton" value="Go"></form><div id="acw-suggest"></div></div></div>
+		</div>
+		<a href="#sidebar" title="Jump to navigation"
+			class="menu-toggle" id="sidebar-toggle"></a>
+		<a href="#p-personal" title="user tools"
+			class="menu-toggle" id="p-personal-toggle"></a>
+		<a href="#globalWrapper" title="back to top"
+			class="menu-toggle" id="globalWrapper-toggle"></a>
+	</div>
+	<!-- end of the left (by default at least) column -->
+	<div class="visualClear"></div>
+	<div id="footer" role="contentinfo"><ul id="f-list"><li>Archived copy of the Asheron's Call Community Wiki (ACCW, formerly acpedia.org). Text written by the ACCW community and contributors; Asheron's Call is a trademark of its owners. Read-only archive.</li></ul></div>
+</div>
+<script src="/static/search.js" defer></script></body>
+</html>

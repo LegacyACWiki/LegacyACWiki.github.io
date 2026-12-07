@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html class="client-nojs" lang="en" dir="ltr">
+<head>
+<meta charset="UTF-8">
+<title>Forum:Possible new way of implementing item values for shopkeepers - Asheron&#x27;s Call Community Wiki</title>
+<meta name="ResourceLoaderDynamicStyles" content="">
+<meta name="format-detection" content="telephone=no">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes, minimum-scale=0.25, maximum-scale=5.0">
+<link rel="stylesheet" href="/static/wiki.css"><link rel="icon" href="/favicon.ico"></head>
+<body class="mediawiki ltr sitedir-ltr ns-110 ns-subject page-Forum_Possible_new_way_of_implementing_item_values_for_shopkeepers skin-monobook action-view"><div id="globalWrapper">
+	<div id="column-content">
+		<div id="content" class="mw-body" role="main"><a id="top"></a><h1 id="firstHeading" class="firstHeading mw-first-heading"><span class="mw-page-title-namespace">Forum</span><span class="mw-page-title-separator">:</span><span class="mw-page-title-main">Possible new way of implementing item values for shopkeepers</span></h1><div id="bodyContent" class="mw-body-content"><div id="siteSub">From Asheron&#x27;s Call Community Wiki</div><div id="contentSub"></div><div class="mw-content-ltr mw-parser-output" lang="en" dir="ltr"><div class="forumheader" style="margin-bottom: .25em">
+<table style="background-color:inherit;">
+<tbody><tr>
+<td><b>Forums:</b> <a href="/wiki/Forum~3AIndex.html" title="Forum:Index">Index</a> <b>→</b>
+</td>
+<td>
+<table style="background-color:inherit;">
+<tbody><tr>
+<td><a href="/wiki/Forum~3AGeneral.html" title="Forum:General">General</a>
+</td></tr></tbody></table>
+</td>
+<td><b>→</b> Possible new way of implementing item values for shopkeepers
+</td></tr></tbody></table></div>
+<p><br />
+</p>
+<dl><dd><table border="0" cellpadding="0" cellspacing="0" class="toccolours" style="float:none; padding: 5px 5px 5px 5px;">
+<tbody><tr>
+<td>
+<p>I have been experimenting with various ways of making the shopkeeper inventories easier to fill out and I think I've come up with something that will work reasonably well and won't break any existing pages. Basically it would add an optional 3rd parameter to the row template that would be the price modifier. This way we could maintain a list of most items with their face value and a dummy value for the modifier. Then when pasting onto the NPC page, you'd do a find and replace for the dummy value and replace it with that NPC's modifier and it would then display the actual for sale price. If the modifier is 1.0 or absent (as is the case with existing usages, it would not modify it and just display whatever the 2nd parameter value is.
+</p><p>For example the following would display the value as 700, 140% of the face value of 500p:
+</p><p>{{Inventory Item | Al-Arqas Portal Gem | 500 | 1.4 }}
+</p><p>--How often to wash makeup brushes? ,&lt;a href=<a rel="nofollow" class="external free" href="http://cheap-macmakeupor.webs.com/#38275">http://cheap-macmakeupor.webs.com/#38275</a>&gt;wholesale mac makeup&lt;/a&gt;
+,,<a rel="nofollow" class="external free" href="http://clarisonicmia2us.webs.com/#18392">http://clarisonicmia2us.webs.com/#18392</a> 18:43, November 1, 2009 (UTC)
+</p>
+</td></tr></tbody></table></dd></dl>
+<dl><dd><dl><dd><table border="0" cellpadding="0" cellspacing="0" class="toccolours" style="float:none; padding: 5px 5px 5px 5px;">
+<tbody><tr>
+<td>
+<p>sounds nice. But, I'm not entirely sure it is needed. Honestly, once we have the vendors done for say, Holt/Shoushi/Yaraq + Arwic/Tou-Tou/Khayyaban, we'll already have full inventory listings that we can just copy and paste, since all town vendors of the same heritage sell pretty much the same stuff and at the same rates.
+</p><p>I'm not saying it wouldn't be a useful addition though. If for example turbine changes the rates of some vendors, doing a quick search and replace of 1.4 to 1.5 would be a lot easier than re-entering all sell values. And it sounds like it would have been helpful when I was updating the entry for <a href="/wiki/Jinmi_al-Evv.html" title="Jinmi al-Evv">Jinmi al-Evv</a>.
+</p><p>--<a class="acw-nolink">An Adventurer</a> 19:31, November 1, 2009 (UTC)
+</p>
+</td></tr></tbody></table></dd></dl></dd></dl></div><div id="catlinks" class="catlinks" data-mw="interface"><div id="mw-normal-catlinks" class="mw-normal-catlinks"><a class="acw-nolink">Category</a>: <ul><li><a href="/wiki/Category~3AGeneral.html" title="Category:General">General</a></li></ul></div></div><div class="visualClear"></div></div></div>
+		<div class="visualClear"></div>
+	</div>
+	<div id="column-one" >
+		<h2>Navigation menu</h2>
+		<div class="portlet" id="p-logo" role="banner">
+			<a href="/wiki/Home.html" class="mw-wiki-logo"></a>
+		</div>
+		<div id="sidebar">
+		<div role="navigation" class="portlet" id="p-navigation"><h3>Navigation</h3><div class="pBody"><ul><li><a class="acw-nolink">Home</a></li><li><a class="acw-nolink">Quests</a></li><li><a class="acw-nolink">Creatures</a></li><li><a class="acw-nolink">Items</a></li><li><a class="acw-nolink">Locations</a></li><li><a class="acw-nolink">Tailoring</a></li><li><a class="acw-nolink">Patches</a></li><li><a class="acw-nolink">Live Events</a></li><li><a class="acw-nolink">Getting Started</a></li></ul></div></div><div role="search" class="portlet" id="p-search"><h3><label for="searchInput">Search</label></h3><div class="pBody" id="searchBody"><form action="/search.html" id="searchform"><input type="search" name="q" id="searchInput" placeholder="Search page titles" autocomplete="off"> <input type="submit" class="searchButton" value="Go"></form><div id="acw-suggest"></div></div></div>
+		</div>
+		<a href="#sidebar" title="Jump to navigation"
+			class="menu-toggle" id="sidebar-toggle"></a>
+		<a href="#p-personal" title="user tools"
+			class="menu-toggle" id="p-personal-toggle"></a>
+		<a href="#globalWrapper" title="back to top"
+			class="menu-toggle" id="globalWrapper-toggle"></a>
+	</div>
+	<!-- end of the left (by default at least) column -->
+	<div class="visualClear"></div>
+	<div id="footer" role="contentinfo"><ul id="f-list"><li>Archived copy of the Asheron's Call Community Wiki (ACCW, formerly acpedia.org). Text written by the ACCW community and contributors; Asheron's Call is a trademark of its owners. Read-only archive.</li></ul></div>
+</div>
+<script src="/static/search.js" defer></script></body>
+</html>
